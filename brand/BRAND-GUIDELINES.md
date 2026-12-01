@@ -73,7 +73,7 @@ Spark is constructed on an exact **`16x16` integer pixel grid** where **`8u = 1p
 
 ### Wordmark & Emblem Craft
 - **`MAGITECH` Vector Wordmark**: Custom pure-`<path>` 7-row pixel-architectural letterforms (`0` `<text>` elements) whose stroke weight matches a single sprite module, with `M`'s inner V aligned optically to the crossbar midline (`row 3`).
-- **`[ SPARK · 01 ]` Guild Monolith (`magitech-emblem-*.svg`, `512x512`)**: Vertical monolith framing Spark above a hairline rule, architectural `MAGITECH` wordmark, and `[ SPARK · 01 ]` tactical corner brackets rendered strictly as `<path>` geometry.
+- **Guild Monolith (`magitech-emblem-*.svg`, `512x512`)**: Vertical monolith framing Spark above a hairline rule and architectural `MAGITECH` wordmark rendered strictly as `<path>` geometry.
 
 ### Terminal Unicode & ANSI Companion Guidelines
 Spark serves directly as the CLI companion in `hsh`, `mth`, and `voice-io` banners (`final/logos/terminal/`):
