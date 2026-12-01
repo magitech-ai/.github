@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <path fill="#FFFFFF" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16zM48,64h8v16h-8zM72,64h8v16h-8z"/>
+</svg>

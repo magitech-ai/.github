@@ -18,6 +18,7 @@ in the org that does not have its own copy.
   issue config for all org repos.
 - `SECURITY.md` — default security policy (private vulnerability reporting).
 - `CONTRIBUTING.md` — default contributor guide.
+- `brand/` — Magitech **Spark** brand kit (`BRAND-GUIDELINES.md`, interactive `brand-book.html`, vector/raster `logos/`, `tokens/`, `collateral/`).
 
 ## How a repo opts in
 
