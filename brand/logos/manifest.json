@@ -1,0 +1,263 @@
+{
+  "brand": "Magitech",
+  "concept": "01 \u00b7 Spark (v5 Locked Direction \u2014 Pixel-Grid Fire Familiar, Logo = Mascot)",
+  "geometry": {
+    "grid": "16x16 integer pixel grid (8u = 1px in viewBox 0 0 128 128)",
+    "active_footprint": "cols 2..13 (x=16..112), rows 1..13 (y=8..112)",
+    "wordmark": "Custom 7-row pixel-architectural <path> glyphs (0 <text> elements)",
+    "mark_max_r_512": 230.76,
+    "avatar_circular_safe_max_r_512": 200.45,
+    "svg_text_elements_in_brand_svgs": 0
+  },
+  "palette": {
+    "dark_ground": "#0D0C0F",
+    "dark_ink": "#F5F2EB",
+    "dark_outer_ember": "#E85D35",
+    "dark_solar_core": "#F7C844",
+    "light_ground": "#F7F4EE",
+    "light_ink": "#131215",
+    "light_outer_ember": "#B83718",
+    "light_solar_core": "#F0A824"
+  },
+  "svgs": [
+    {
+      "file": "magitech-mark.svg",
+      "viewBox": "0 0 128 128",
+      "background": "transparent",
+      "surface": "dark (canonical)"
+    },
+    {
+      "file": "magitech-mark-light.svg",
+      "viewBox": "0 0 128 128",
+      "background": "transparent",
+      "surface": "light"
+    },
+    {
+      "file": "magitech-mark-dark.svg",
+      "viewBox": "0 0 128 128",
+      "background": "transparent",
+      "surface": "dark"
+    },
+    {
+      "file": "magitech-mark-mono-black.svg",
+      "viewBox": "0 0 128 128",
+      "background": "transparent",
+      "surface": "1-bit black ink on light"
+    },
+    {
+      "file": "magitech-mark-mono-white.svg",
+      "viewBox": "0 0 128 128",
+      "background": "transparent",
+      "surface": "1-bit white ink on dark"
+    },
+    {
+      "file": "magitech-wordmark-light.svg",
+      "viewBox": "0 0 460 100",
+      "background": "transparent",
+      "surface": "light"
+    },
+    {
+      "file": "magitech-wordmark-dark.svg",
+      "viewBox": "0 0 460 100",
+      "background": "transparent",
+      "surface": "dark"
+    },
+    {
+      "file": "magitech-wordmark-mono-black.svg",
+      "viewBox": "0 0 460 100",
+      "background": "transparent",
+      "surface": "1-bit black ink on light"
+    },
+    {
+      "file": "magitech-wordmark-mono-white.svg",
+      "viewBox": "0 0 460 100",
+      "background": "transparent",
+      "surface": "1-bit white ink on dark"
+    },
+    {
+      "file": "magitech-lockup-horizontal-light.svg",
+      "viewBox": "0 0 640 160",
+      "background": "transparent",
+      "surface": "light"
+    },
+    {
+      "file": "magitech-lockup-horizontal-dark.svg",
+      "viewBox": "0 0 640 160",
+      "background": "transparent",
+      "surface": "dark"
+    },
+    {
+      "file": "magitech-lockup-horizontal-mono-black.svg",
+      "viewBox": "0 0 640 160",
+      "background": "transparent",
+      "surface": "1-bit black ink on light"
+    },
+    {
+      "file": "magitech-lockup-horizontal-mono-white.svg",
+      "viewBox": "0 0 640 160",
+      "background": "transparent",
+      "surface": "1-bit white ink on dark"
+    },
+    {
+      "file": "magitech-lockup-stacked-light.svg",
+      "viewBox": "0 0 540 320",
+      "background": "transparent",
+      "surface": "light"
+    },
+    {
+      "file": "magitech-lockup-stacked-dark.svg",
+      "viewBox": "0 0 540 320",
+      "background": "transparent",
+      "surface": "dark"
+    },
+    {
+      "file": "magitech-lockup-stacked-mono-black.svg",
+      "viewBox": "0 0 540 320",
+      "background": "transparent",
+      "surface": "1-bit black ink on light"
+    },
+    {
+      "file": "magitech-lockup-stacked-mono-white.svg",
+      "viewBox": "0 0 540 320",
+      "background": "transparent",
+      "surface": "1-bit white ink on dark"
+    },
+    {
+      "file": "magitech-emblem-dark.svg",
+      "viewBox": "0 0 512 512",
+      "background": "#0D0C0F",
+      "surface": "monolith emblem dark"
+    },
+    {
+      "file": "magitech-emblem-light.svg",
+      "viewBox": "0 0 512 512",
+      "background": "#F7F4EE",
+      "surface": "monolith emblem light"
+    },
+    {
+      "file": "favicon.svg",
+      "viewBox": "0 0 128 128",
+      "background": "#0D0C0F",
+      "surface": "browser favicon / 16-32px tile"
+    },
+    {
+      "file": "avatar-light.svg",
+      "viewBox": "0 0 512 512",
+      "background": "#F7F4EE",
+      "surface": "circular-safe avatar light"
+    },
+    {
+      "file": "avatar-dark.svg",
+      "viewBox": "0 0 512 512",
+      "background": "#0D0C0F",
+      "surface": "circular-safe avatar dark"
+    }
+  ],
+  "rasters": [
+    {
+      "file": "png/favicon-16.png",
+      "size": "16x16",
+      "surface": "#0D0C0F tile"
+    },
+    {
+      "file": "png/favicon-32.png",
+      "size": "32x32",
+      "surface": "#0D0C0F tile"
+    },
+    {
+      "file": "png/favicon-64.png",
+      "size": "64x64",
+      "surface": "#0D0C0F tile"
+    },
+    {
+      "file": "png/favicon.ico",
+      "size": "16x16,32x32,64x64",
+      "surface": "multi-res ICO"
+    },
+    {
+      "file": "png/apple-touch-icon-180.png",
+      "size": "180x180",
+      "surface": "iOS touch icon on #0D0C0F"
+    },
+    {
+      "file": "png/icon-512.png",
+      "size": "512x512",
+      "surface": "circular-safe app/org icon on #F7F4EE"
+    },
+    {
+      "file": "png/icon-512-dark.png",
+      "size": "512x512",
+      "surface": "circular-safe app/org icon on #0D0C0F"
+    },
+    {
+      "file": "png/emblem-512-dark.png",
+      "size": "512x512",
+      "surface": "monolith emblem on #0D0C0F"
+    },
+    {
+      "file": "png/emblem-512-light.png",
+      "size": "512x512",
+      "surface": "monolith emblem on #F7F4EE"
+    },
+    {
+      "file": "png/magitech-lockup-horizontal-light.png",
+      "size": "1200x300",
+      "surface": "#F7F4EE"
+    },
+    {
+      "file": "png/magitech-lockup-horizontal-dark.png",
+      "size": "1200x300",
+      "surface": "#0D0C0F"
+    },
+    {
+      "file": "png/magitech-lockup-horizontal-mono-black.png",
+      "size": "1200x300",
+      "surface": "#FFFFFF"
+    },
+    {
+      "file": "png/magitech-lockup-horizontal-mono-white.png",
+      "size": "1200x300",
+      "surface": "#000000"
+    },
+    {
+      "file": "png/magitech-lockup-stacked-light.png",
+      "size": "1200x712",
+      "surface": "#F7F4EE"
+    },
+    {
+      "file": "png/magitech-lockup-stacked-dark.png",
+      "size": "1200x712",
+      "surface": "#0D0C0F"
+    },
+    {
+      "file": "png/magitech-lockup-stacked-mono-black.png",
+      "size": "1200x712",
+      "surface": "#FFFFFF"
+    },
+    {
+      "file": "png/magitech-lockup-stacked-mono-white.png",
+      "size": "1200x712",
+      "surface": "#000000"
+    }
+  ],
+  "terminal": [
+    {
+      "file": "terminal/spark-unicode.txt",
+      "format": "8-row 16-col UTF-8 half-block sprite"
+    },
+    {
+      "file": "terminal/spark_ansi.py",
+      "format": "24-bit ANSI TrueColor CLI mascot printer (--plain supported)"
+    },
+    {
+      "file": "terminal/mascot-terminal-dark.svg",
+      "viewBox": "0 0 640 320",
+      "surface": "CLI welcome banner SVG"
+    },
+    {
+      "file": "terminal/mascot-terminal-dark.png",
+      "size": "640x320",
+      "surface": "CLI welcome banner PNG"
+    }
+  ]
+}

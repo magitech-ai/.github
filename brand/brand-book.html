@@ -1,0 +1,2958 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magitech Brand Book (v2.0.0 · 01 · Spark)</title>
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get("theme");
+        var saved = window.localStorage.getItem("mg-brand-theme");
+        var theme = (q === "light" || q === "dark") ? q : ((saved === "light" || saved === "dark") ? saved : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+  <style>
+/* Magitech Design System Tokens (v2.0.0 — 01 · Spark)
+ * Generated from canonical Magitech Spark (16x16 Pixel-Grid Fire Familiar) brand lock.
+ * Strictly zero T1/T9 Google-shelf defaults, zero C1/C6 neon gradients, zero magic values.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* -------------------------------------------------------------------------
+   * 1. Raw Spark Color Primitives
+   * ---------------------------------------------------------------------- */
+  --mg-raw-warm-alabaster: #F7F4EE;
+  --mg-raw-alabaster-elevated: #EFECE4;
+  --mg-raw-alabaster-recessed: #E7E3D9;
+  --mg-raw-alabaster-seam: #DDD8CC;
+  --mg-raw-light-border-interactive: #807A70;
+  --mg-raw-obsidian-ink: #131215;
+  --mg-raw-warm-umber: #5B5650;
+  --mg-raw-stone-muted: #645E57;
+
+  --mg-raw-carbon-obsidian: #0D0C0F;
+  --mg-raw-obsidian-elevated: #151319;
+  --mg-raw-obsidian-recessed: #1B1821;
+  --mg-raw-obsidian-seam: #2A2633;
+  --mg-raw-dark-border-interactive: #75707D;
+  --mg-raw-chalk: #F5F2EB;
+  --mg-raw-cool-ash: #A19BA8;
+  --mg-raw-ash-muted: #8C8694;
+
+  --mg-raw-deep-ember: #B83718;
+  --mg-raw-deep-ember-hover: #9C2D12;
+  --mg-raw-deep-ember-active: #80230D;
+  --mg-raw-deep-ember-tint: #F5E7E2;
+  --mg-raw-amber-core: #F0A824;
+  --mg-raw-amber-text: #966206;
+
+  --mg-raw-ember-coral: #E85D35;
+  --mg-raw-ember-coral-hover: #F07854;
+  --mg-raw-ember-coral-active: #F59275;
+  --mg-raw-ember-coral-tint: #291512;
+  --mg-raw-solar-core: #F7C844;
+
+  --mg-raw-deep-verdigris: #1E6C5F;
+  --mg-raw-deep-verdigris-tint: #E4EFEA;
+  --mg-raw-patinated-verdigris: #4AA896;
+  --mg-raw-patinated-verdigris-tint: #122420;
+
+  --mg-raw-ochre-warn: #8C5A08;
+  --mg-raw-ochre-warn-tint: #F4EBDC;
+  --mg-raw-solar-warn-tint: #272011;
+
+  --mg-raw-garnet-danger: #A62626;
+  --mg-raw-garnet-danger-tint: #F5E5E5;
+  --mg-raw-luminous-danger: #F06A6A;
+  --mg-raw-luminous-danger-tint: #2A1518;
+
+  /* -------------------------------------------------------------------------
+   * 2. Typography Scale (Anti-Slop Stack)
+   * ---------------------------------------------------------------------- */
+  --mg-font-display: 'Söhne', 'Switzer', 'Adwaita Sans', 'Nimbus Sans', system-ui, sans-serif;
+  --mg-font-sans: 'Söhne', 'Switzer', 'Adwaita Sans', 'Nimbus Sans', system-ui, sans-serif;
+  --mg-font-mono: 'Berkeley Mono', 'iA Writer Mono S', 'Adwaita Mono', ui-monospace, monospace;
+
+  --mg-text-xs: 0.75rem;
+  --mg-text-sm: 0.875rem;
+  --mg-text-base: 1rem;
+  --mg-text-lg: 1.125rem;
+  --mg-text-xl: 1.375rem;
+  --mg-text-2xl: 1.75rem;
+  --mg-text-3xl: 2.25rem;
+  --mg-text-4xl: 3rem;
+  --mg-text-5xl: 4rem;
+
+  --mg-leading-tight: 1.1;
+  --mg-leading-snug: 1.25;
+  --mg-leading-normal: 1.5;
+  --mg-leading-relaxed: 1.625;
+
+  --mg-weight-regular: 400;
+  --mg-weight-medium: 500;
+  --mg-weight-semibold: 600;
+  --mg-weight-bold: 700;
+
+  --mg-tracking-display: -0.02em;
+  --mg-tracking-tight: -0.01em;
+  --mg-tracking-normal: 0em;
+  --mg-tracking-label: 0.06em;
+
+  /* -------------------------------------------------------------------------
+   * 3. 8u Pixel-Grid Spatial System, 0px Architectural Radii, Borders & Motion
+   * ---------------------------------------------------------------------- */
+  --mg-space-0: 0px;
+  --mg-space-1: 4px;
+  --mg-space-2: 8px;
+  --mg-space-3: 12px;
+  --mg-space-4: 16px;
+  --mg-space-6: 24px;
+  --mg-space-8: 32px;
+  --mg-space-12: 48px;
+  --mg-space-16: 64px;
+  --mg-space-20: 80px;
+  --mg-space-24: 96px;
+  --mg-space-32: 128px;
+
+  --mg-radius-none: 0px;
+  --mg-radius-xs: 0px;
+  --mg-radius-sm: 0px;
+
+  --mg-border-hairline: 1px;
+  --mg-border-medium: 1.5px;
+  --mg-border-focus-width: 2px;
+  --mg-focus-offset: 2px;
+
+  --mg-duration-instant: 0ms;
+  --mg-duration-fast: 120ms;
+  --mg-duration-normal: 220ms;
+  --mg-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --mg-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+
+  /* -------------------------------------------------------------------------
+   * 4. Default Theme Semantics (Light Mode: Warm Alabaster Paper)
+   * ---------------------------------------------------------------------- */
+  --mg-surface-canvas: var(--mg-raw-warm-alabaster);
+  --mg-surface-elevated: var(--mg-raw-alabaster-elevated);
+  --mg-surface-recessed: var(--mg-raw-alabaster-recessed);
+  --mg-surface-seam: var(--mg-raw-alabaster-seam);
+  --mg-surface-accent-tint: var(--mg-raw-deep-ember-tint);
+  --mg-surface-pass-tint: var(--mg-raw-deep-verdigris-tint);
+  --mg-surface-warn-tint: var(--mg-raw-ochre-warn-tint);
+  --mg-surface-danger-tint: var(--mg-raw-garnet-danger-tint);
+
+  --mg-ink-primary: var(--mg-raw-obsidian-ink);
+  --mg-ink-secondary: var(--mg-raw-warm-umber);
+  --mg-ink-muted: var(--mg-raw-stone-muted);
+  --mg-ink-on-accent: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-pass: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-warn: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-danger: var(--mg-raw-warm-alabaster);
+
+  --mg-accent-primary: var(--mg-raw-deep-ember);
+  --mg-accent-hover: var(--mg-raw-deep-ember-hover);
+  --mg-accent-active: var(--mg-raw-deep-ember-active);
+  --mg-accent-solar: var(--mg-raw-amber-core);
+  --mg-accent-solar-text: var(--mg-raw-amber-text);
+  --mg-accent-tint: var(--mg-raw-deep-ember-tint);
+  --mg-accent-border: var(--mg-raw-deep-ember);
+  --mg-accent-focus-ring: var(--mg-raw-deep-ember);
+
+  --mg-status-pass-fg: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-text: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-fill: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-pass-tint: var(--mg-raw-deep-verdigris-tint);
+  --mg-status-pass-border: var(--mg-raw-deep-verdigris);
+
+  --mg-status-warn-fg: var(--mg-raw-ochre-warn);
+  --mg-status-warn-text: var(--mg-raw-ochre-warn);
+  --mg-status-warn-fill: var(--mg-raw-ochre-warn);
+  --mg-status-warn-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-warn-tint: var(--mg-raw-ochre-warn-tint);
+  --mg-status-warn-border: var(--mg-raw-ochre-warn);
+
+  --mg-status-danger-fg: var(--mg-raw-garnet-danger);
+  --mg-status-danger-text: var(--mg-raw-garnet-danger);
+  --mg-status-danger-fill: var(--mg-raw-garnet-danger);
+  --mg-status-danger-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-danger-tint: var(--mg-raw-garnet-danger-tint);
+  --mg-status-danger-border: var(--mg-raw-garnet-danger);
+
+  --mg-border-subtle: var(--mg-raw-alabaster-seam);
+  --mg-border-interactive: var(--mg-raw-light-border-interactive);
+  --mg-border-focus: var(--mg-raw-deep-ember);
+}
+
+/* Explicit Light Theme Override */
+:root[data-theme="light"],
+[data-theme="light"] {
+  color-scheme: light;
+
+  --mg-surface-canvas: var(--mg-raw-warm-alabaster);
+  --mg-surface-elevated: var(--mg-raw-alabaster-elevated);
+  --mg-surface-recessed: var(--mg-raw-alabaster-recessed);
+  --mg-surface-seam: var(--mg-raw-alabaster-seam);
+  --mg-surface-accent-tint: var(--mg-raw-deep-ember-tint);
+  --mg-surface-pass-tint: var(--mg-raw-deep-verdigris-tint);
+  --mg-surface-warn-tint: var(--mg-raw-ochre-warn-tint);
+  --mg-surface-danger-tint: var(--mg-raw-garnet-danger-tint);
+
+  --mg-ink-primary: var(--mg-raw-obsidian-ink);
+  --mg-ink-secondary: var(--mg-raw-warm-umber);
+  --mg-ink-muted: var(--mg-raw-stone-muted);
+  --mg-ink-on-accent: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-pass: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-warn: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-danger: var(--mg-raw-warm-alabaster);
+
+  --mg-accent-primary: var(--mg-raw-deep-ember);
+  --mg-accent-hover: var(--mg-raw-deep-ember-hover);
+  --mg-accent-active: var(--mg-raw-deep-ember-active);
+  --mg-accent-solar: var(--mg-raw-amber-core);
+  --mg-accent-solar-text: var(--mg-raw-amber-text);
+  --mg-accent-tint: var(--mg-raw-deep-ember-tint);
+  --mg-accent-border: var(--mg-raw-deep-ember);
+  --mg-accent-focus-ring: var(--mg-raw-deep-ember);
+
+  --mg-status-pass-fg: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-text: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-fill: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-pass-tint: var(--mg-raw-deep-verdigris-tint);
+  --mg-status-pass-border: var(--mg-raw-deep-verdigris);
+
+  --mg-status-warn-fg: var(--mg-raw-ochre-warn);
+  --mg-status-warn-text: var(--mg-raw-ochre-warn);
+  --mg-status-warn-fill: var(--mg-raw-ochre-warn);
+  --mg-status-warn-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-warn-tint: var(--mg-raw-ochre-warn-tint);
+  --mg-status-warn-border: var(--mg-raw-ochre-warn);
+
+  --mg-status-danger-fg: var(--mg-raw-garnet-danger);
+  --mg-status-danger-text: var(--mg-raw-garnet-danger);
+  --mg-status-danger-fill: var(--mg-raw-garnet-danger);
+  --mg-status-danger-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-danger-tint: var(--mg-raw-garnet-danger-tint);
+  --mg-status-danger-border: var(--mg-raw-garnet-danger);
+
+  --mg-border-subtle: var(--mg-raw-alabaster-seam);
+  --mg-border-interactive: var(--mg-raw-light-border-interactive);
+  --mg-border-focus: var(--mg-raw-deep-ember);
+}
+
+/* Automatic OS Dark Mode (when not explicitly forced to light) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --mg-surface-canvas: var(--mg-raw-carbon-obsidian);
+    --mg-surface-elevated: var(--mg-raw-obsidian-elevated);
+    --mg-surface-recessed: var(--mg-raw-obsidian-recessed);
+    --mg-surface-seam: var(--mg-raw-obsidian-seam);
+    --mg-surface-accent-tint: var(--mg-raw-ember-coral-tint);
+    --mg-surface-pass-tint: var(--mg-raw-patinated-verdigris-tint);
+    --mg-surface-warn-tint: var(--mg-raw-solar-warn-tint);
+    --mg-surface-danger-tint: var(--mg-raw-luminous-danger-tint);
+
+    --mg-ink-primary: var(--mg-raw-chalk);
+    --mg-ink-secondary: var(--mg-raw-cool-ash);
+    --mg-ink-muted: var(--mg-raw-ash-muted);
+    --mg-ink-on-accent: var(--mg-raw-carbon-obsidian);
+    --mg-ink-on-pass: var(--mg-raw-carbon-obsidian);
+    --mg-ink-on-warn: var(--mg-raw-carbon-obsidian);
+    --mg-ink-on-danger: var(--mg-raw-carbon-obsidian);
+
+    --mg-accent-primary: var(--mg-raw-ember-coral);
+    --mg-accent-hover: var(--mg-raw-ember-coral-hover);
+    --mg-accent-active: var(--mg-raw-ember-coral-active);
+    --mg-accent-solar: var(--mg-raw-solar-core);
+    --mg-accent-solar-text: var(--mg-raw-solar-core);
+    --mg-accent-tint: var(--mg-raw-ember-coral-tint);
+    --mg-accent-border: var(--mg-raw-ember-coral);
+    --mg-accent-focus-ring: var(--mg-raw-ember-coral);
+
+    --mg-status-pass-fg: var(--mg-raw-patinated-verdigris);
+    --mg-status-pass-text: var(--mg-raw-patinated-verdigris);
+    --mg-status-pass-fill: var(--mg-raw-patinated-verdigris);
+    --mg-status-pass-on-fill: var(--mg-raw-carbon-obsidian);
+    --mg-status-pass-tint: var(--mg-raw-patinated-verdigris-tint);
+    --mg-status-pass-border: var(--mg-raw-patinated-verdigris);
+
+    --mg-status-warn-fg: var(--mg-raw-solar-core);
+    --mg-status-warn-text: var(--mg-raw-solar-core);
+    --mg-status-warn-fill: var(--mg-raw-solar-core);
+    --mg-status-warn-on-fill: var(--mg-raw-carbon-obsidian);
+    --mg-status-warn-tint: var(--mg-raw-solar-warn-tint);
+    --mg-status-warn-border: var(--mg-raw-solar-core);
+
+    --mg-status-danger-fg: var(--mg-raw-luminous-danger);
+    --mg-status-danger-text: var(--mg-raw-luminous-danger);
+    --mg-status-danger-fill: var(--mg-raw-luminous-danger);
+    --mg-status-danger-on-fill: var(--mg-raw-carbon-obsidian);
+    --mg-status-danger-tint: var(--mg-raw-luminous-danger-tint);
+    --mg-status-danger-border: var(--mg-raw-luminous-danger);
+
+    --mg-border-subtle: var(--mg-raw-obsidian-seam);
+    --mg-border-interactive: var(--mg-raw-dark-border-interactive);
+    --mg-border-focus: var(--mg-raw-ember-coral);
+  }
+}
+
+/* Explicit Dark Theme Override */
+:root[data-theme="dark"],
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --mg-surface-canvas: var(--mg-raw-carbon-obsidian);
+  --mg-surface-elevated: var(--mg-raw-obsidian-elevated);
+  --mg-surface-recessed: var(--mg-raw-obsidian-recessed);
+  --mg-surface-seam: var(--mg-raw-obsidian-seam);
+  --mg-surface-accent-tint: var(--mg-raw-ember-coral-tint);
+  --mg-surface-pass-tint: var(--mg-raw-patinated-verdigris-tint);
+  --mg-surface-warn-tint: var(--mg-raw-solar-warn-tint);
+  --mg-surface-danger-tint: var(--mg-raw-luminous-danger-tint);
+
+  --mg-ink-primary: var(--mg-raw-chalk);
+  --mg-ink-secondary: var(--mg-raw-cool-ash);
+  --mg-ink-muted: var(--mg-raw-ash-muted);
+  --mg-ink-on-accent: var(--mg-raw-carbon-obsidian);
+  --mg-ink-on-pass: var(--mg-raw-carbon-obsidian);
+  --mg-ink-on-warn: var(--mg-raw-carbon-obsidian);
+  --mg-ink-on-danger: var(--mg-raw-carbon-obsidian);
+
+  --mg-accent-primary: var(--mg-raw-ember-coral);
+  --mg-accent-hover: var(--mg-raw-ember-coral-hover);
+  --mg-accent-active: var(--mg-raw-ember-coral-active);
+  --mg-accent-solar: var(--mg-raw-solar-core);
+  --mg-accent-solar-text: var(--mg-raw-solar-core);
+  --mg-accent-tint: var(--mg-raw-ember-coral-tint);
+  --mg-accent-border: var(--mg-raw-ember-coral);
+  --mg-accent-focus-ring: var(--mg-raw-ember-coral);
+
+  --mg-status-pass-fg: var(--mg-raw-patinated-verdigris);
+  --mg-status-pass-text: var(--mg-raw-patinated-verdigris);
+  --mg-status-pass-fill: var(--mg-raw-patinated-verdigris);
+  --mg-status-pass-on-fill: var(--mg-raw-carbon-obsidian);
+  --mg-status-pass-tint: var(--mg-raw-patinated-verdigris-tint);
+  --mg-status-pass-border: var(--mg-raw-patinated-verdigris);
+
+  --mg-status-warn-fg: var(--mg-raw-solar-core);
+  --mg-status-warn-text: var(--mg-raw-solar-core);
+  --mg-status-warn-fill: var(--mg-raw-solar-core);
+  --mg-status-warn-on-fill: var(--mg-raw-carbon-obsidian);
+  --mg-status-warn-tint: var(--mg-raw-solar-warn-tint);
+  --mg-status-warn-border: var(--mg-raw-solar-core);
+
+  --mg-status-danger-fg: var(--mg-raw-luminous-danger);
+  --mg-status-danger-text: var(--mg-raw-luminous-danger);
+  --mg-status-danger-fill: var(--mg-raw-luminous-danger);
+  --mg-status-danger-on-fill: var(--mg-raw-carbon-obsidian);
+  --mg-status-danger-tint: var(--mg-raw-luminous-danger-tint);
+  --mg-status-danger-border: var(--mg-raw-luminous-danger);
+
+  --mg-border-subtle: var(--mg-raw-obsidian-seam);
+  --mg-border-interactive: var(--mg-raw-dark-border-interactive);
+  --mg-border-focus: var(--mg-raw-ember-coral);
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --mg-duration-fast: var(--mg-duration-instant);
+    --mg-duration-normal: var(--mg-duration-instant);
+  }
+}
+
+
+    /* -----------------------------------------------------------------------
+     * Brand Book Architectural Styling (0px corners, 8u grid, substrate grain)
+     * ----------------------------------------------------------------------- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--mg-surface-canvas);
+      color: var(--mg-ink-primary);
+      font-family: var(--mg-font-sans);
+      font-size: 16px;
+      line-height: var(--mg-leading-normal);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      position: relative;
+      min-height: 100vh;
+      background-color: var(--mg-surface-canvas);
+      color: var(--mg-ink-primary);
+      overflow-x: hidden;
+    }
+
+    /* S2 Atmosphere: composed continuous substrate across the entire scroll */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        radial-gradient(ellipse 70% 48% at 78% 12%, rgba(232, 93, 53, 0.08), transparent 72%),
+        radial-gradient(ellipse 60% 45% at 14% 72%, rgba(247, 200, 68, 0.045), transparent 70%);
+    }
+
+    :root[data-theme="light"] body::before {
+      background-image:
+        radial-gradient(ellipse 70% 48% at 78% 12%, rgba(184, 55, 24, 0.055), transparent 72%),
+        radial-gradient(ellipse 60% 45% at 14% 72%, rgba(150, 98, 6, 0.04), transparent 70%);
+    }
+
+    /* Subtle low-opacity paper/obsidian grain strictly on substrate behind content */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    }
+
+    :root[data-theme="light"] body::after {
+      opacity: 0.028;
+    }
+
+    .site-shell {
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 var(--mg-space-6);
+    }
+
+    /* Focus visibility (X14) */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: var(--mg-border-focus-width) solid var(--mg-border-focus);
+      outline-offset: var(--mg-focus-offset);
+    }
+
+    /* -----------------------------------------------------------------------
+     * S6 Treated Navigation Bar
+     * ----------------------------------------------------------------------- */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: var(--mg-surface-canvas);
+      border-bottom: 1px solid var(--mg-surface-seam);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--mg-space-4);
+      height: 72px;
+    }
+
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--mg-ink-primary);
+      flex-shrink: 0;
+    }
+
+    .nav-brand-mark {
+      width: 28px;
+      height: 28px;
+      display: block;
+    }
+
+    .nav-brand-word {
+      height: 20px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--mg-space-1);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      font-size: var(--mg-text-sm);
+      font-weight: var(--mg-weight-medium);
+      color: var(--mg-ink-secondary);
+      text-decoration: none;
+      transition: color var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .nav-link:hover {
+      color: var(--mg-ink-primary);
+    }
+
+    .nav-link.is-active {
+      color: var(--mg-ink-primary);
+      font-weight: var(--mg-weight-semibold);
+    }
+
+    /* Stepped pixel underline on active nav (never K19 lone dot) */
+    .nav-link.is-active::after {
+      content: "";
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 2px;
+      height: 2px;
+      background-color: var(--mg-accent-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--mg-space-3);
+      flex-shrink: 0;
+    }
+
+    .theme-switch {
+      display: inline-flex;
+      border: 1px solid var(--mg-border-interactive);
+      background-color: var(--mg-surface-elevated);
+    }
+
+    .theme-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--mg-ink-secondary);
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-xs);
+      font-weight: var(--mg-weight-semibold);
+      padding: 7px 12px;
+      cursor: pointer;
+      transition: background-color var(--mg-duration-fast) var(--mg-ease-standard), color var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .theme-btn[aria-pressed="true"] {
+      background-color: var(--mg-accent-primary);
+      color: var(--mg-ink-on-accent);
+    }
+
+    /* -----------------------------------------------------------------------
+     * S5 Bespoke Silhouette: Stepped 8u Pixel-Bracket Frame
+     * ----------------------------------------------------------------------- */
+    .pixel-frame {
+      position: relative;
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+    }
+
+    .pixel-frame::before,
+    .pixel-frame::after {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      pointer-events: none;
+    }
+
+    .pixel-frame::before {
+      top: -1px;
+      left: -1px;
+      border-top: 2px solid var(--mg-accent-primary);
+      border-left: 2px solid var(--mg-accent-primary);
+    }
+
+    .pixel-frame::after {
+      bottom: -1px;
+      right: -1px;
+      border-bottom: 2px solid var(--mg-accent-solar-text);
+      border-right: 2px solid var(--mg-accent-solar-text);
+    }
+
+    /* -----------------------------------------------------------------------
+     * Hero Section (Owns the Fold + S1 Interactive Spark Workbench)
+     * ----------------------------------------------------------------------- */
+    .hero {
+      min-height: clamp(640px, calc(100vh - 72px), 840px);
+      display: flex;
+      align-items: center;
+      padding: var(--mg-space-12) 0 var(--mg-space-12);
+      border-bottom: 1px solid var(--mg-surface-seam);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: var(--mg-space-12);
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: var(--mg-text-sm);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-accent-primary);
+      letter-spacing: 0.02em;
+      margin: 0 0 var(--mg-space-4);
+    }
+
+    .hero-kicker-step {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background-color: var(--mg-accent-primary);
+    }
+
+    .hero-title {
+      margin: 0 0 var(--mg-space-6);
+      font-family: var(--mg-font-display);
+      font-size: clamp(2.35rem, 4.1vw, 3.6rem);
+      font-weight: var(--mg-weight-bold);
+      line-height: 1.08;
+      letter-spacing: var(--mg-tracking-display);
+      color: var(--mg-ink-primary);
+      max-width: 15ch;
+    }
+
+    .hero-title-accent {
+      color: var(--mg-accent-primary);
+    }
+
+    .hero-lead {
+      margin: 0 0 var(--mg-space-6);
+      font-size: var(--mg-text-lg);
+      line-height: var(--mg-leading-relaxed);
+      color: var(--mg-ink-secondary);
+      max-width: 52ch;
+    }
+
+    .hero-quote {
+      margin: 0 0 var(--mg-space-8);
+      padding: var(--mg-space-4) var(--mg-space-6);
+      background-color: var(--mg-surface-recessed);
+      border-left: 3px solid var(--mg-accent-solar-text);
+    }
+
+    .hero-quote blockquote {
+      margin: 0 0 6px;
+      font-size: var(--mg-text-base);
+      font-weight: var(--mg-weight-medium);
+      color: var(--mg-ink-primary);
+    }
+
+    .hero-quote cite {
+      font-style: normal;
+      font-size: var(--mg-text-xs);
+      color: var(--mg-ink-muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--mg-space-6);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-sm);
+      font-weight: var(--mg-weight-semibold);
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--mg-duration-fast) var(--mg-ease-standard),
+                  border-color var(--mg-duration-fast) var(--mg-ease-standard),
+                  color var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .btn-primary {
+      background-color: var(--mg-accent-primary);
+      color: var(--mg-ink-on-accent);
+      border-color: var(--mg-accent-primary);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--mg-accent-hover);
+      border-color: var(--mg-accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--mg-surface-elevated);
+      color: var(--mg-ink-primary);
+      border-color: var(--mg-border-interactive);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--mg-surface-recessed);
+      border-color: var(--mg-ink-primary);
+    }
+
+    .action-inline {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      padding: 6px 2px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-sm);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-ink-primary);
+      cursor: pointer;
+      border-bottom: 1px solid var(--mg-border-interactive);
+      transition: color var(--mg-duration-fast) var(--mg-ease-standard),
+                  border-color var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .action-inline:hover {
+      color: var(--mg-accent-primary);
+      border-bottom-color: var(--mg-accent-primary);
+    }
+
+    .btn-sm {
+      padding: 6px 11px;
+      font-size: var(--mg-text-xs);
+    }
+
+    @keyframes emberCorePulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.86; }
+    }
+
+    #wbCore {
+      animation: emberCorePulse 3.6s var(--mg-ease-standard) infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #wbCore { animation: none; }
+    }
+
+    /* S1 Signature Workbench + S3 Layered Depth */
+    .workbench-wrap {
+      position: relative;
+      padding-top: 14px;
+    }
+
+    .workbench-tab-header {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-left: var(--mg-space-6);
+      margin-bottom: -1px;
+      padding: 7px 14px;
+      background-color: var(--mg-surface-recessed);
+      border: 1px solid var(--mg-surface-seam);
+      border-bottom-color: var(--mg-surface-recessed);
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+      color: var(--mg-ink-primary);
+    }
+
+    .workbench-tab-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--mg-accent-primary);
+    }
+
+    .workbench {
+      position: relative;
+      z-index: 1;
+      background-color: var(--mg-surface-recessed);
+      border: 1px solid var(--mg-surface-seam);
+      padding: var(--mg-space-6);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    }
+
+    :root[data-theme="light"] .workbench {
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+
+    .workbench-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 312px;
+      background-color: var(--mg-surface-canvas);
+      border: 1px solid var(--mg-surface-seam);
+      margin-bottom: var(--mg-space-4);
+      padding: var(--mg-space-6);
+    }
+
+    .workbench-svg {
+      width: 240px;
+      height: 240px;
+      display: block;
+    }
+
+    .workbench-svg g {
+      transition: opacity var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .workbench-terminal {
+      display: none;
+      width: 100%;
+      max-width: 480px;
+      background-color: #0D0C0F;
+      color: #F5F2EB;
+      border: 1px solid #2A2633;
+      padding: 20px;
+      font-family: var(--mg-font-mono);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .workbench-terminal.is-visible {
+      display: block;
+    }
+
+    .workbench-terminal-row {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .workbench-ansi-art {
+      margin: 0;
+      font-family: var(--mg-font-mono);
+      font-size: 13px;
+      line-height: 1.05;
+      letter-spacing: 0;
+      white-space: pre;
+      flex-shrink: 0;
+    }
+
+    .workbench-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: var(--mg-space-4);
+    }
+
+    .wb-toggle {
+      appearance: none;
+      border: 1px solid var(--mg-border-interactive);
+      background-color: var(--mg-surface-elevated);
+      color: var(--mg-ink-secondary);
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-xs);
+      font-weight: var(--mg-weight-semibold);
+      padding: 7px 12px;
+      cursor: pointer;
+      transition: background-color var(--mg-duration-fast) var(--mg-ease-standard),
+                  color var(--mg-duration-fast) var(--mg-ease-standard),
+                  border-color var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .wb-toggle[aria-pressed="true"] {
+      background-color: var(--mg-surface-accent-tint);
+      border-color: var(--mg-accent-primary);
+      color: var(--mg-ink-primary);
+    }
+
+    .workbench-readout {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1.15fr;
+      gap: var(--mg-space-3);
+      padding-top: var(--mg-space-3);
+      border-top: 1px solid var(--mg-surface-seam);
+    }
+
+    .readout-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .readout-label {
+      font-size: var(--mg-text-xs);
+      color: var(--mg-ink-muted);
+    }
+
+    .readout-val {
+      font-family: var(--mg-font-mono);
+      font-size: 11px;
+      color: var(--mg-ink-primary);
+      white-space: nowrap;
+    }
+
+    /* -----------------------------------------------------------------------
+     * Section Anatomy (Inline tabular index, zero L6 mono-eyebrow-over-H2)
+     * ----------------------------------------------------------------------- */
+    .section {
+      padding: var(--mg-space-20) 0;
+      border-bottom: 1px solid var(--mg-surface-seam);
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--mg-space-8);
+      align-items: baseline;
+      margin-bottom: var(--mg-space-12);
+    }
+
+    .section-heading-row {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+    }
+
+    .section-index {
+      font-family: var(--mg-font-display);
+      font-size: var(--mg-text-xl);
+      font-weight: var(--mg-weight-bold);
+      font-variant-numeric: tabular-nums;
+      color: var(--mg-accent-primary);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--mg-font-display);
+      font-size: var(--mg-text-3xl);
+      font-weight: var(--mg-weight-bold);
+      line-height: var(--mg-leading-tight);
+      letter-spacing: var(--mg-tracking-tight);
+      color: var(--mg-ink-primary);
+    }
+
+    .section-summary {
+      margin: 0;
+      font-size: var(--mg-text-base);
+      line-height: var(--mg-leading-relaxed);
+      color: var(--mg-ink-secondary);
+      max-width: 58ch;
+    }
+
+    /* -----------------------------------------------------------------------
+     * Section 02: Identity Suite & 16px-256px Scale Tester
+     * ----------------------------------------------------------------------- */
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--mg-space-4);
+      margin-bottom: var(--mg-space-6);
+      padding: var(--mg-space-4);
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+    }
+
+    .segmented {
+      display: inline-flex;
+      flex-wrap: wrap;
+      border: 1px solid var(--mg-border-interactive);
+      background-color: var(--mg-surface-canvas);
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: 0;
+      border-right: 1px solid var(--mg-surface-seam);
+      background: transparent;
+      color: var(--mg-ink-secondary);
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-xs);
+      font-weight: var(--mg-weight-semibold);
+      padding: 8px 14px;
+      cursor: pointer;
+    }
+
+    .seg-btn:last-child {
+      border-right: 0;
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background-color: var(--mg-accent-primary);
+      color: var(--mg-ink-on-accent);
+    }
+
+    .suite-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--mg-space-6);
+      margin-bottom: var(--mg-space-8);
+    }
+
+    .suite-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+    }
+
+    .suite-card--mark { grid-column: span 4; }
+    .suite-card--horiz { grid-column: span 8; }
+    .suite-card--stacked { grid-column: span 6; }
+    .suite-card--emblem { grid-column: span 6; }
+
+    .suite-preview {
+      flex: 1;
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--mg-space-8);
+      transition: background-color var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .suite-preview[data-bg="dark"] { background-color: #0D0C0F; }
+    .suite-preview[data-bg="light"] { background-color: #F7F4EE; }
+    .suite-preview[data-bg="mono-black"] { background-color: #FFFFFF; }
+    .suite-preview[data-bg="mono-white"] { background-color: #000000; }
+
+    .suite-preview svg {
+      max-width: 100%;
+      max-height: 184px;
+      height: auto;
+      display: block;
+    }
+
+    .suite-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--mg-space-3);
+      padding: var(--mg-space-4);
+      border-top: 1px solid var(--mg-surface-seam);
+      background-color: var(--mg-surface-elevated);
+    }
+
+    .suite-name {
+      font-size: var(--mg-text-sm);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-ink-primary);
+    }
+
+    .suite-dim {
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+      color: var(--mg-ink-muted);
+    }
+
+    .suite-actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Scale Tester Strip */
+    .scale-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--mg-space-6);
+      align-items: center;
+      padding: var(--mg-space-6);
+      background-color: var(--mg-surface-recessed);
+      border: 1px solid var(--mg-surface-seam);
+    }
+
+    .scale-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: var(--mg-space-6);
+    }
+
+    .scale-stop {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .scale-stop svg {
+      display: block;
+      image-rendering: pixelated;
+    }
+
+    .scale-label {
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-xs);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-ink-muted);
+    }
+
+    .scale-live-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--mg-space-3);
+      padding: var(--mg-space-4) var(--mg-space-6);
+      background-color: var(--mg-surface-canvas);
+      border: 1px solid var(--mg-surface-seam);
+      min-width: 240px;
+    }
+
+    .scale-slider {
+      width: 100%;
+      accent-color: var(--mg-accent-primary);
+      cursor: pointer;
+    }
+
+    /* -----------------------------------------------------------------------
+     * Section 03: Color System & Verified Contrast Matrix
+     * ----------------------------------------------------------------------- */
+    .palette-columns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--mg-space-8);
+      margin-bottom: var(--mg-space-8);
+    }
+
+    .palette-ledger {
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+      padding: var(--mg-space-6);
+    }
+
+    .palette-ledger-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: var(--mg-space-4);
+      padding-bottom: var(--mg-space-3);
+      border-bottom: 1px solid var(--mg-surface-seam);
+    }
+
+    .palette-ledger-title {
+      margin: 0;
+      font-size: var(--mg-text-xl);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-ink-primary);
+    }
+
+    .swatch-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .swatch-btn {
+      width: 100%;
+      appearance: none;
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: var(--mg-space-4);
+      padding: 10px 12px;
+      background-color: var(--mg-surface-canvas);
+      border: 1px solid var(--mg-surface-seam);
+      text-align: left;
+      cursor: pointer;
+      color: var(--mg-ink-primary);
+      transition: border-color var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .swatch-btn:hover {
+      border-color: var(--mg-border-interactive);
+    }
+
+    .swatch-chip {
+      width: 44px;
+      height: 32px;
+      border: 1px solid var(--mg-border-interactive);
+    }
+
+    .swatch-name {
+      display: block;
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-sm);
+      font-weight: var(--mg-weight-semibold);
+    }
+
+    .swatch-role {
+      display: block;
+      font-size: var(--mg-text-xs);
+      color: var(--mg-ink-secondary);
+    }
+
+    .swatch-hex {
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+      color: var(--mg-ink-primary);
+      text-align: right;
+    }
+
+    .swatch-ratio {
+      display: block;
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+      color: var(--mg-status-pass-fg);
+    }
+
+    /* Contrast Audit Table + Pair Tester */
+    .audit-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: var(--mg-space-6);
+      align-items: stretch;
+    }
+
+    .audit-table-wrap,
+    .voice-table-wrap {
+      min-width: 0;
+      max-width: 100%;
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+      overflow-x: auto;
+    }
+
+    .hero-grid > *,
+    .section-header > *,
+    .palette-columns > *,
+    .audit-split > *,
+    .type-layout > *,
+    .rules-grid > *,
+    .suite-grid > *,
+    .repo-grid > *,
+    .evo-strip > * {
+      min-width: 0;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: var(--mg-text-sm);
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--mg-surface-seam);
+      vertical-align: top;
+    }
+
+    .data-table th {
+      font-size: var(--mg-text-xs);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-ink-secondary);
+      background-color: var(--mg-surface-recessed);
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .mono-data {
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+    }
+
+    .pass-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+      background-color: var(--mg-surface-pass-tint);
+      color: var(--mg-status-pass-text);
+      border: 1px solid var(--mg-status-pass-border);
+    }
+
+    .pair-tester {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: var(--mg-space-6);
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+      gap: var(--mg-space-4);
+    }
+
+    .pair-selects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--mg-space-3);
+    }
+
+    .field-label {
+      display: block;
+      font-size: var(--mg-text-xs);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-ink-secondary);
+      margin-bottom: 6px;
+    }
+
+    .select-ctrl {
+      width: 100%;
+      padding: 8px 10px;
+      background-color: var(--mg-surface-canvas);
+      color: var(--mg-ink-primary);
+      border: 1px solid var(--mg-border-interactive);
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+    }
+
+    .pair-preview {
+      padding: var(--mg-space-6);
+      border: 1px solid var(--mg-surface-seam);
+      min-height: 140px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* -----------------------------------------------------------------------
+     * Section 04: Typography & Voice
+     * ----------------------------------------------------------------------- */
+    .type-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--mg-space-6);
+      margin-bottom: var(--mg-space-8);
+    }
+
+    .type-specimen {
+      padding: var(--mg-space-6);
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+    }
+
+    .specimen-sample {
+      margin: var(--mg-space-4) 0;
+      font-size: var(--mg-text-3xl);
+      font-weight: var(--mg-weight-bold);
+      line-height: var(--mg-leading-tight);
+      letter-spacing: var(--mg-tracking-display);
+      color: var(--mg-ink-primary);
+    }
+
+    .specimen-mono {
+      margin: var(--mg-space-4) 0;
+      padding: var(--mg-space-4);
+      background-color: var(--mg-surface-recessed);
+      border: 1px solid var(--mg-surface-seam);
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-sm);
+      line-height: 1.5;
+      color: var(--mg-ink-primary);
+      overflow-x: auto;
+    }
+
+    /* merged into .audit-table-wrap, .voice-table-wrap */
+
+    /* -----------------------------------------------------------------------
+     * Section 05: Sub-Brand Architecture & GitHub Markup
+     * ----------------------------------------------------------------------- */
+    .repo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--mg-space-4);
+      margin-bottom: var(--mg-space-8);
+    }
+
+    .repo-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: var(--mg-space-6);
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+      gap: var(--mg-space-4);
+    }
+
+    .repo-item[hidden] {
+      display: none;
+    }
+
+    .repo-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .repo-name {
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-base);
+      font-weight: var(--mg-weight-bold);
+      color: var(--mg-ink-primary);
+    }
+
+    .repo-layer {
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-xs);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-accent-primary);
+    }
+
+    .repo-desc {
+      margin: 0;
+      font-size: var(--mg-text-sm);
+      color: var(--mg-ink-secondary);
+      line-height: var(--mg-leading-normal);
+    }
+
+    .repo-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: var(--mg-space-3);
+      border-top: 1px solid var(--mg-surface-seam);
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+      color: var(--mg-ink-primary);
+    }
+
+    .code-snippet-box {
+      min-width: 0;
+      max-width: 100%;
+      background-color: var(--mg-surface-recessed);
+      border: 1px solid var(--mg-surface-seam);
+      padding: var(--mg-space-6);
+    }
+
+    .code-snippet-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--mg-space-4);
+      margin-bottom: var(--mg-space-3);
+    }
+
+    .code-pre {
+      margin: 0;
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+      line-height: 1.55;
+      color: var(--mg-ink-primary);
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    /* -----------------------------------------------------------------------
+     * Section 06: Do's & Don'ts + Evolution Archive
+     * ----------------------------------------------------------------------- */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--mg-space-6);
+      margin-bottom: var(--mg-space-12);
+    }
+
+    .rule-col {
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+      padding: var(--mg-space-6);
+    }
+
+    .rule-col-title {
+      margin: 0 0 var(--mg-space-4);
+      font-size: var(--mg-text-lg);
+      font-weight: var(--mg-weight-semibold);
+      padding-bottom: var(--mg-space-3);
+      border-bottom: 1px solid var(--mg-surface-seam);
+    }
+
+    .rule-col-title--do { color: var(--mg-status-pass-fg); }
+    .rule-col-title--dont { color: var(--mg-status-danger-fg); }
+
+    .rule-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: var(--mg-space-3);
+    }
+
+    .rule-list li {
+      display: grid;
+      grid-template-columns: 56px minmax(0, 1fr);
+      gap: var(--mg-space-3);
+      align-items: center;
+      padding: 10px 12px;
+      background-color: var(--mg-surface-canvas);
+      border: 1px solid var(--mg-surface-seam);
+      font-size: var(--mg-text-sm);
+      color: var(--mg-ink-secondary);
+    }
+
+    .rule-thumb {
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--mg-surface-recessed);
+      border: 1px solid var(--mg-surface-seam);
+    }
+
+    .evo-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--mg-space-4);
+    }
+
+    .evo-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--mg-surface-elevated);
+      border: 1px solid var(--mg-surface-seam);
+      padding: var(--mg-space-4);
+      gap: var(--mg-space-3);
+    }
+
+    .evo-card--locked {
+      border-color: var(--mg-accent-primary);
+      background-color: var(--mg-surface-accent-tint);
+    }
+
+    .evo-stage {
+      height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #0D0C0F;
+      border: 1px solid var(--mg-surface-seam);
+    }
+
+    .evo-stage svg {
+      width: 76px;
+      height: 76px;
+      display: block;
+    }
+
+    .evo-ver {
+      font-family: var(--mg-font-sans);
+      font-size: var(--mg-text-xs);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-accent-primary);
+    }
+
+    .evo-name {
+      font-size: var(--mg-text-sm);
+      font-weight: var(--mg-weight-semibold);
+      color: var(--mg-ink-primary);
+    }
+
+    .evo-note {
+      margin: 0;
+      font-size: var(--mg-text-xs);
+      color: var(--mg-ink-secondary);
+      line-height: 1.45;
+    }
+
+    /* -----------------------------------------------------------------------
+     * Footer (L20 Premium Pair: deliberate anchored wordmark)
+     * ----------------------------------------------------------------------- */
+    .site-footer {
+      padding: var(--mg-space-12) 0 var(--mg-space-12);
+      background-color: var(--mg-surface-recessed);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--mg-space-6);
+    }
+
+    .footer-wordmark {
+      height: 44px;
+      width: auto;
+      display: block;
+    }
+
+    .footer-meta {
+      font-size: var(--mg-text-sm);
+      color: var(--mg-ink-secondary);
+    }
+
+    .copy-toast {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 60;
+      padding: 10px 16px;
+      background-color: var(--mg-ink-primary);
+      color: var(--mg-surface-canvas);
+      font-family: var(--mg-font-mono);
+      font-size: var(--mg-text-xs);
+      border: 1px solid var(--mg-accent-primary);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--mg-duration-fast) var(--mg-ease-standard);
+    }
+
+    .copy-toast.is-shown {
+      opacity: 1;
+    }
+
+    /* -----------------------------------------------------------------------
+     * Responsive Breakpoints (verified at 390x844 mobile)
+     * ----------------------------------------------------------------------- */
+    @media (max-width: 1040px) {
+      .hero-grid,
+      .section-header,
+      .palette-columns,
+      .audit-split,
+      .type-layout,
+      .rules-grid {
+        grid-template-columns: 1fr;
+      }
+      .suite-card--mark,
+      .suite-card--horiz,
+      .suite-card--stacked,
+      .suite-card--emblem {
+        grid-column: span 12;
+      }
+      .repo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .evo-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 0 var(--mg-space-4);
+      }
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        min-height: auto;
+        padding: var(--mg-space-8) 0;
+      }
+      .nav-brand-word {
+        height: 16px;
+      }
+      .theme-btn {
+        padding: 6px 9px;
+      }
+      .workbench-readout {
+        grid-template-columns: 1fr;
+      }
+      .workbench-terminal-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .scale-panel {
+        grid-template-columns: 1fr;
+      }
+      .repo-grid,
+      .evo-strip,
+      .pair-selects {
+        grid-template-columns: 1fr;
+      }
+      .data-table thead {
+        display: none;
+      }
+      .data-table,
+      .data-table tbody,
+      .data-table tr,
+      .data-table td {
+        display: block;
+        width: 100%;
+      }
+      .data-table tr {
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--mg-surface-seam);
+      }
+      .data-table tr:last-child {
+        border-bottom: 0;
+      }
+      .data-table td {
+        padding: 4px 0;
+        border-bottom: 0;
+        white-space: normal;
+        word-break: break-word;
+      }
+      .data-table td[data-label]::before {
+        content: attr(data-label) ": ";
+        font-family: var(--mg-font-sans);
+        font-size: var(--mg-text-xs);
+        font-weight: var(--mg-weight-semibold);
+        color: var(--mg-ink-muted);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="site-shell" id="top">
+    <header class="top-nav">
+      <div class="container nav-inner">
+        <a href="#top" class="nav-brand" aria-label="Magitech Brand Book Home">
+          <svg class="nav-brand-mark" viewBox="0 0 128 128" aria-hidden="true">
+            <path class="spark-ember" fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
+            <path class="spark-core" fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
+            <path class="spark-eyes" fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
+          </svg>
+          <svg class="nav-brand-word" viewBox="0 0 460 100" aria-hidden="true">
+            <path fill="var(--mg-ink-primary)" d="M45.5,23.75h7.5v7.5h-7.5zM75.5,23.75h7.5v7.5h-7.5zM102.5,23.75h22.5v7.5h-22.5zM152,23.75h30v7.5h-30zM194,23.75h22.5v7.5h-22.5zM228.5,23.75h37.5v7.5h-37.5zM278,23.75h37.5v7.5h-37.5zM335,23.75h30v7.5h-30zM377,23.75h7.5v7.5h-7.5zM407,23.75h7.5v7.5h-7.5zM45.5,31.25h15v7.5h-15zM68,31.25h15v7.5h-15zM95,31.25h7.5v7.5h-7.5zM125,31.25h7.5v7.5h-7.5zM144.5,31.25h7.5v7.5h-7.5zM201.5,31.25h7.5v7.5h-7.5zM243.5,31.25h7.5v7.5h-7.5zM278,31.25h7.5v7.5h-7.5zM327.5,31.25h7.5v7.5h-7.5zM377,31.25h7.5v7.5h-7.5zM407,31.25h7.5v7.5h-7.5zM45.5,38.75h7.5v7.5h-7.5zM60.5,38.75h7.5v7.5h-7.5zM75.5,38.75h7.5v7.5h-7.5zM95,38.75h7.5v7.5h-7.5zM125,38.75h7.5v7.5h-7.5zM144.5,38.75h7.5v7.5h-7.5zM201.5,38.75h7.5v7.5h-7.5zM243.5,38.75h7.5v7.5h-7.5zM278,38.75h7.5v7.5h-7.5zM327.5,38.75h7.5v7.5h-7.5zM377,38.75h7.5v7.5h-7.5zM407,38.75h7.5v7.5h-7.5zM45.5,46.25h7.5v7.5h-7.5zM60.5,46.25h7.5v7.5h-7.5zM75.5,46.25h7.5v7.5h-7.5zM95,46.25h37.5v7.5h-37.5zM144.5,46.25h7.5v7.5h-7.5zM159.5,46.25h22.5v7.5h-22.5zM201.5,46.25h7.5v7.5h-7.5zM243.5,46.25h7.5v7.5h-7.5zM278,46.25h30v7.5h-30zM327.5,46.25h7.5v7.5h-7.5zM377,46.25h37.5v7.5h-37.5zM45.5,53.75h7.5v7.5h-7.5zM75.5,53.75h7.5v7.5h-7.5zM95,53.75h7.5v7.5h-7.5zM125,53.75h7.5v7.5h-7.5zM144.5,53.75h7.5v7.5h-7.5zM174.5,53.75h7.5v7.5h-7.5zM201.5,53.75h7.5v7.5h-7.5zM243.5,53.75h7.5v7.5h-7.5zM278,53.75h7.5v7.5h-7.5zM327.5,53.75h7.5v7.5h-7.5zM377,53.75h7.5v7.5h-7.5zM407,53.75h7.5v7.5h-7.5zM45.5,61.25h7.5v7.5h-7.5zM75.5,61.25h7.5v7.5h-7.5zM95,61.25h7.5v7.5h-7.5zM125,61.25h7.5v7.5h-7.5zM144.5,61.25h7.5v7.5h-7.5zM174.5,61.25h7.5v7.5h-7.5zM201.5,61.25h7.5v7.5h-7.5zM243.5,61.25h7.5v7.5h-7.5zM278,61.25h7.5v7.5h-7.5zM327.5,61.25h7.5v7.5h-7.5zM377,61.25h7.5v7.5h-7.5zM407,61.25h7.5v7.5h-7.5zM45.5,68.75h7.5v7.5h-7.5zM75.5,68.75h7.5v7.5h-7.5zM95,68.75h7.5v7.5h-7.5zM125,68.75h7.5v7.5h-7.5zM152,68.75h30v7.5h-30zM194,68.75h22.5v7.5h-22.5zM243.5,68.75h7.5v7.5h-7.5zM278,68.75h37.5v7.5h-37.5zM335,68.75h30v7.5h-30zM377,68.75h7.5v7.5h-7.5zM407,68.75h7.5v7.5h-7.5z"/>
+          </svg>
+        </a>
+
+        <ul class="nav-links">
+          <li><a class="nav-link is-active" href="#identity">Identity</a></li>
+          <li><a class="nav-link" href="#color">Color</a></li>
+          <li><a class="nav-link" href="#type">Typography</a></li>
+          <li><a class="nav-link" href="#ecosystem">Ecosystem</a></li>
+          <li><a class="nav-link" href="#guardrails">Guardrails</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <div class="theme-switch" role="group" aria-label="Surface theme">
+            <button type="button" class="theme-btn" id="btnThemeDark" aria-pressed="true">Obsidian</button>
+            <button type="button" class="theme-btn" id="btnThemeLight" aria-pressed="false">Alabaster</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===================================================================
+           HERO + S1 INTERACTIVE SPARK PIXEL-GRID & MASCOT WORKBENCH
+           =================================================================== -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="hero-kicker">
+              <span class="hero-kicker-step" aria-hidden="true"></span>
+              <span>Magitech Identity Standard · 01 · Spark</span>
+            </p>
+            <h1 class="hero-title">
+              One fire familiar, from <span class="hero-title-accent">16px</span> tab to terminal.
+            </h1>
+            <p class="hero-lead">
+              Spark is Magitech's living 16x16 integer pixel-grid Fire Familiar. Constructed on an 8-unit module with zero hand motifs and zero rounded tiles, Spark serves as primary brand mark, favicon, and CLI companion across <span class="mono-data">animas</span>, <span class="mono-data">mth</span>, and <span class="mono-data">hsh</span>.
+            </p>
+            <div class="hero-quote">
+              <blockquote>"AI should feel a little like magic. The engineering behind it should earn your trust."</blockquote>
+              <cite>Arthur C. Clarke, Profiles of the Future (1962) · Magitech Positioning Anchor</cite>
+            </div>
+            <div class="hero-actions">
+              <a href="#identity" class="btn btn-primary">Explore Logo Suite</a>
+              <button type="button" class="action-inline" id="heroCopyMarkBtn">Copy Canonical SVG</button>
+            </div>
+          </div>
+
+          <div class="workbench-wrap">
+            <div class="workbench-tab-header">
+              <span class="workbench-tab-dot" aria-hidden="true"></span>
+              <span>spark-workbench :: 128x128 (8u = 1px)</span>
+            </div>
+            <div class="workbench pixel-frame">
+              <div class="workbench-stage" id="wbStage">
+                <svg class="workbench-svg" id="wbSvg" viewBox="0 0 128 128" role="img" aria-label="Interactive Spark 16x16 anatomy inspector">
+                  <!-- Circular crop guide r=256px (64u in 128u space) vs safe circle r=200.45px (50.11u) -->
+                  <g id="wbLayerCrop" opacity="0">
+                    <circle cx="64" cy="64" r="63.5" fill="none" stroke="var(--mg-border-interactive)" stroke-width="1" stroke-dasharray="3 3"/>
+                    <circle cx="64" cy="64" r="50.11" fill="none" stroke="var(--mg-status-pass-fg)" stroke-width="1"/>
+                  </g>
+
+                  <!-- Spark Sprite Layers -->
+                  <path id="wbOuter" fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
+                  <path id="wbCore" fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
+                  <path id="wbEyes" fill="var(--mg-surface-canvas)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
+
+                  <!-- Cavity & Eye Margin Highlight -->
+                  <g id="wbLayerCavity" opacity="0">
+                    <rect x="40" y="40" width="48" height="56" fill="none" stroke="var(--mg-status-pass-fg)" stroke-width="1.2" stroke-dasharray="2 2"/>
+                    <rect x="48" y="64" width="8" height="16" fill="none" stroke="var(--mg-accent-primary)" stroke-width="1.4"/>
+                    <rect x="72" y="64" width="8" height="16" fill="none" stroke="var(--mg-accent-primary)" stroke-width="1.4"/>
+                  </g>
+
+                  <!-- 16x16 Pixel Grid Overlay -->
+                  <g id="wbLayerGrid" opacity="0"></g>
+                </svg>
+
+                <!-- Terminal ANSI Sprite Mode -->
+                <div class="workbench-terminal" id="wbTerminal">
+                  <div style="color:#A19BA8; margin-bottom:12px;">home-swe-home (hsh) · /projects/magitech/agents-home</div>
+                  <div class="workbench-terminal-row">
+                    <pre class="workbench-ansi-art" id="wbAnsiPre"></pre>
+                    <div>
+                      <div style="color:#F5F2EB; font-weight:700; margin-bottom:6px;">Magitech hsh v0.5</div>
+                      <div style="color:#E85D35; margin-bottom:4px;">spark · animas-kernel · <span style="color:#F7C844;">ready</span></div>
+                      <div style="color:#A19BA8; font-size:12px; margin-bottom:8px;">coverage: 100% stmt + branch</div>
+                      <div style="color:#F5F2EB; font-size:12px;">&gt; uv run mth trace --verify</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="workbench-controls" role="group" aria-label="Workbench inspection layers">
+                <button type="button" class="wb-toggle" data-wb="grid" aria-pressed="true">16x16 Pixel Grid</button>
+                <button type="button" class="wb-toggle" data-wb="cavity" aria-pressed="false">Core &amp; Eye Cavity</button>
+                <button type="button" class="wb-toggle" data-wb="crop" aria-pressed="false">Circular Crop r=256</button>
+                <button type="button" class="wb-toggle" data-wb="mono" aria-pressed="false">1-Bit Monochrome</button>
+                <button type="button" class="wb-toggle" data-wb="ansi" aria-pressed="false">Terminal ANSI</button>
+              </div>
+
+              <div class="workbench-readout">
+                <div class="readout-item">
+                  <span class="readout-label">Grid Footprint</span>
+                  <span class="readout-val">cols 2..13 · rows 1..13</span>
+                </div>
+                <div class="readout-item">
+                  <span class="readout-label">Avatar Max Radius</span>
+                  <span class="readout-val">200.45px &lt;= 216px</span>
+                </div>
+                <div class="readout-item">
+                  <span class="readout-label">Eye Geometry</span>
+                  <span class="readout-val">2 x (1x2) @ cols 6,9</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SECTION 01: IDENTITY SUITE & 16px-256px SCALE TESTER
+           =================================================================== -->
+      <section class="section" id="identity">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-row">
+              <span class="section-index">01</span>
+              <h2 class="section-title">Canonical Vector Suite</h2>
+            </div>
+            <p class="section-summary">
+              All 22 production SVGs contain zero live text elements, zero filters, and zero gradients. Switch colorways below to inspect dark, light, and 1-bit cavity fidelity, or copy and download production files directly.
+            </p>
+          </div>
+
+          <div class="toolbar-row">
+            <div class="segmented" role="group" aria-label="Logo suite colorway">
+              <button type="button" class="seg-btn" data-suite-mode="dark" aria-pressed="true">Carbon Obsidian (Dark)</button>
+              <button type="button" class="seg-btn" data-suite-mode="light" aria-pressed="false">Warm Alabaster (Light)</button>
+              <button type="button" class="seg-btn" data-suite-mode="mono-black" aria-pressed="false">1-Bit Black</button>
+              <button type="button" class="seg-btn" data-suite-mode="mono-white" aria-pressed="false">1-Bit White</button>
+            </div>
+            <span class="mono-data" style="color: var(--mg-ink-secondary);">0 &lt;text&gt; · rsvg-convert exit 0 · 8u module</span>
+          </div>
+
+          <div class="suite-grid">
+            <article class="suite-card suite-card--mark">
+              <div class="suite-preview" id="prevMark" data-bg="dark"></div>
+              <div class="suite-meta">
+                <div>
+                  <div class="suite-name" id="labelMark">Spark Mark</div>
+                  <div class="suite-dim">128x128 · Bare Silhouette</div>
+                </div>
+                <div class="suite-actions">
+                  <button type="button" class="btn btn-secondary btn-sm" data-copy-asset="mark">Copy</button>
+                  <button type="button" class="btn btn-secondary btn-sm" data-dl-asset="mark">SVG</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="suite-card suite-card--horiz">
+              <div class="suite-preview" id="prevHoriz" data-bg="dark"></div>
+              <div class="suite-meta">
+                <div>
+                  <div class="suite-name" id="labelHoriz">Horizontal Lockup</div>
+                  <div class="suite-dim">640x160 · Min Width 120px</div>
+                </div>
+                <div class="suite-actions">
+                  <button type="button" class="btn btn-secondary btn-sm" data-copy-asset="horiz">Copy</button>
+                  <button type="button" class="btn btn-secondary btn-sm" data-dl-asset="horiz">SVG</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="suite-card suite-card--stacked">
+              <div class="suite-preview" id="prevStacked" data-bg="dark"></div>
+              <div class="suite-meta">
+                <div>
+                  <div class="suite-name" id="labelStacked">Stacked Lockup</div>
+                  <div class="suite-dim">540x320 · Min Width 100px</div>
+                </div>
+                <div class="suite-actions">
+                  <button type="button" class="btn btn-secondary btn-sm" data-copy-asset="stacked">Copy</button>
+                  <button type="button" class="btn btn-secondary btn-sm" data-dl-asset="stacked">SVG</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="suite-card suite-card--emblem">
+              <div class="suite-preview" id="prevEmblem" data-bg="dark"></div>
+              <div class="suite-meta">
+                <div>
+                  <div class="suite-name" id="labelEmblem">Monolith Emblem</div>
+                  <div class="suite-dim">512x512 · 86-Lineage Seal</div>
+                </div>
+                <div class="suite-actions">
+                  <button type="button" class="btn btn-secondary btn-sm" data-copy-asset="emblem">Copy</button>
+                  <button type="button" class="btn btn-secondary btn-sm" data-dl-asset="emblem">SVG</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="scale-panel">
+            <div class="scale-strip">
+              <div class="scale-stop">
+                <svg width="16" height="16" viewBox="0 0 128 128" aria-label="Spark at 16px">
+                  <rect width="128" height="128" fill="#0D0C0F"/>
+                  <path fill="#E85D35" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
+                  <path fill="#F7C844" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
+                  <path fill="#0D0C0F" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
+                </svg>
+                <span class="scale-label">16px</span>
+              </div>
+              <div class="scale-stop">
+                <svg width="32" height="32" viewBox="0 0 128 128" aria-label="Spark at 32px">
+                  <rect width="128" height="128" fill="#0D0C0F"/>
+                  <path fill="#E85D35" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
+                  <path fill="#F7C844" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
+                  <path fill="#0D0C0F" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
+                </svg>
+                <span class="scale-label">32px</span>
+              </div>
+              <div class="scale-stop">
+                <svg width="64" height="64" viewBox="0 0 128 128" aria-label="Spark at 64px">
+                  <path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
+                  <path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
+                  <path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
+                </svg>
+                <span class="scale-label">64px</span>
+              </div>
+              <div class="scale-stop">
+                <svg width="128" height="128" viewBox="0 0 128 128" aria-label="Spark at 128px">
+                  <path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
+                  <path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
+                  <path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
+                </svg>
+                <span class="scale-label">128px</span>
+              </div>
+            </div>
+
+            <div class="scale-live-box">
+              <div style="display:flex; width:100%; justify-content:space-between; align-items:center;">
+                <span class="field-label" style="margin:0;">Interactive Scale</span>
+                <span class="mono-data" id="scaleReadout">96px</span>
+              </div>
+              <div style="height:132px; display:flex; align-items:center; justify-content:center;">
+                <svg id="liveScaleSvg" width="96" height="96" viewBox="0 0 128 128" aria-label="Live scaled Spark mark">
+                  <path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
+                  <path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
+                  <path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
+                </svg>
+              </div>
+              <input class="scale-slider" id="scaleSlider" type="range" min="16" max="128" step="8" value="96" aria-label="Spark pixel size" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SECTION 02: COLOR SYSTEM & VERIFIED WCAG 2.1 MATRIX
+           =================================================================== -->
+      <section class="section" id="color">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-row">
+              <span class="section-index">02</span>
+              <h2 class="section-title">Mineral Surfaces &amp; Flame Tokens</h2>
+            </div>
+            <p class="section-summary">
+              Two calibrated surface floors, Carbon Obsidian and Warm Alabaster, paired with Ember and Solar accents plus Verdigris strictly for semantic pass telemetry. Click any swatch to copy its hex value.
+            </p>
+          </div>
+
+          <div class="palette-columns">
+            <div class="palette-ledger">
+              <div class="palette-ledger-head">
+                <h3 class="palette-ledger-title">Dark Mode · Carbon Obsidian</h3>
+                <span class="mono-data" style="color:var(--mg-ink-muted);">data-theme="dark"</span>
+              </div>
+              <div class="swatch-list">
+                <button type="button" class="swatch-btn" data-copy-hex="#0D0C0F">
+                  <span class="swatch-chip" style="background:#0D0C0F;"></span>
+                  <span><span class="swatch-name">Carbon Obsidian</span><span class="swatch-role">Canvas ground &amp; dark eye cutout</span></span>
+                  <span><span class="swatch-hex">#0D0C0F</span><span class="swatch-ratio">Base Ground</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#151319">
+                  <span class="swatch-chip" style="background:#151319;"></span>
+                  <span><span class="swatch-name">Obsidian Elevated</span><span class="swatch-role">Cards, panels, monolith body</span></span>
+                  <span><span class="swatch-hex">#151319</span><span class="swatch-ratio">16.49:1 w/ Chalk</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#F5F2EB">
+                  <span class="swatch-chip" style="background:#F5F2EB;"></span>
+                  <span><span class="swatch-name">Chalk</span><span class="swatch-role">Primary headings, body, wordmark</span></span>
+                  <span><span class="swatch-hex">#F5F2EB</span><span class="swatch-ratio">17.45:1 AAA</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#E85D35">
+                  <span class="swatch-chip" style="background:#E85D35;"></span>
+                  <span><span class="swatch-name">Ember Coral</span><span class="swatch-role">Spark outer flame, primary CTAs</span></span>
+                  <span><span class="swatch-hex">#E85D35</span><span class="swatch-ratio">5.62:1 AA</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#F7C844">
+                  <span class="swatch-chip" style="background:#F7C844;"></span>
+                  <span><span class="swatch-name">Solar Core</span><span class="swatch-role">Spark inner core, highlight telemetry</span></span>
+                  <span><span class="swatch-hex">#F7C844</span><span class="swatch-ratio">12.35:1 AAA</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#4AA896">
+                  <span class="swatch-chip" style="background:#4AA896;"></span>
+                  <span><span class="swatch-name">Patinated Verdigris</span><span class="swatch-role">CI pass badges (never inside Spark)</span></span>
+                  <span><span class="swatch-hex">#4AA896</span><span class="swatch-ratio">6.81:1 AA</span></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="palette-ledger">
+              <div class="palette-ledger-head">
+                <h3 class="palette-ledger-title">Light Mode · Warm Alabaster</h3>
+                <span class="mono-data" style="color:var(--mg-ink-muted);">data-theme="light"</span>
+              </div>
+              <div class="swatch-list">
+                <button type="button" class="swatch-btn" data-copy-hex="#F7F4EE">
+                  <span class="swatch-chip" style="background:#F7F4EE;"></span>
+                  <span><span class="swatch-name">Warm Alabaster Paper</span><span class="swatch-role">Canvas ground &amp; light README</span></span>
+                  <span><span class="swatch-hex">#F7F4EE</span><span class="swatch-ratio">Base Ground</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#EFECE4">
+                  <span class="swatch-chip" style="background:#EFECE4;"></span>
+                  <span><span class="swatch-name">Alabaster Elevated</span><span class="swatch-role">Cards, tonal surface containers</span></span>
+                  <span><span class="swatch-hex">#EFECE4</span><span class="swatch-ratio">15.81:1 w/ Ink</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#131215">
+                  <span class="swatch-chip" style="background:#131215;"></span>
+                  <span><span class="swatch-name">Obsidian Ink</span><span class="swatch-role">Primary copy, wordmark, light Spark eyes</span></span>
+                  <span><span class="swatch-hex">#131215</span><span class="swatch-ratio">17.00:1 AAA</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#B83718">
+                  <span class="swatch-chip" style="background:#B83718;"></span>
+                  <span><span class="swatch-name">Deep Ember</span><span class="swatch-role">Spark outer flame, light CTAs</span></span>
+                  <span><span class="swatch-hex">#B83718</span><span class="swatch-ratio">5.32:1 AA</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#966206">
+                  <span class="swatch-chip" style="background:#966206;"></span>
+                  <span><span class="swatch-name">Burnished Gold (AA Text)</span><span class="swatch-role">Light gold text (mark core uses #F0A824)</span></span>
+                  <span><span class="swatch-hex">#966206</span><span class="swatch-ratio">4.73:1 AA</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-copy-hex="#1E6C5F">
+                  <span class="swatch-chip" style="background:#1E6C5F;"></span>
+                  <span><span class="swatch-name">Deep Verdigris</span><span class="swatch-role">CI pass badges (never inside Spark)</span></span>
+                  <span><span class="swatch-hex">#1E6C5F</span><span class="swatch-ratio">5.68:1 AA</span></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="audit-split">
+            <div class="audit-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Token Pair (Foreground / Background)</th>
+                    <th>Light</th>
+                    <th>Dark</th>
+                    <th>Gate</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="mono-data" data-label="Pair">ink.primary / surface.canvas</td>
+                    <td class="mono-data" data-label="Light">17.00:1</td>
+                    <td class="mono-data" data-label="Dark">17.45:1</td>
+                    <td data-label="Gate"><span class="pass-badge">AAA PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono-data" data-label="Pair">ink.secondary / surface.canvas</td>
+                    <td class="mono-data" data-label="Light">6.62:1</td>
+                    <td class="mono-data" data-label="Dark">7.22:1</td>
+                    <td data-label="Gate"><span class="pass-badge">AA PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono-data" data-label="Pair">ink.muted / surface.recessed</td>
+                    <td class="mono-data" data-label="Light">5.00:1</td>
+                    <td class="mono-data" data-label="Dark">4.96:1</td>
+                    <td data-label="Gate"><span class="pass-badge">AA PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono-data" data-label="Pair">ink.onAccent / accent.primary</td>
+                    <td class="mono-data" data-label="Light">5.32:1</td>
+                    <td class="mono-data" data-label="Dark">5.62:1</td>
+                    <td data-label="Gate"><span class="pass-badge">AA PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono-data" data-label="Pair">accent.solarText / surface.canvas</td>
+                    <td class="mono-data" data-label="Light">4.73:1</td>
+                    <td class="mono-data" data-label="Dark">12.35:1</td>
+                    <td data-label="Gate"><span class="pass-badge">AA PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono-data" data-label="Pair">status.pass.fg / surface.canvas</td>
+                    <td class="mono-data" data-label="Light">5.68:1</td>
+                    <td class="mono-data" data-label="Dark">6.81:1</td>
+                    <td data-label="Gate"><span class="pass-badge">AA PASS</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono-data" data-label="Pair">border.interactive / surface.recessed</td>
+                    <td class="mono-data" data-label="Light">3.32:1</td>
+                    <td class="mono-data" data-label="Dark">3.64:1</td>
+                    <td data-label="Gate"><span class="pass-badge">UI PASS</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="pair-tester">
+              <div>
+                <h3 style="margin:0 0 6px; font-size:var(--mg-text-lg);">Live WCAG Contrast Tester</h3>
+                <p style="margin:0 0 14px; font-size:var(--mg-text-xs); color:var(--mg-ink-secondary);">
+                  Grounded in <span class="mono-data">tokens/contrast-audit.json</span> (170/170 verified pairs, 0 failures).
+                </p>
+                <div class="pair-selects">
+                  <div>
+                    <label class="field-label" for="fgSelect">Foreground</label>
+                    <select class="select-ctrl" id="fgSelect">
+                      <option value="#F5F2EB">Chalk (#F5F2EB)</option>
+                      <option value="#0D0C0F">Obsidian (#0D0C0F)</option>
+                      <option value="#E85D35">Ember Coral (#E85D35)</option>
+                      <option value="#F7C844">Solar Core (#F7C844)</option>
+                      <option value="#4AA896">Verdigris (#4AA896)</option>
+                      <option value="#131215">Obsidian Ink (#131215)</option>
+                      <option value="#B83718">Deep Ember (#B83718)</option>
+                      <option value="#966206">Burnished Gold (#966206)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="field-label" for="bgSelect">Background</label>
+                    <select class="select-ctrl" id="bgSelect">
+                      <option value="#0D0C0F">Carbon Obsidian (#0D0C0F)</option>
+                      <option value="#151319">Obsidian Elevated (#151319)</option>
+                      <option value="#E85D35">Ember Coral (#E85D35)</option>
+                      <option value="#F7F4EE">Warm Alabaster (#F7F4EE)</option>
+                      <option value="#EFECE4">Alabaster Elevated (#EFECE4)</option>
+                      <option value="#B83718">Deep Ember (#B83718)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pair-preview" id="pairPreview" style="background:#0D0C0F; color:#F5F2EB;">
+                <div style="font-size:var(--mg-text-base); font-weight:600;">Dependable infrastructure for autonomous systems.</div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+                  <span class="mono-data" id="pairRatio">Ratio: 17.45:1</span>
+                  <span class="mono-data" id="pairGrade">AAA (Body &amp; UI)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SECTION 03: TYPOGRAPHY & VOICE
+           =================================================================== -->
+      <section class="section" id="type">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-row">
+              <span class="section-index">03</span>
+              <h2 class="section-title">Anti-Slop Type &amp; Candid Copy</h2>
+            </div>
+            <p class="section-summary">
+              Neo-grotesque display and UI sans carries headlines, body copy, and controls. Monospace is restricted strictly to CLI commands, hex values, coordinates, and JSONL event telemetry.
+            </p>
+          </div>
+
+          <div class="type-layout">
+            <div class="type-specimen">
+              <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                <span style="font-weight:600; font-size:var(--mg-text-sm);">Display &amp; UI Sans</span>
+                <span class="mono-data" style="color:var(--mg-ink-muted);">--mg-font-display</span>
+              </div>
+              <p class="specimen-sample">Everything is a Component.</p>
+              <p style="margin:0 0 14px; font-size:var(--mg-text-sm); color:var(--mg-ink-secondary);">
+                Stack: <span class="mono-data">'Söhne', 'Switzer', 'Adwaita Sans', 'Nimbus Sans', system-ui, sans-serif</span>. Zero Google-shelf slop defaults across headings, prose, or navigation.
+              </p>
+              <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px; padding-top:12px; border-top:1px solid var(--mg-surface-seam);">
+                <div><span class="readout-label">Display</span><div class="mono-data">48px / 1.08</div></div>
+                <div><span class="readout-label">Section H2</span><div class="mono-data">36px / 1.10</div></div>
+                <div><span class="readout-label">Body</span><div class="mono-data">16px / 1.50</div></div>
+              </div>
+            </div>
+
+            <div class="type-specimen">
+              <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                <span style="font-weight:600; font-size:var(--mg-text-sm);">Technical Monospace (Data Only)</span>
+                <span class="mono-data" style="color:var(--mg-ink-muted);">--mg-font-mono</span>
+              </div>
+              <pre class="specimen-mono">uv run pytest --cov=animas --cov-fail-under=100 --cov-branch
+event: tools/pre-execute · approval: sha256:9f4c...e21b
+projection: derive_messages(log_path) -> deterministic</pre>
+              <p style="margin:0; font-size:var(--mg-text-sm); color:var(--mg-ink-secondary);">
+                Stack: <span class="mono-data">'Berkeley Mono', 'iA Writer Mono S', 'Adwaita Mono', ui-monospace</span>. Never apply monospace to marketing captions or copyright lines.
+              </p>
+            </div>
+          </div>
+
+          <div class="voice-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:18%;">Context</th>
+                  <th style="width:41%;">Avoid (AI Hype / Fake Metrics)</th>
+                  <th style="width:41%;">Magitech Voice (Precise &amp; Verifiable)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Context"><strong>Organization</strong></td>
+                  <td data-label="Avoid" style="color:var(--mg-ink-muted);">"Supercharge your AI workflows with seamless autonomous magic at 10x velocity."</td>
+                  <td data-label="Magitech Voice">"Dependable infrastructure for autonomous systems."</td>
+                </tr>
+                <tr>
+                  <td data-label="Context"><strong>Agent Runtime</strong></td>
+                  <td data-label="Avoid" style="color:var(--mg-ink-muted);">"Next-gen intelligent orchestration built with 99.9% smarter reasoning."</td>
+                  <td data-label="Magitech Voice">"Built on <span class="mono-data">animas</span>, <span class="mono-data">magitech-harness</span> persists turns as an append-only JSONL log and reconstructs history with <span class="mono-data">derive_messages()</span>."</td>
+                </tr>
+                <tr>
+                  <td data-label="Context"><strong>CI Verification</strong></td>
+                  <td data-label="Avoid" style="color:var(--mg-ink-muted);">"Battle-tested enterprise reliability trusted by teams worldwide."</td>
+                  <td data-label="Magitech Voice">"<span class="mono-data">animas</span> and <span class="mono-data">magitech-harness</span> enforce 100% statement and branch coverage in CI (<span class="mono-data">--cov-fail-under=100 --cov-branch</span>)."</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SECTION 04: SUB-BRAND ARCHITECTURE & GITHUB MARKUP
+           =================================================================== -->
+      <section class="section" id="ecosystem">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-row">
+              <span class="section-index">04</span>
+              <h2 class="section-title">Endorsed Repository System</h2>
+            </div>
+            <p class="section-summary">
+              Magitech operates as an endorsed parent brand across three layers. Every repository inherits Spark's 8u grid, mineral palette, and <span class="mono-data">[Spark] magitech / repo</span> lockup grammar.
+            </p>
+          </div>
+
+          <div class="toolbar-row">
+            <div class="segmented" role="group" aria-label="Filter ecosystem layers">
+              <button type="button" class="seg-btn" data-layer-filter="all" aria-pressed="true">All Repositories (10)</button>
+              <button type="button" class="seg-btn" data-layer-filter="L1" aria-pressed="false">L1 · Kernel &amp; Runtime</button>
+              <button type="button" class="seg-btn" data-layer-filter="L2" aria-pressed="false">L2 · Agents &amp; Steering</button>
+              <button type="button" class="seg-btn" data-layer-filter="L3" aria-pressed="false">L3 · Devices, Voice &amp; SDKs</button>
+            </div>
+            <span class="mono-data" style="color:var(--mg-ink-secondary);">python3 final/logos/terminal/spark_ansi.py</span>
+          </div>
+
+          <div class="repo-grid" id="repoGrid">
+            <article class="repo-item" data-layer="L1">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">animas</span>
+                  <span class="repo-layer">L1 · KERNEL</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Standalone async micro-kernel (<span class="mono-data">Context</span>, <span class="mono-data">Service</span>, <span class="mono-data">Fiber</span>, <span class="mono-data">ctx.effect</span>, 5 event modes). 100% statement and branch coverage.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / animas</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L1">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">magitech-harness</span>
+                  <span class="repo-layer">L1 · RUNTIME</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Composable agent runtime (<span class="mono-data">mth</span>) mounting sessions, tools, LLM streams, and turn loop onto <span class="mono-data">animas</span>.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / mth</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L1">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">mth-plugins</span>
+                  <span class="repo-layer">L1 · CATALOG</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Portable marketplace components (<span class="mono-data">manifest.json</span>, <span class="mono-data">index.json</span>) mounted onto a runtime <span class="mono-data">Context</span> via <span class="mono-data">apply(ctx)</span>.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / mth-plugins</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L2">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">home-swe-home</span>
+                  <span class="repo-layer">L2 · AGENT</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Coding agent CLI (<span class="mono-data">hsh</span>, <span class="mono-data">hsh-review</span>, <span class="mono-data">hsh-gate</span>) with Docker sandboxing and independent <span class="mono-data">audit</span> branch review.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / hsh</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L2">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">agents-home</span>
+                  <span class="repo-layer">L2 · STEERING</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Shared <span class="mono-data">AGENTS.md</span> laws, cross-repo status scripts, reusable skills, and Open Knowledge Format bundles.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / agents-home</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L3">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">voice_io</span>
+                  <span class="repo-layer">L3 · VOICE I/O</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Offline, CPU-only bidirectional <span class="mono-data">SpeechToText</span> and <span class="mono-data">TextToSpeech</span> (<span class="mono-data">voice-io</span>) with VAD barge-in cancellation.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / voice-io</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L3">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">Pymordial</span>
+                  <span class="repo-layer">L3 · DEVICE</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Platform-agnostic device automation contracts (<span class="mono-data">Controller</span>, <span class="mono-data">App</span>, <span class="mono-data">Element</span>, <span class="mono-data">Device</span>).</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / pymordial</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L3">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">PymordialBlue</span>
+                  <span class="repo-layer">L3 · EMULATOR</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">BlueStacks Android emulator backend using <span class="mono-data">PyAV</span>, OCR, and OpenCV template matching.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / pymordialblue</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L3">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">PymordialDroid</span>
+                  <span class="repo-layer">L3 · FLEET</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Physical and wireless Android device fleet automation with <span class="mono-data">scrcpy</span> display streaming TUI.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / pymordialdroid</span>
+              </div>
+            </article>
+
+            <article class="repo-item" data-layer="L3">
+              <div>
+                <div class="repo-head">
+                  <span class="repo-name">typesafe-sdk-godot</span>
+                  <span class="repo-layer">L3 · ENGINE SDK</span>
+                </div>
+                <p class="repo-desc" style="margin-top:8px;">Godot 4.7 type-safe SDK maintaining strict Python SDK and HTTP API contract parity.</p>
+              </div>
+              <div class="repo-lockup">
+                <svg width="18" height="18" viewBox="0 0 128 128" aria-hidden="true"><path fill="var(--mg-accent-primary)" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="var(--mg-accent-solar)" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="var(--mg-ink-primary)" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                <span>magitech / typesafe-sdk-godot</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="code-snippet-box">
+            <div class="code-snippet-head">
+              <div>
+                <strong style="font-size:var(--mg-text-sm);">GitHub README Dark/Light &lt;picture&gt; Markup</strong>
+                <span class="mono-data" style="color:var(--mg-ink-muted); margin-left:10px;">BRAND-GUIDELINES.md §9</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="copyPictureBtn">Copy HTML</button>
+            </div>
+            <pre class="code-pre" id="pictureSnippet">&lt;p align="center"&gt;
+  &lt;picture&gt;
+    &lt;source media="(prefers-color-scheme: dark)" srcset="final/logos/magitech-lockup-horizontal-dark.svg" /&gt;
+    &lt;source media="(prefers-color-scheme: light)" srcset="final/logos/magitech-lockup-horizontal-light.svg" /&gt;
+    &lt;img alt="Magitech" src="final/logos/magitech-lockup-horizontal-light.svg" width="420" /&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SECTION 05: MISUSE BOUNDARIES & EVOLUTION ARCHIVE
+           =================================================================== -->
+      <section class="section" id="guardrails" style="border-bottom:0;">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-row">
+              <span class="section-index">05</span>
+              <h2 class="section-title">Usage Discipline &amp; Evolution</h2>
+            </div>
+            <p class="section-summary">
+              Spark's character depends on disciplined restraint: bare silhouettes on calibrated mineral grounds, zero hand motifs, zero squircle tiles, and zero blue-purple gradients.
+            </p>
+          </div>
+
+          <div class="rules-grid">
+            <div class="rule-col">
+              <h3 class="rule-col-title rule-col-title--do">Approved Practice</h3>
+              <ul class="rule-list">
+                <li>
+                  <span class="rule-thumb" style="background:#0D0C0F;">
+                    <svg width="36" height="36" viewBox="0 0 128 128" aria-hidden="true"><path fill="#E85D35" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="#F7C844" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="#0D0C0F" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                  </span>
+                  <span><strong>Bare silhouette on mineral ground:</strong> Spark stands directly on <span class="mono-data">#0D0C0F</span> or <span class="mono-data">#F7F4EE</span> with &gt;= 24u clearspace.</span>
+                </li>
+                <li>
+                  <span class="rule-thumb" style="background:#FFFFFF;">
+                    <svg width="36" height="36" viewBox="0 0 128 128" aria-hidden="true"><path fill="#000000" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16zM48,64h8v16h-8zM72,64h8v16h-8z"/></svg>
+                  </span>
+                  <span><strong>1-bit negative-space cavity:</strong> Knock out the solar core completely in monochrome while keeping twin positive pixel eyes.</span>
+                </li>
+                <li>
+                  <span class="rule-thumb" style="background:#0D0C0F;">
+                    <svg width="40" height="40" viewBox="0 0 128 128" aria-hidden="true"><circle cx="64" cy="64" r="61" fill="none" stroke="#4AA896" stroke-width="2" stroke-dasharray="6 4"/><g transform="translate(14,14) scale(0.78125)"><path fill="#E85D35" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="#F7C844" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><path fill="#0D0C0F" d="M48,64h8v16h-8zM72,64h8v16h-8z"/></g></svg>
+                  </span>
+                  <span><strong>Circular-safe avatar padding:</strong> Use <span class="mono-data">avatar-dark.svg</span> / <span class="mono-data">avatar-light.svg</span> (<span class="mono-data">max_r=200.45px</span> inside <span class="mono-data">r=256px</span>).</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="rule-col">
+              <h3 class="rule-col-title rule-col-title--dont">Prohibited Misuse</h3>
+              <ul class="rule-list">
+                <li>
+                  <span class="rule-thumb" style="background:#151319;">
+                    <svg width="36" height="36" viewBox="0 0 128 128" aria-hidden="true"><path fill="#75707D" d="M36,90 L52,58 L62,84 L74,50 L82,84 L92,72 L86,106 L44,106 Z"/><line x1="20" y1="20" x2="108" y2="108" stroke="#F06A6A" stroke-width="8"/></svg>
+                  </span>
+                  <span><strong>No hand motif:</strong> Never reintroduce a human or robotic hand holding the flame. Fire creature only.</span>
+                </li>
+                <li>
+                  <span class="rule-thumb" style="background:#151319;">
+                    <svg width="36" height="36" viewBox="0 0 128 128" aria-hidden="true"><defs><linearGradient id="slopGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4F46E5"/><stop offset="100%" stop-color="#A855F7"/></linearGradient></defs><rect x="14" y="14" width="100" height="100" rx="26" fill="url(#slopGrad)"/><path fill="#F5F2EB" d="M64,34 C82,56 88,78 64,96 C40,78 46,56 64,34 Z"/><line x1="20" y1="20" x2="108" y2="108" stroke="#F06A6A" stroke-width="8"/></svg>
+                  </span>
+                  <span><strong>No squircle tile, teardrop, or AI gradient:</strong> Never wrap Spark in a rounded box (<span class="mono-data">K12</span>), smooth Tinder drop, or blue-purple gradient (<span class="mono-data">C1</span>).</span>
+                </li>
+                <li>
+                  <span class="rule-thumb" style="background:#151319;">
+                    <svg width="36" height="36" viewBox="0 0 128 128" aria-hidden="true"><path fill="#4AA896" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/><path fill="#4AA896" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/><line x1="20" y1="20" x2="108" y2="108" stroke="#F06A6A" stroke-width="8"/></svg>
+                  </span>
+                  <span><strong>No Verdigris inside Spark:</strong> Keep <span class="mono-data">#4AA896</span> and <span class="mono-data">#1E6C5F</span> strictly for CI pass and verification UI badges.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 style="margin:0 0 var(--mg-space-4); font-size:var(--mg-text-xl); font-weight:600;">Exploration Archive (v1 to Locked Spark)</h3>
+          <div class="evo-strip">
+            <article class="evo-card">
+              <div class="evo-stage" style="background:#F7F4EE;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path fill="#121211" d="M 8 112 V 16 H 32 L 52 36 L 36 52 L 32 48 V 112 Z"/>
+  <path fill="#121211" d="M 120 112 V 16 H 96 L 48 64 L 64 80 L 96 48 V 112 Z"/>
+  <path fill="#C03E1A" d="M 64 88 A 12 12 0 1 0 64 112 A 12 12 0 1 0 64 88 Z"/>
+</svg>
+              </div>
+              <span class="evo-ver">v1 · A-Instrument</span>
+              <div class="evo-name">Geometric M Monogram</div>
+              <p class="evo-note">Architectural M with ember pivot dot; retired in favor of an unmistakable living fire identity.</p>
+            </article>
+
+            <article class="evo-card">
+              <div class="evo-stage">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M 51.800,64.000 A 12.200,12.200 0 1,0 76.200,64.000 A 12.200,12.200 0 1,0 51.800,64.000 Z M 64.000,59.500 L 67.897,61.750 L 67.897,66.250 L 64.000,68.500 L 60.103,66.250 L 60.103,61.750 Z" fill="#F2C14E" fill-rule="evenodd"/>
+  <path d="M 65.949,60.625 L 70.100,53.434 A 12.200,12.200 0 0,1 74.566,57.900 L 67.897,61.750 Z" fill="#FCE28B"/>
+  <path d="M 67.897,64.000 L 76.200,64.000 A 12.200,12.200 0 0,1 74.566,70.100 L 67.897,66.250 Z" fill="#FCE28B"/>
+  <path d="M 65.949,67.375 L 70.100,74.566 A 12.200,12.200 0 0,1 64.000,76.200 L 64.000,68.500 Z" fill="#FCE28B"/>
+  <path d="M 62.051,67.375 L 57.900,74.566 A 12.200,12.200 0 0,1 53.434,70.100 L 60.103,66.250 Z" fill="#FCE28B"/>
+  <path d="M 60.103,64.000 L 51.800,64.000 A 12.200,12.200 0 0,1 53.434,57.900 L 60.103,61.750 Z" fill="#FCE28B"/>
+  <path d="M 62.051,60.625 L 57.900,53.434 A 12.200,12.200 0 0,1 64.000,51.800 L 64.000,59.500 Z" fill="#FCE28B"/>
+  <path d="M 68.242,44.865 A 19.600,19.600 0 0,1 78.451,50.758 L 75.502,53.461 A 15.600,15.600 0 0,0 67.376,48.770 Z" fill="#F5F3EC"/>
+  <path d="M 82.693,58.106 A 19.600,19.600 0 0,1 82.693,69.894 L 78.878,68.691 A 15.600,15.600 0 0,0 78.878,59.309 Z" fill="#F5F3EC"/>
+  <path d="M 78.451,77.242 A 19.600,19.600 0 0,1 68.242,83.135 L 67.376,79.230 A 15.600,15.600 0 0,0 75.502,74.539 Z" fill="#F5F3EC"/>
+  <path d="M 59.758,83.135 A 19.600,19.600 0 0,1 49.549,77.242 L 52.498,74.539 A 15.600,15.600 0 0,0 60.624,79.230 Z" fill="#F5F3EC"/>
+  <path d="M 45.307,69.894 A 19.600,19.600 0 0,1 45.307,58.106 L 49.122,59.309 A 15.600,15.600 0 0,0 49.122,68.691 Z" fill="#F5F3EC"/>
+  <path d="M 49.549,50.758 A 19.600,19.600 0 0,1 59.758,44.865 L 60.624,48.770 A 15.600,15.600 0 0,0 52.498,53.461 Z" fill="#F5F3EC"/>
+  <path d="M 61.650,45.800 A 2.350,2.350 0 1,0 66.350,45.800 A 2.350,2.350 0 1,0 61.650,45.800 Z" fill="#F5F3EC"/>
+  <path d="M 64.000,39.000 L 69.700,27.800 L 64.000,6.500 L 58.300,27.800 Z" fill="#F2C14E"/>
+  <path d="M 64.000,39.000 L 64.000,6.500 L 58.300,27.800 Z" fill="#FCE28B"/>
+  <path d="M 77.412,54.900 A 2.350,2.350 0 1,0 82.112,54.900 A 2.350,2.350 0 1,0 77.412,54.900 Z" fill="#F5F3EC"/>
+  <path d="M 85.651,51.500 L 98.200,50.836 L 113.796,35.250 L 92.500,40.964 Z" fill="#F2C14E"/>
+  <path d="M 85.651,51.500 L 113.796,35.250 L 92.500,40.964 Z" fill="#FCE28B"/>
+  <path d="M 77.412,73.100 A 2.350,2.350 0 1,0 82.112,73.100 A 2.350,2.350 0 1,0 77.412,73.100 Z" fill="#F5F3EC"/>
+  <path d="M 85.651,76.500 L 92.500,87.036 L 113.796,92.750 L 98.200,77.164 Z" fill="#F2C14E"/>
+  <path d="M 85.651,76.500 L 113.796,92.750 L 98.200,77.164 Z" fill="#FCE28B"/>
+  <path d="M 61.650,82.200 A 2.350,2.350 0 1,0 66.350,82.200 A 2.350,2.350 0 1,0 61.650,82.200 Z" fill="#F5F3EC"/>
+  <path d="M 64.000,89.000 L 58.300,100.200 L 64.000,121.500 L 69.700,100.200 Z" fill="#F2C14E"/>
+  <path d="M 64.000,89.000 L 64.000,121.500 L 69.700,100.200 Z" fill="#FCE28B"/>
+  <path d="M 45.888,73.100 A 2.350,2.350 0 1,0 50.588,73.100 A 2.350,2.350 0 1,0 45.888,73.100 Z" fill="#F5F3EC"/>
+  <path d="M 42.349,76.500 L 29.800,77.164 L 14.204,92.750 L 35.500,87.036 Z" fill="#F2C14E"/>
+  <path d="M 42.349,76.500 L 14.204,92.750 L 35.500,87.036 Z" fill="#FCE28B"/>
+  <path d="M 45.888,54.900 A 2.350,2.350 0 1,0 50.588,54.900 A 2.350,2.350 0 1,0 45.888,54.900 Z" fill="#F5F3EC"/>
+  <path d="M 42.349,51.500 L 35.500,40.964 L 14.204,35.250 L 29.800,50.836 Z" fill="#F2C14E"/>
+  <path d="M 42.349,51.500 L 14.204,35.250 L 29.800,50.836 Z" fill="#FCE28B"/>
+  <path d="M 68.546,41.658 C 75.150,39.190 80.539,33.154 85.400,26.934 C 82.443,34.254 79.911,41.939 81.076,48.892 A 22.800,22.800 0 0,0 68.546,41.658 Z" fill="#F2C14E"/>
+  <path d="M 68.546,41.658 C 75.150,39.190 80.539,33.154 85.400,26.934 L 75.400,44.255 A 22.800,22.800 0 0,0 68.546,41.658 Z" fill="#FCE28B"/>
+  <path d="M 86.900,24.336 L 90.692,22.368 L 91.800,15.849 L 86.708,20.068 Z" fill="#F5F3EC"/>
+  <path d="M 85.622,56.765 C 91.061,61.251 98.983,62.901 106.800,64.000 C 98.983,65.099 91.061,66.749 85.622,71.235 A 22.800,22.800 0 0,0 85.622,56.765 Z" fill="#F2C14E"/>
+  <path d="M 85.622,56.765 C 91.061,61.251 98.983,62.901 106.800,64.000 L 86.800,64.000 A 22.800,22.800 0 0,0 85.622,56.765 Z" fill="#FCE28B"/>
+  <path d="M 109.800,64.000 L 113.400,66.300 L 119.600,64.000 L 113.400,61.700 Z" fill="#F5F3EC"/>
+  <path d="M 81.076,79.108 C 79.911,86.061 82.443,93.746 85.400,101.066 C 80.539,94.846 75.150,88.810 68.546,86.342 A 22.800,22.800 0 0,0 81.076,79.108 Z" fill="#F2C14E"/>
+  <path d="M 81.076,79.108 C 79.911,86.061 82.443,93.746 85.400,101.066 L 75.400,83.745 A 22.800,22.800 0 0,0 81.076,79.108 Z" fill="#FCE28B"/>
+  <path d="M 86.900,103.664 L 86.708,107.932 L 91.800,112.151 L 90.692,105.632 Z" fill="#F5F3EC"/>
+  <path d="M 59.454,86.342 C 52.850,88.810 47.461,94.846 42.600,101.066 C 45.557,93.746 48.089,86.061 46.924,79.108 A 22.800,22.800 0 0,0 59.454,86.342 Z" fill="#F2C14E"/>
+  <path d="M 59.454,86.342 C 52.850,88.810 47.461,94.846 42.600,101.066 L 52.600,83.745 A 22.800,22.800 0 0,0 59.454,86.342 Z" fill="#FCE28B"/>
+  <path d="M 41.100,103.664 L 37.308,105.632 L 36.200,112.151 L 41.292,107.932 Z" fill="#F5F3EC"/>
+  <path d="M 42.378,71.235 C 36.939,66.749 29.017,65.099 21.200,64.000 C 29.017,62.901 36.939,61.251 42.378,56.765 A 22.800,22.800 0 0,0 42.378,71.235 Z" fill="#F2C14E"/>
+  <path d="M 42.378,71.235 C 36.939,66.749 29.017,65.099 21.200,64.000 L 41.200,64.000 A 22.800,22.800 0 0,0 42.378,71.235 Z" fill="#FCE28B"/>
+  <path d="M 18.200,64.000 L 14.600,61.700 L 8.400,64.000 L 14.600,66.300 Z" fill="#F5F3EC"/>
+  <path d="M 46.924,48.892 C 48.089,41.939 45.557,34.254 42.600,26.934 C 47.461,33.154 52.850,39.190 59.454,41.658 A 22.800,22.800 0 0,0 46.924,48.892 Z" fill="#F2C14E"/>
+  <path d="M 46.924,48.892 C 48.089,41.939 45.557,34.254 42.600,26.934 L 52.600,44.255 A 22.800,22.800 0 0,0 46.924,48.892 Z" fill="#FCE28B"/>
+  <path d="M 41.100,24.336 L 41.292,20.068 L 36.200,15.849 L 37.308,22.368 Z" fill="#F5F3EC"/>
+</svg>
+              </div>
+              <span class="evo-ver">v3 · 1-Solaris</span>
+              <div class="evo-name">Arcane Crest &amp; Sigil</div>
+              <p class="evo-note">Hexagonal sun-crest craft; proved overly ceremonial for a developer terminal companion.</p>
+            </article>
+
+            <article class="evo-card">
+              <div class="evo-stage">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M 45,91 C 35,84 28,74 25,63 L 26,57 L 30,60 C 33,66 37,72 41,77 C 42,78 43,78 43,76 C 39,68 35,58 34,50 L 36,45 L 40,49 C 42,56 45,65 48,72 C 49,73 50,73 50,71 C 47,62 45,53 45,45 L 47,40 L 51,45 C 53,53 55,62 57,69 C 58,70 59,70 59,68 C 57,62 56,57 56,53 L 58,49 L 62,54 C 64,62 67,71 71,76 C 74,80 79,79 83,74 C 87,67 89,59 88,52 L 91,47 L 95,52 C 98,61 98,72 95,82 C 92,89 88,95 82,99 C 71,94 58,92 45,91 Z" fill="#F4F2EC"/>
+  <path d="M 49,94 C 61,95 72,97 80,102 C 79,107 79,110 79,112 L 75,116 L 64,116 L 60,112 C 58,105 54,99 49,94 Z" fill="#ACA79C"/>
+  <path d="M 74.5,11 C 74.5,18 76.5,23 79.5,26 L 84.5,20 C 89.5,29 88.5,40 81.5,46 C 77.5,49 73.5,50 70.5,50 C 62.5,50 57.5,43 58.5,34 C 58.5,28 60.5,24 63.5,21 L 65.5,27 C 67.5,20 70.5,15 74.5,11 Z" fill="#EC5D42"/>
+  <path d="M 73.5,22 C 77.5,28 79.5,34 78.5,39 C 77.5,43 74.5,45 71.5,46 C 67.5,45 65.5,41 65.5,36 C 65.5,30 69.5,26 73.5,22 Z" fill="#F7C654"/>
+</svg>
+              </div>
+              <span class="evo-ver">v4 · 3-Architect</span>
+              <div class="evo-name">Hand + Levitating Flame</div>
+              <p class="evo-note">Faceted palm cradling dual-layer flame; user pivoted directly to pure fire mascot without the hand.</p>
+            </article>
+
+            <article class="evo-card">
+              <div class="evo-stage" style="gap:8px; padding:8px;">
+                <div style="width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+<g>
+  <path d="M 64.00 111.50 C 83.00 111.50, 96.00 102.50, 96.00 86.00 C 96.00 72.00, 102.18 60.30, 94.50 48.00 C 90.23 57.59, 89.28 59.04, 85.50 62.00 C 83.32 53.27, 68.56 28.83, 71.00 11.50 C 54.33 28.76, 47.41 45.97, 40.50 61.50 C 36.04 65.81, 35.19 64.33, 30.50 55.50 C 25.02 66.73, 32.50 73.50, 32.50 87.50 C 32.50 104.00, 45.00 111.50, 64.00 111.50 Z" fill="#F26B4F"/>
+  <path d="M 64.00 106.50 C 79.50 106.50, 89.50 98.50, 89.50 85.00 C 89.50 73.50, 91.96 69.89, 87.50 61.50 C 84.21 68.24, 82.56 67.93, 79.50 70.50 C 78.04 63.65, 66.52 42.97, 67.50 29.00 C 54.45 43.49, 53.69 53.87, 48.20 66.20 C 44.93 69.14, 45.10 69.87, 42.00 64.50 C 38.55 73.03, 38.50 74.50, 38.50 86.50 C 38.50 100.00, 48.50 106.50, 64.00 106.50 Z" fill="#FAAB69"/>
+  <path d="M 64.00 101.20 C 76.50 101.20, 82.20 95.30, 82.20 84.50 C 82.20 72.70, 67.28 59.63, 66.00 47.50 C 58.62 58.44, 45.80 72.70, 45.80 84.50 C 45.80 95.30, 51.50 101.20, 64.00 101.20 Z" fill="#FFF0AD"/>
+  <path d="M 56.16 74.82 C 59.24 75.09, 60.08 81.41, 59.46 86.46 C 59.27 87.94, 59.03 87.30, 57.77 87.01 C 56.31 87.14, 56.89 85.15, 55.27 85.01 C 53.64 84.87, 53.87 86.92, 52.46 86.55 C 51.16 86.61, 50.81 87.20, 50.89 85.71 C 51.16 80.63, 53.07 74.55, 56.16 74.82 Z M 73.95 74.11 C 77.19 74.28, 78.29 80.84, 77.83 86.13 C 77.70 87.62, 77.36 86.99, 76.08 86.74 C 74.56 86.92, 75.10 84.86, 73.39 84.77 C 71.68 84.68, 72.00 86.79, 70.51 86.45 C 69.22 86.56, 68.81 87.16, 68.84 85.66 C 68.93 80.35, 70.72 73.94, 73.95 74.11 Z" fill="#120D1D"/>
+</g>
+</svg></div>
+                <div style="width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M 67,10 L 74,19 L 74,28 L 84,21 L 88,29 L 85,49 L 79,42 L 66,30 L 52,42 L 45,49 L 41,37 L 50,24 L 55,30 L 61,18 Z" fill="#EB4D3D"/>
+  <path d="M 31,42 L 37,55 L 37,84 L 45,100 L 54,107 L 74,107 L 83,100 L 91,84 L 91,53 L 96,33 L 104,54 L 106,78 L 100,99 L 87,114 L 70,114 L 64,109.5 L 58,114 L 41,114 L 28,99 L 22,78 L 24,55 Z" fill="#EB4D3D"/>
+  <path d="M 66,35 L 78,48 L 87,64 L 87,83 L 80,97 L 72,103 L 56,103 L 48,97 L 41,83 L 41,64 L 51,48 Z M 55,69 L 59,73 L 59,83 L 55,87 L 51,83 L 51,73 Z M 73,69 L 77,73 L 77,83 L 73,87 L 69,83 L 69,73 Z" fill="#F0B429" fill-rule="evenodd"/>
+  <path d="M 32,18 L 36.5,24 L 32,30 L 27.5,24 Z" fill="#F0B429"/>
+</svg></div>
+                <div style="width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M 34.5 57.0 C 32.5 44.0, 36.5 31.5, 43.0 23.5 C 44.2 22.0, 45.6 22.8, 45.2 25.0 C 44.5 29.0, 46.2 32.2, 49.0 33.2 C 52.0 22.8, 58.2 13.5, 65.2 10.2 C 66.8 9.4, 68.2 10.4, 67.4 12.8 C 64.8 21.0, 67.5 29.2, 74.5 33.8 C 76.2 35.0, 75.5 36.8, 73.2 36.6 C 64.5 35.6, 56.8 37.8, 50.2 43.5 C 44.2 48.6, 39.2 53.8, 36.5 58.2 C 35.8 59.3, 34.8 58.6, 34.5 57.0 Z" fill="#C7B6E8"/>
+  <path d="M 38.2 63.0 C 42.0 52.5, 51.0 43.0, 62.5 40.5 C 69.5 39.0, 74.0 41.2, 76.5 37.0 C 79.2 32.5, 81.0 26.0, 82.6 21.8 C 83.4 19.6, 85.0 19.8, 85.6 22.2 C 87.8 31.2, 92.8 40.2, 93.4 53.0 C 93.8 63.8, 88.8 73.8, 79.5 79.8 C 72.5 84.4, 63.8 85.8, 60.5 88.2 C 58.5 89.6, 59.2 91.8, 62.5 92.4 C 73.0 94.5, 86.2 92.5, 94.5 85.2 C 98.8 81.4, 101.4 76.8, 102.8 72.2 C 103.4 70.2, 105.2 70.5, 105.6 72.8 C 107.2 82.5, 102.8 93.4, 93.2 100.4 C 82.4 108.4, 65.8 111.2, 51.2 106.5 C 38.2 102.2, 31.2 91.5, 32.2 78.8 C 32.8 72.2, 35.4 67.2, 38.2 63.0 Z M 48.00 56.75 A 5.50 5.50 0 0 1 59.00 56.75 L 59.00 64.25 A 5.50 5.50 0 0 1 48.00 64.25 Z M 69.00 56.75 A 5.50 5.50 0 0 1 80.00 56.75 L 80.00 64.25 A 5.50 5.50 0 0 1 69.00 64.25 Z" fill="#F4A938" fill-rule="evenodd"/>
+  <path d="M 40.8 84.5 C 40.4 78.5, 42.2 73.2, 44.6 70.8 C 45.4 70.0, 46.2 70.6, 46.0 72.2 C 45.4 79.2, 50.2 89.2, 60.8 94.2 C 72.0 99.4, 86.5 97.6, 97.5 89.2 C 99.0 88.0, 100.2 88.4, 99.2 90.4 C 95.8 96.8, 89.0 101.2, 80.2 103.5 C 68.5 106.5, 54.5 104.0, 46.2 96.8 C 42.6 93.6, 41.2 89.0, 40.8 84.5 Z" fill="#EE6432"/>
+  <path d="M 28.00 21.80 C 28.87 25.40, 30.18 26.96, 33.20 28.00 C 30.18 29.04, 28.87 30.60, 28.00 34.20 C 27.13 30.60, 25.82 29.04, 22.80 28.00 C 25.82 26.96, 27.13 25.40, 28.00 21.80 Z" fill="#C7B6E8"/>
+  <path d="M 100.00 38.40 C 100.77 41.65, 101.93 43.06, 104.60 44.00 C 101.93 44.94, 100.77 46.35, 100.00 49.60 C 99.23 46.35, 98.07 44.94, 95.40 44.00 C 98.07 43.06, 99.23 41.65, 100.00 38.40 Z" fill="#EE6432"/>
+</svg></div>
+              </div>
+              <span class="evo-ver">v5 · Sibling Studies</span>
+              <div class="evo-name">Calcifer · Beacon · Wisp</div>
+              <p class="evo-note">Round-1 v5 fire spirit studies testing anime hearth, chiseled automaton, and kitsunebi forms.</p>
+            </article>
+
+            <article class="evo-card evo-card--locked">
+              <div class="evo-stage">
+                <svg viewBox="0 0 128 128" aria-label="Locked Spark Mark">
+                  <path fill="#E85D35" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
+                  <path fill="#F7C844" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
+                  <path fill="#0D0C0F" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
+                </svg>
+              </div>
+              <span class="evo-ver">v5 · LOCKED CANONICAL</span>
+              <div class="evo-name">01 · Spark</div>
+              <p class="evo-note">16x16 integer pixel-grid Fire Familiar. 1:1 16px fidelity, Clawd-lineage CLI presence, 170/170 WCAG pass.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <svg class="footer-wordmark" viewBox="0 0 460 100" aria-label="MAGITECH">
+            <path fill="var(--mg-ink-primary)" d="M45.5,23.75h7.5v7.5h-7.5zM75.5,23.75h7.5v7.5h-7.5zM102.5,23.75h22.5v7.5h-22.5zM152,23.75h30v7.5h-30zM194,23.75h22.5v7.5h-22.5zM228.5,23.75h37.5v7.5h-37.5zM278,23.75h37.5v7.5h-37.5zM335,23.75h30v7.5h-30zM377,23.75h7.5v7.5h-7.5zM407,23.75h7.5v7.5h-7.5zM45.5,31.25h15v7.5h-15zM68,31.25h15v7.5h-15zM95,31.25h7.5v7.5h-7.5zM125,31.25h7.5v7.5h-7.5zM144.5,31.25h7.5v7.5h-7.5zM201.5,31.25h7.5v7.5h-7.5zM243.5,31.25h7.5v7.5h-7.5zM278,31.25h7.5v7.5h-7.5zM327.5,31.25h7.5v7.5h-7.5zM377,31.25h7.5v7.5h-7.5zM407,31.25h7.5v7.5h-7.5zM45.5,38.75h7.5v7.5h-7.5zM60.5,38.75h7.5v7.5h-7.5zM75.5,38.75h7.5v7.5h-7.5zM95,38.75h7.5v7.5h-7.5zM125,38.75h7.5v7.5h-7.5zM144.5,38.75h7.5v7.5h-7.5zM201.5,38.75h7.5v7.5h-7.5zM243.5,38.75h7.5v7.5h-7.5zM278,38.75h7.5v7.5h-7.5zM327.5,38.75h7.5v7.5h-7.5zM377,38.75h7.5v7.5h-7.5zM407,38.75h7.5v7.5h-7.5zM45.5,46.25h7.5v7.5h-7.5zM60.5,46.25h7.5v7.5h-7.5zM75.5,46.25h7.5v7.5h-7.5zM95,46.25h37.5v7.5h-37.5zM144.5,46.25h7.5v7.5h-7.5zM159.5,46.25h22.5v7.5h-22.5zM201.5,46.25h7.5v7.5h-7.5zM243.5,46.25h7.5v7.5h-7.5zM278,46.25h30v7.5h-30zM327.5,46.25h7.5v7.5h-7.5zM377,46.25h37.5v7.5h-37.5zM45.5,53.75h7.5v7.5h-7.5zM75.5,53.75h7.5v7.5h-7.5zM95,53.75h7.5v7.5h-7.5zM125,53.75h7.5v7.5h-7.5zM144.5,53.75h7.5v7.5h-7.5zM174.5,53.75h7.5v7.5h-7.5zM201.5,53.75h7.5v7.5h-7.5zM243.5,53.75h7.5v7.5h-7.5zM278,53.75h7.5v7.5h-7.5zM327.5,53.75h7.5v7.5h-7.5zM377,53.75h7.5v7.5h-7.5zM407,53.75h7.5v7.5h-7.5zM45.5,61.25h7.5v7.5h-7.5zM75.5,61.25h7.5v7.5h-7.5zM95,61.25h7.5v7.5h-7.5zM125,61.25h7.5v7.5h-7.5zM144.5,61.25h7.5v7.5h-7.5zM174.5,61.25h7.5v7.5h-7.5zM201.5,61.25h7.5v7.5h-7.5zM243.5,61.25h7.5v7.5h-7.5zM278,61.25h7.5v7.5h-7.5zM327.5,61.25h7.5v7.5h-7.5zM377,61.25h7.5v7.5h-7.5zM407,61.25h7.5v7.5h-7.5zM45.5,68.75h7.5v7.5h-7.5zM75.5,68.75h7.5v7.5h-7.5zM95,68.75h7.5v7.5h-7.5zM125,68.75h7.5v7.5h-7.5zM152,68.75h30v7.5h-30zM194,68.75h22.5v7.5h-22.5zM243.5,68.75h7.5v7.5h-7.5zM278,68.75h37.5v7.5h-37.5zM335,68.75h30v7.5h-30zM377,68.75h7.5v7.5h-7.5zM407,68.75h7.5v7.5h-7.5z"/>
+          </svg>
+          <div class="footer-meta">Magitech Brand System v2.0.0 (01 · Spark) · Self-contained reference</div>
+        </div>
+        <a href="#top" class="btn btn-secondary btn-sm">Back to Top</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="copy-toast" id="copyToast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var SVGS = {"magitech-mark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\">\n  <path fill=\"#E85D35\" d=\"M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z\"/>\n  <path fill=\"#F7C844\" d=\"M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z\"/>\n  <path fill=\"#0D0C0F\" d=\"M48,64h8v16h-8zM72,64h8v16h-8z\"/>\n</svg>", "magitech-mark-dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\">\n  <path fill=\"#E85D35\" d=\"M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z\"/>\n  <path fill=\"#F7C844\" d=\"M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z\"/>\n  <path fill=\"#0D0C0F\" d=\"M48,64h8v16h-8zM72,64h8v16h-8z\"/>\n</svg>", "magitech-mark-light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\">\n  <path fill=\"#B83718\" d=\"M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z\"/>\n  <path fill=\"#F0A824\" d=\"M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z\"/>\n  <path fill=\"#131215\" d=\"M48,64h8v16h-8zM72,64h8v16h-8z\"/>\n</svg>", "magitech-mark-mono-black": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\">\n  <path fill=\"#000000\" d=\"M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16zM48,64h8v16h-8zM72,64h8v16h-8z\"/>\n</svg>", "magitech-mark-mono-white": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\">\n  <path fill=\"#FFFFFF\" d=\"M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16zM48,64h8v16h-8zM72,64h8v16h-8z\"/>\n</svg>", "magitech-wordmark-dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 100\" width=\"460\" height=\"100\">\n  <path fill=\"#F5F2EB\" d=\"M45.5,23.75h7.5v7.5h-7.5zM75.5,23.75h7.5v7.5h-7.5zM102.5,23.75h22.5v7.5h-22.5zM152,23.75h30v7.5h-30zM194,23.75h22.5v7.5h-22.5zM228.5,23.75h37.5v7.5h-37.5zM278,23.75h37.5v7.5h-37.5zM335,23.75h30v7.5h-30zM377,23.75h7.5v7.5h-7.5zM407,23.75h7.5v7.5h-7.5zM45.5,31.25h15v7.5h-15zM68,31.25h15v7.5h-15zM95,31.25h7.5v7.5h-7.5zM125,31.25h7.5v7.5h-7.5zM144.5,31.25h7.5v7.5h-7.5zM201.5,31.25h7.5v7.5h-7.5zM243.5,31.25h7.5v7.5h-7.5zM278,31.25h7.5v7.5h-7.5zM327.5,31.25h7.5v7.5h-7.5zM377,31.25h7.5v7.5h-7.5zM407,31.25h7.5v7.5h-7.5zM45.5,38.75h7.5v7.5h-7.5zM60.5,38.75h7.5v7.5h-7.5zM75.5,38.75h7.5v7.5h-7.5zM95,38.75h7.5v7.5h-7.5zM125,38.75h7.5v7.5h-7.5zM144.5,38.75h7.5v7.5h-7.5zM201.5,38.75h7.5v7.5h-7.5zM243.5,38.75h7.5v7.5h-7.5zM278,38.75h7.5v7.5h-7.5zM327.5,38.75h7.5v7.5h-7.5zM377,38.75h7.5v7.5h-7.5zM407,38.75h7.5v7.5h-7.5zM45.5,46.25h7.5v7.5h-7.5zM60.5,46.25h7.5v7.5h-7.5zM75.5,46.25h7.5v7.5h-7.5zM95,46.25h37.5v7.5h-37.5zM144.5,46.25h7.5v7.5h-7.5zM159.5,46.25h22.5v7.5h-22.5zM201.5,46.25h7.5v7.5h-7.5zM243.5,46.25h7.5v7.5h-7.5zM278,46.25h30v7.5h-30zM327.5,46.25h7.5v7.5h-7.5zM377,46.25h37.5v7.5h-37.5zM45.5,53.75h7.5v7.5h-7.5zM75.5,53.75h7.5v7.5h-7.5zM95,53.75h7.5v7.5h-7.5zM125,53.75h7.5v7.5h-7.5zM144.5,53.75h7.5v7.5h-7.5zM174.5,53.75h7.5v7.5h-7.5zM201.5,53.75h7.5v7.5h-7.5zM243.5,53.75h7.5v7.5h-7.5zM278,53.75h7.5v7.5h-7.5zM327.5,53.75h7.5v7.5h-7.5zM377,53.75h7.5v7.5h-7.5zM407,53.75h7.5v7.5h-7.5zM45.5,61.25h7.5v7.5h-7.5zM75.5,61.25h7.5v7.5h-7.5zM95,61.25h7.5v7.5h-7.5zM125,61.25h7.5v7.5h-7.5zM144.5,61.25h7.5v7.5h-7.5zM174.5,61.25h7.5v7.5h-7.5zM201.5,61.25h7.5v7.5h-7.5zM243.5,61.25h7.5v7.5h-7.5zM278,61.25h7.5v7.5h-7.5zM327.5,61.25h7.5v7.5h-7.5zM377,61.25h7.5v7.5h-7.5zM407,61.25h7.5v7.5h-7.5zM45.5,68.75h7.5v7.5h-7.5zM75.5,68.75h7.5v7.5h-7.5zM95,68.75h7.5v7.5h-7.5zM125,68.75h7.5v7.5h-7.5zM152,68.75h30v7.5h-30zM194,68.75h22.5v7.5h-22.5zM243.5,68.75h7.5v7.5h-7.5zM278,68.75h37.5v7.5h-37.5zM335,68.75h30v7.5h-30zM377,68.75h7.5v7.5h-7.5zM407,68.75h7.5v7.5h-7.5z\"/>\n</svg>", "magitech-wordmark-light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 100\" width=\"460\" height=\"100\">\n  <path fill=\"#131215\" d=\"M45.5,23.75h7.5v7.5h-7.5zM75.5,23.75h7.5v7.5h-7.5zM102.5,23.75h22.5v7.5h-22.5zM152,23.75h30v7.5h-30zM194,23.75h22.5v7.5h-22.5zM228.5,23.75h37.5v7.5h-37.5zM278,23.75h37.5v7.5h-37.5zM335,23.75h30v7.5h-30zM377,23.75h7.5v7.5h-7.5zM407,23.75h7.5v7.5h-7.5zM45.5,31.25h15v7.5h-15zM68,31.25h15v7.5h-15zM95,31.25h7.5v7.5h-7.5zM125,31.25h7.5v7.5h-7.5zM144.5,31.25h7.5v7.5h-7.5zM201.5,31.25h7.5v7.5h-7.5zM243.5,31.25h7.5v7.5h-7.5zM278,31.25h7.5v7.5h-7.5zM327.5,31.25h7.5v7.5h-7.5zM377,31.25h7.5v7.5h-7.5zM407,31.25h7.5v7.5h-7.5zM45.5,38.75h7.5v7.5h-7.5zM60.5,38.75h7.5v7.5h-7.5zM75.5,38.75h7.5v7.5h-7.5zM95,38.75h7.5v7.5h-7.5zM125,38.75h7.5v7.5h-7.5zM144.5,38.75h7.5v7.5h-7.5zM201.5,38.75h7.5v7.5h-7.5zM243.5,38.75h7.5v7.5h-7.5zM278,38.75h7.5v7.5h-7.5zM327.5,38.75h7.5v7.5h-7.5zM377,38.75h7.5v7.5h-7.5zM407,38.75h7.5v7.5h-7.5zM45.5,46.25h7.5v7.5h-7.5zM60.5,46.25h7.5v7.5h-7.5zM75.5,46.25h7.5v7.5h-7.5zM95,46.25h37.5v7.5h-37.5zM144.5,46.25h7.5v7.5h-7.5zM159.5,46.25h22.5v7.5h-22.5zM201.5,46.25h7.5v7.5h-7.5zM243.5,46.25h7.5v7.5h-7.5zM278,46.25h30v7.5h-30zM327.5,46.25h7.5v7.5h-7.5zM377,46.25h37.5v7.5h-37.5zM45.5,53.75h7.5v7.5h-7.5zM75.5,53.75h7.5v7.5h-7.5zM95,53.75h7.5v7.5h-7.5zM125,53.75h7.5v7.5h-7.5zM144.5,53.75h7.5v7.5h-7.5zM174.5,53.75h7.5v7.5h-7.5zM201.5,53.75h7.5v7.5h-7.5zM243.5,53.75h7.5v7.5h-7.5zM278,53.75h7.5v7.5h-7.5zM327.5,53.75h7.5v7.5h-7.5zM377,53.75h7.5v7.5h-7.5zM407,53.75h7.5v7.5h-7.5zM45.5,61.25h7.5v7.5h-7.5zM75.5,61.25h7.5v7.5h-7.5zM95,61.25h7.5v7.5h-7.5zM125,61.25h7.5v7.5h-7.5zM144.5,61.25h7.5v7.5h-7.5zM174.5,61.25h7.5v7.5h-7.5zM201.5,61.25h7.5v7.5h-7.5zM243.5,61.25h7.5v7.5h-7.5zM278,61.25h7.5v7.5h-7.5zM327.5,61.25h7.5v7.5h-7.5zM377,61.25h7.5v7.5h-7.5zM407,61.25h7.5v7.5h-7.5zM45.5,68.75h7.5v7.5h-7.5zM75.5,68.75h7.5v7.5h-7.5zM95,68.75h7.5v7.5h-7.5zM125,68.75h7.5v7.5h-7.5zM152,68.75h30v7.5h-30zM194,68.75h22.5v7.5h-22.5zM243.5,68.75h7.5v7.5h-7.5zM278,68.75h37.5v7.5h-37.5zM335,68.75h30v7.5h-30zM377,68.75h7.5v7.5h-7.5zM407,68.75h7.5v7.5h-7.5z\"/>\n</svg>", "magitech-lockup-horizontal-dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 160\" width=\"640\" height=\"160\">\n  <path fill=\"#E85D35\" d=\"M131.8,37.75h6.5v6.5h-6.5zM105.8,44.25h6.5v6.5h-6.5zM125.3,44.25h13v6.5h-13zM118.8,50.75h26v6.5h-26zM105.8,57.25h6.5v6.5h-6.5zM118.8,57.25h32.5v6.5h-32.5zM157.8,57.25h6.5v6.5h-6.5zM99.3,63.75h26v6.5h-26zM138.3,63.75h26v6.5h-26zM99.3,70.25h19.5v6.5h-19.5zM144.8,70.25h19.5v6.5h-19.5zM92.8,76.75h19.5v13h-19.5zM151.3,76.75h19.5v13h-19.5zM99.3,89.75h13v13h-13zM151.3,89.75h13v13h-13zM105.8,102.75h13v6.5h-13zM144.8,102.75h13v6.5h-13zM105.8,109.25h52v6.5h-52zM112.3,115.75h13v6.5h-13zM138.3,115.75h13v6.5h-13z\"/>\n  <path fill=\"#F7C844\" d=\"M125.3,63.75h13v6.5h-13zM118.8,70.25h26v6.5h-26zM112.3,76.75h39v6.5h-39zM112.3,83.25h6.5v13h-6.5zM125.3,83.25h13v13h-13zM144.8,83.25h6.5v13h-6.5zM112.3,96.25h39v6.5h-39zM118.8,102.75h26v6.5h-26z\"/>\n  <path fill=\"#0D0C0F\" d=\"M118.8,83.25h6.5v13h-6.5zM138.3,83.25h6.5v13h-6.5z\"/>\n  <path fill=\"#F5F2EB\" d=\"M202.8,55.5h7v7h-7zM230.8,55.5h7v7h-7zM256,55.5h21v7h-21zM302.2,55.5h28v7h-28zM341.4,55.5h21v7h-21zM373.6,55.5h35v7h-35zM419.8,55.5h35v7h-35zM473,55.5h28v7h-28zM512.2,55.5h7v7h-7zM540.2,55.5h7v7h-7zM202.8,62.5h14v7h-14zM223.8,62.5h14v7h-14zM249,62.5h7v7h-7zM277,62.5h7v7h-7zM295.2,62.5h7v7h-7zM348.4,62.5h7v7h-7zM387.6,62.5h7v7h-7zM419.8,62.5h7v7h-7zM466,62.5h7v7h-7zM512.2,62.5h7v7h-7zM540.2,62.5h7v7h-7zM202.8,69.5h7v7h-7zM216.8,69.5h7v7h-7zM230.8,69.5h7v7h-7zM249,69.5h7v7h-7zM277,69.5h7v7h-7zM295.2,69.5h7v7h-7zM348.4,69.5h7v7h-7zM387.6,69.5h7v7h-7zM419.8,69.5h7v7h-7zM466,69.5h7v7h-7zM512.2,69.5h7v7h-7zM540.2,69.5h7v7h-7zM202.8,76.5h7v7h-7zM216.8,76.5h7v7h-7zM230.8,76.5h7v7h-7zM249,76.5h35v7h-35zM295.2,76.5h7v7h-7zM309.2,76.5h21v7h-21zM348.4,76.5h7v7h-7zM387.6,76.5h7v7h-7zM419.8,76.5h28v7h-28zM466,76.5h7v7h-7zM512.2,76.5h35v7h-35zM202.8,83.5h7v7h-7zM230.8,83.5h7v7h-7zM249,83.5h7v7h-7zM277,83.5h7v7h-7zM295.2,83.5h7v7h-7zM323.2,83.5h7v7h-7zM348.4,83.5h7v7h-7zM387.6,83.5h7v7h-7zM419.8,83.5h7v7h-7zM466,83.5h7v7h-7zM512.2,83.5h7v7h-7zM540.2,83.5h7v7h-7zM202.8,90.5h7v7h-7zM230.8,90.5h7v7h-7zM249,90.5h7v7h-7zM277,90.5h7v7h-7zM295.2,90.5h7v7h-7zM323.2,90.5h7v7h-7zM348.4,90.5h7v7h-7zM387.6,90.5h7v7h-7zM419.8,90.5h7v7h-7zM466,90.5h7v7h-7zM512.2,90.5h7v7h-7zM540.2,90.5h7v7h-7zM202.8,97.5h7v7h-7zM230.8,97.5h7v7h-7zM249,97.5h7v7h-7zM277,97.5h7v7h-7zM302.2,97.5h28v7h-28zM341.4,97.5h21v7h-21zM387.6,97.5h7v7h-7zM419.8,97.5h35v7h-35zM473,97.5h28v7h-28zM512.2,97.5h7v7h-7zM540.2,97.5h7v7h-7z\"/>\n</svg>", "magitech-lockup-horizontal-light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 160\" width=\"640\" height=\"160\">\n  <path fill=\"#B83718\" d=\"M131.8,37.75h6.5v6.5h-6.5zM105.8,44.25h6.5v6.5h-6.5zM125.3,44.25h13v6.5h-13zM118.8,50.75h26v6.5h-26zM105.8,57.25h6.5v6.5h-6.5zM118.8,57.25h32.5v6.5h-32.5zM157.8,57.25h6.5v6.5h-6.5zM99.3,63.75h26v6.5h-26zM138.3,63.75h26v6.5h-26zM99.3,70.25h19.5v6.5h-19.5zM144.8,70.25h19.5v6.5h-19.5zM92.8,76.75h19.5v13h-19.5zM151.3,76.75h19.5v13h-19.5zM99.3,89.75h13v13h-13zM151.3,89.75h13v13h-13zM105.8,102.75h13v6.5h-13zM144.8,102.75h13v6.5h-13zM105.8,109.25h52v6.5h-52zM112.3,115.75h13v6.5h-13zM138.3,115.75h13v6.5h-13z\"/>\n  <path fill=\"#F0A824\" d=\"M125.3,63.75h13v6.5h-13zM118.8,70.25h26v6.5h-26zM112.3,76.75h39v6.5h-39zM112.3,83.25h6.5v13h-6.5zM125.3,83.25h13v13h-13zM144.8,83.25h6.5v13h-6.5zM112.3,96.25h39v6.5h-39zM118.8,102.75h26v6.5h-26z\"/>\n  <path fill=\"#131215\" d=\"M118.8,83.25h6.5v13h-6.5zM138.3,83.25h6.5v13h-6.5z\"/>\n  <path fill=\"#131215\" d=\"M202.8,55.5h7v7h-7zM230.8,55.5h7v7h-7zM256,55.5h21v7h-21zM302.2,55.5h28v7h-28zM341.4,55.5h21v7h-21zM373.6,55.5h35v7h-35zM419.8,55.5h35v7h-35zM473,55.5h28v7h-28zM512.2,55.5h7v7h-7zM540.2,55.5h7v7h-7zM202.8,62.5h14v7h-14zM223.8,62.5h14v7h-14zM249,62.5h7v7h-7zM277,62.5h7v7h-7zM295.2,62.5h7v7h-7zM348.4,62.5h7v7h-7zM387.6,62.5h7v7h-7zM419.8,62.5h7v7h-7zM466,62.5h7v7h-7zM512.2,62.5h7v7h-7zM540.2,62.5h7v7h-7zM202.8,69.5h7v7h-7zM216.8,69.5h7v7h-7zM230.8,69.5h7v7h-7zM249,69.5h7v7h-7zM277,69.5h7v7h-7zM295.2,69.5h7v7h-7zM348.4,69.5h7v7h-7zM387.6,69.5h7v7h-7zM419.8,69.5h7v7h-7zM466,69.5h7v7h-7zM512.2,69.5h7v7h-7zM540.2,69.5h7v7h-7zM202.8,76.5h7v7h-7zM216.8,76.5h7v7h-7zM230.8,76.5h7v7h-7zM249,76.5h35v7h-35zM295.2,76.5h7v7h-7zM309.2,76.5h21v7h-21zM348.4,76.5h7v7h-7zM387.6,76.5h7v7h-7zM419.8,76.5h28v7h-28zM466,76.5h7v7h-7zM512.2,76.5h35v7h-35zM202.8,83.5h7v7h-7zM230.8,83.5h7v7h-7zM249,83.5h7v7h-7zM277,83.5h7v7h-7zM295.2,83.5h7v7h-7zM323.2,83.5h7v7h-7zM348.4,83.5h7v7h-7zM387.6,83.5h7v7h-7zM419.8,83.5h7v7h-7zM466,83.5h7v7h-7zM512.2,83.5h7v7h-7zM540.2,83.5h7v7h-7zM202.8,90.5h7v7h-7zM230.8,90.5h7v7h-7zM249,90.5h7v7h-7zM277,90.5h7v7h-7zM295.2,90.5h7v7h-7zM323.2,90.5h7v7h-7zM348.4,90.5h7v7h-7zM387.6,90.5h7v7h-7zM419.8,90.5h7v7h-7zM466,90.5h7v7h-7zM512.2,90.5h7v7h-7zM540.2,90.5h7v7h-7zM202.8,97.5h7v7h-7zM230.8,97.5h7v7h-7zM249,97.5h7v7h-7zM277,97.5h7v7h-7zM302.2,97.5h28v7h-28zM341.4,97.5h21v7h-21zM387.6,97.5h7v7h-7zM419.8,97.5h35v7h-35zM473,97.5h28v7h-28zM512.2,97.5h7v7h-7zM540.2,97.5h7v7h-7z\"/>\n</svg>", "magitech-lockup-horizontal-mono-black": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 160\" width=\"640\" height=\"160\">\n  <path fill=\"#000000\" d=\"M131.8,37.75h6.5v6.5h-6.5zM105.8,44.25h6.5v6.5h-6.5zM125.3,44.25h13v6.5h-13zM118.8,50.75h26v6.5h-26zM105.8,57.25h6.5v6.5h-6.5zM118.8,57.25h32.5v6.5h-32.5zM157.8,57.25h6.5v6.5h-6.5zM99.3,63.75h26v6.5h-26zM138.3,63.75h26v6.5h-26zM99.3,70.25h19.5v6.5h-19.5zM144.8,70.25h19.5v6.5h-19.5zM92.8,76.75h19.5v13h-19.5zM151.3,76.75h19.5v13h-19.5zM99.3,89.75h13v13h-13zM151.3,89.75h13v13h-13zM105.8,102.75h13v6.5h-13zM144.8,102.75h13v6.5h-13zM105.8,109.25h52v6.5h-52zM112.3,115.75h13v6.5h-13zM138.3,115.75h13v6.5h-13zM118.8,83.25h6.5v13h-6.5zM138.3,83.25h6.5v13h-6.5z\"/>\n  <path fill=\"#000000\" d=\"M202.8,55.5h7v7h-7zM230.8,55.5h7v7h-7zM256,55.5h21v7h-21zM302.2,55.5h28v7h-28zM341.4,55.5h21v7h-21zM373.6,55.5h35v7h-35zM419.8,55.5h35v7h-35zM473,55.5h28v7h-28zM512.2,55.5h7v7h-7zM540.2,55.5h7v7h-7zM202.8,62.5h14v7h-14zM223.8,62.5h14v7h-14zM249,62.5h7v7h-7zM277,62.5h7v7h-7zM295.2,62.5h7v7h-7zM348.4,62.5h7v7h-7zM387.6,62.5h7v7h-7zM419.8,62.5h7v7h-7zM466,62.5h7v7h-7zM512.2,62.5h7v7h-7zM540.2,62.5h7v7h-7zM202.8,69.5h7v7h-7zM216.8,69.5h7v7h-7zM230.8,69.5h7v7h-7zM249,69.5h7v7h-7zM277,69.5h7v7h-7zM295.2,69.5h7v7h-7zM348.4,69.5h7v7h-7zM387.6,69.5h7v7h-7zM419.8,69.5h7v7h-7zM466,69.5h7v7h-7zM512.2,69.5h7v7h-7zM540.2,69.5h7v7h-7zM202.8,76.5h7v7h-7zM216.8,76.5h7v7h-7zM230.8,76.5h7v7h-7zM249,76.5h35v7h-35zM295.2,76.5h7v7h-7zM309.2,76.5h21v7h-21zM348.4,76.5h7v7h-7zM387.6,76.5h7v7h-7zM419.8,76.5h28v7h-28zM466,76.5h7v7h-7zM512.2,76.5h35v7h-35zM202.8,83.5h7v7h-7zM230.8,83.5h7v7h-7zM249,83.5h7v7h-7zM277,83.5h7v7h-7zM295.2,83.5h7v7h-7zM323.2,83.5h7v7h-7zM348.4,83.5h7v7h-7zM387.6,83.5h7v7h-7zM419.8,83.5h7v7h-7zM466,83.5h7v7h-7zM512.2,83.5h7v7h-7zM540.2,83.5h7v7h-7zM202.8,90.5h7v7h-7zM230.8,90.5h7v7h-7zM249,90.5h7v7h-7zM277,90.5h7v7h-7zM295.2,90.5h7v7h-7zM323.2,90.5h7v7h-7zM348.4,90.5h7v7h-7zM387.6,90.5h7v7h-7zM419.8,90.5h7v7h-7zM466,90.5h7v7h-7zM512.2,90.5h7v7h-7zM540.2,90.5h7v7h-7zM202.8,97.5h7v7h-7zM230.8,97.5h7v7h-7zM249,97.5h7v7h-7zM277,97.5h7v7h-7zM302.2,97.5h28v7h-28zM341.4,97.5h21v7h-21zM387.6,97.5h7v7h-7zM419.8,97.5h35v7h-35zM473,97.5h28v7h-28zM512.2,97.5h7v7h-7zM540.2,97.5h7v7h-7z\"/>\n</svg>", "magitech-lockup-horizontal-mono-white": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 160\" width=\"640\" height=\"160\">\n  <path fill=\"#FFFFFF\" d=\"M131.8,37.75h6.5v6.5h-6.5zM105.8,44.25h6.5v6.5h-6.5zM125.3,44.25h13v6.5h-13zM118.8,50.75h26v6.5h-26zM105.8,57.25h6.5v6.5h-6.5zM118.8,57.25h32.5v6.5h-32.5zM157.8,57.25h6.5v6.5h-6.5zM99.3,63.75h26v6.5h-26zM138.3,63.75h26v6.5h-26zM99.3,70.25h19.5v6.5h-19.5zM144.8,70.25h19.5v6.5h-19.5zM92.8,76.75h19.5v13h-19.5zM151.3,76.75h19.5v13h-19.5zM99.3,89.75h13v13h-13zM151.3,89.75h13v13h-13zM105.8,102.75h13v6.5h-13zM144.8,102.75h13v6.5h-13zM105.8,109.25h52v6.5h-52zM112.3,115.75h13v6.5h-13zM138.3,115.75h13v6.5h-13zM118.8,83.25h6.5v13h-6.5zM138.3,83.25h6.5v13h-6.5z\"/>\n  <path fill=\"#FFFFFF\" d=\"M202.8,55.5h7v7h-7zM230.8,55.5h7v7h-7zM256,55.5h21v7h-21zM302.2,55.5h28v7h-28zM341.4,55.5h21v7h-21zM373.6,55.5h35v7h-35zM419.8,55.5h35v7h-35zM473,55.5h28v7h-28zM512.2,55.5h7v7h-7zM540.2,55.5h7v7h-7zM202.8,62.5h14v7h-14zM223.8,62.5h14v7h-14zM249,62.5h7v7h-7zM277,62.5h7v7h-7zM295.2,62.5h7v7h-7zM348.4,62.5h7v7h-7zM387.6,62.5h7v7h-7zM419.8,62.5h7v7h-7zM466,62.5h7v7h-7zM512.2,62.5h7v7h-7zM540.2,62.5h7v7h-7zM202.8,69.5h7v7h-7zM216.8,69.5h7v7h-7zM230.8,69.5h7v7h-7zM249,69.5h7v7h-7zM277,69.5h7v7h-7zM295.2,69.5h7v7h-7zM348.4,69.5h7v7h-7zM387.6,69.5h7v7h-7zM419.8,69.5h7v7h-7zM466,69.5h7v7h-7zM512.2,69.5h7v7h-7zM540.2,69.5h7v7h-7zM202.8,76.5h7v7h-7zM216.8,76.5h7v7h-7zM230.8,76.5h7v7h-7zM249,76.5h35v7h-35zM295.2,76.5h7v7h-7zM309.2,76.5h21v7h-21zM348.4,76.5h7v7h-7zM387.6,76.5h7v7h-7zM419.8,76.5h28v7h-28zM466,76.5h7v7h-7zM512.2,76.5h35v7h-35zM202.8,83.5h7v7h-7zM230.8,83.5h7v7h-7zM249,83.5h7v7h-7zM277,83.5h7v7h-7zM295.2,83.5h7v7h-7zM323.2,83.5h7v7h-7zM348.4,83.5h7v7h-7zM387.6,83.5h7v7h-7zM419.8,83.5h7v7h-7zM466,83.5h7v7h-7zM512.2,83.5h7v7h-7zM540.2,83.5h7v7h-7zM202.8,90.5h7v7h-7zM230.8,90.5h7v7h-7zM249,90.5h7v7h-7zM277,90.5h7v7h-7zM295.2,90.5h7v7h-7zM323.2,90.5h7v7h-7zM348.4,90.5h7v7h-7zM387.6,90.5h7v7h-7zM419.8,90.5h7v7h-7zM466,90.5h7v7h-7zM512.2,90.5h7v7h-7zM540.2,90.5h7v7h-7zM202.8,97.5h7v7h-7zM230.8,97.5h7v7h-7zM249,97.5h7v7h-7zM277,97.5h7v7h-7zM302.2,97.5h28v7h-28zM341.4,97.5h21v7h-21zM387.6,97.5h7v7h-7zM419.8,97.5h35v7h-35zM473,97.5h28v7h-28zM512.2,97.5h7v7h-7zM540.2,97.5h7v7h-7z\"/>\n</svg>", "magitech-lockup-stacked-dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 320\" width=\"540\" height=\"320\">\n  <path fill=\"#E85D35\" d=\"M270,46.3h12v12h-12zM222,58.3h12v12h-12zM258,58.3h24v12h-24zM246,70.3h48v12h-48zM222,82.3h12v12h-12zM246,82.3h60v12h-60zM318,82.3h12v12h-12zM210,94.3h48v12h-48zM282,94.3h48v12h-48zM210,106.3h36v12h-36zM294,106.3h36v12h-36zM198,118.3h36v24h-36zM306,118.3h36v24h-36zM210,142.3h24v24h-24zM306,142.3h24v24h-24zM222,166.3h24v12h-24zM294,166.3h24v12h-24zM222,178.3h96v12h-96zM234,190.3h24v12h-24zM282,190.3h24v12h-24z\"/>\n  <path fill=\"#F7C844\" d=\"M258,94.3h24v12h-24zM246,106.3h48v12h-48zM234,118.3h72v12h-72zM234,130.3h12v24h-12zM258,130.3h24v24h-24zM294,130.3h12v24h-12zM234,154.3h72v12h-72zM246,166.3h48v12h-48z\"/>\n  <path fill=\"#0D0C0F\" d=\"M246,130.3h12v24h-12zM282,130.3h12v24h-12z\"/>\n  <path fill=\"#F5F2EB\" d=\"M117.48,230.3h6.2v6.2h-6.2zM142.28,230.3h6.2v6.2h-6.2zM164.6,230.3h18.6v6.2h-18.6zM205.52,230.3h24.8v6.2h-24.8zM240.24,230.3h18.6v6.2h-18.6zM268.76,230.3h31v6.2h-31zM309.68,230.3h31v6.2h-31zM356.8,230.3h24.8v6.2h-24.8zM391.52,230.3h6.2v6.2h-6.2zM416.32,230.3h6.2v6.2h-6.2zM117.48,236.5h12.4v6.2h-12.4zM136.08,236.5h12.4v6.2h-12.4zM158.4,236.5h6.2v6.2h-6.2zM183.2,236.5h6.2v6.2h-6.2zM199.32,236.5h6.2v6.2h-6.2zM246.44,236.5h6.2v6.2h-6.2zM281.16,236.5h6.2v6.2h-6.2zM309.68,236.5h6.2v6.2h-6.2zM350.6,236.5h6.2v6.2h-6.2zM391.52,236.5h6.2v6.2h-6.2zM416.32,236.5h6.2v6.2h-6.2zM117.48,242.7h6.2v6.2h-6.2zM129.88,242.7h6.2v6.2h-6.2zM142.28,242.7h6.2v6.2h-6.2zM158.4,242.7h6.2v6.2h-6.2zM183.2,242.7h6.2v6.2h-6.2zM199.32,242.7h6.2v6.2h-6.2zM246.44,242.7h6.2v6.2h-6.2zM281.16,242.7h6.2v6.2h-6.2zM309.68,242.7h6.2v6.2h-6.2zM350.6,242.7h6.2v6.2h-6.2zM391.52,242.7h6.2v6.2h-6.2zM416.32,242.7h6.2v6.2h-6.2zM117.48,248.9h6.2v6.2h-6.2zM129.88,248.9h6.2v6.2h-6.2zM142.28,248.9h6.2v6.2h-6.2zM158.4,248.9h31v6.2h-31zM199.32,248.9h6.2v6.2h-6.2zM211.72,248.9h18.6v6.2h-18.6zM246.44,248.9h6.2v6.2h-6.2zM281.16,248.9h6.2v6.2h-6.2zM309.68,248.9h24.8v6.2h-24.8zM350.6,248.9h6.2v6.2h-6.2zM391.52,248.9h31v6.2h-31zM117.48,255.1h6.2v6.2h-6.2zM142.28,255.1h6.2v6.2h-6.2zM158.4,255.1h6.2v6.2h-6.2zM183.2,255.1h6.2v6.2h-6.2zM199.32,255.1h6.2v6.2h-6.2zM224.12,255.1h6.2v6.2h-6.2zM246.44,255.1h6.2v6.2h-6.2zM281.16,255.1h6.2v6.2h-6.2zM309.68,255.1h6.2v6.2h-6.2zM350.6,255.1h6.2v6.2h-6.2zM391.52,255.1h6.2v6.2h-6.2zM416.32,255.1h6.2v6.2h-6.2zM117.48,261.3h6.2v6.2h-6.2zM142.28,261.3h6.2v6.2h-6.2zM158.4,261.3h6.2v6.2h-6.2zM183.2,261.3h6.2v6.2h-6.2zM199.32,261.3h6.2v6.2h-6.2zM224.12,261.3h6.2v6.2h-6.2zM246.44,261.3h6.2v6.2h-6.2zM281.16,261.3h6.2v6.2h-6.2zM309.68,261.3h6.2v6.2h-6.2zM350.6,261.3h6.2v6.2h-6.2zM391.52,261.3h6.2v6.2h-6.2zM416.32,261.3h6.2v6.2h-6.2zM117.48,267.5h6.2v6.2h-6.2zM142.28,267.5h6.2v6.2h-6.2zM158.4,267.5h6.2v6.2h-6.2zM183.2,267.5h6.2v6.2h-6.2zM205.52,267.5h24.8v6.2h-24.8zM240.24,267.5h18.6v6.2h-18.6zM281.16,267.5h6.2v6.2h-6.2zM309.68,267.5h31v6.2h-31zM356.8,267.5h24.8v6.2h-24.8zM391.52,267.5h6.2v6.2h-6.2zM416.32,267.5h6.2v6.2h-6.2z\"/>\n</svg>", "magitech-lockup-stacked-light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 320\" width=\"540\" height=\"320\">\n  <path fill=\"#B83718\" d=\"M270,46.3h12v12h-12zM222,58.3h12v12h-12zM258,58.3h24v12h-24zM246,70.3h48v12h-48zM222,82.3h12v12h-12zM246,82.3h60v12h-60zM318,82.3h12v12h-12zM210,94.3h48v12h-48zM282,94.3h48v12h-48zM210,106.3h36v12h-36zM294,106.3h36v12h-36zM198,118.3h36v24h-36zM306,118.3h36v24h-36zM210,142.3h24v24h-24zM306,142.3h24v24h-24zM222,166.3h24v12h-24zM294,166.3h24v12h-24zM222,178.3h96v12h-96zM234,190.3h24v12h-24zM282,190.3h24v12h-24z\"/>\n  <path fill=\"#F0A824\" d=\"M258,94.3h24v12h-24zM246,106.3h48v12h-48zM234,118.3h72v12h-72zM234,130.3h12v24h-12zM258,130.3h24v24h-24zM294,130.3h12v24h-12zM234,154.3h72v12h-72zM246,166.3h48v12h-48z\"/>\n  <path fill=\"#131215\" d=\"M246,130.3h12v24h-12zM282,130.3h12v24h-12z\"/>\n  <path fill=\"#131215\" d=\"M117.48,230.3h6.2v6.2h-6.2zM142.28,230.3h6.2v6.2h-6.2zM164.6,230.3h18.6v6.2h-18.6zM205.52,230.3h24.8v6.2h-24.8zM240.24,230.3h18.6v6.2h-18.6zM268.76,230.3h31v6.2h-31zM309.68,230.3h31v6.2h-31zM356.8,230.3h24.8v6.2h-24.8zM391.52,230.3h6.2v6.2h-6.2zM416.32,230.3h6.2v6.2h-6.2zM117.48,236.5h12.4v6.2h-12.4zM136.08,236.5h12.4v6.2h-12.4zM158.4,236.5h6.2v6.2h-6.2zM183.2,236.5h6.2v6.2h-6.2zM199.32,236.5h6.2v6.2h-6.2zM246.44,236.5h6.2v6.2h-6.2zM281.16,236.5h6.2v6.2h-6.2zM309.68,236.5h6.2v6.2h-6.2zM350.6,236.5h6.2v6.2h-6.2zM391.52,236.5h6.2v6.2h-6.2zM416.32,236.5h6.2v6.2h-6.2zM117.48,242.7h6.2v6.2h-6.2zM129.88,242.7h6.2v6.2h-6.2zM142.28,242.7h6.2v6.2h-6.2zM158.4,242.7h6.2v6.2h-6.2zM183.2,242.7h6.2v6.2h-6.2zM199.32,242.7h6.2v6.2h-6.2zM246.44,242.7h6.2v6.2h-6.2zM281.16,242.7h6.2v6.2h-6.2zM309.68,242.7h6.2v6.2h-6.2zM350.6,242.7h6.2v6.2h-6.2zM391.52,242.7h6.2v6.2h-6.2zM416.32,242.7h6.2v6.2h-6.2zM117.48,248.9h6.2v6.2h-6.2zM129.88,248.9h6.2v6.2h-6.2zM142.28,248.9h6.2v6.2h-6.2zM158.4,248.9h31v6.2h-31zM199.32,248.9h6.2v6.2h-6.2zM211.72,248.9h18.6v6.2h-18.6zM246.44,248.9h6.2v6.2h-6.2zM281.16,248.9h6.2v6.2h-6.2zM309.68,248.9h24.8v6.2h-24.8zM350.6,248.9h6.2v6.2h-6.2zM391.52,248.9h31v6.2h-31zM117.48,255.1h6.2v6.2h-6.2zM142.28,255.1h6.2v6.2h-6.2zM158.4,255.1h6.2v6.2h-6.2zM183.2,255.1h6.2v6.2h-6.2zM199.32,255.1h6.2v6.2h-6.2zM224.12,255.1h6.2v6.2h-6.2zM246.44,255.1h6.2v6.2h-6.2zM281.16,255.1h6.2v6.2h-6.2zM309.68,255.1h6.2v6.2h-6.2zM350.6,255.1h6.2v6.2h-6.2zM391.52,255.1h6.2v6.2h-6.2zM416.32,255.1h6.2v6.2h-6.2zM117.48,261.3h6.2v6.2h-6.2zM142.28,261.3h6.2v6.2h-6.2zM158.4,261.3h6.2v6.2h-6.2zM183.2,261.3h6.2v6.2h-6.2zM199.32,261.3h6.2v6.2h-6.2zM224.12,261.3h6.2v6.2h-6.2zM246.44,261.3h6.2v6.2h-6.2zM281.16,261.3h6.2v6.2h-6.2zM309.68,261.3h6.2v6.2h-6.2zM350.6,261.3h6.2v6.2h-6.2zM391.52,261.3h6.2v6.2h-6.2zM416.32,261.3h6.2v6.2h-6.2zM117.48,267.5h6.2v6.2h-6.2zM142.28,267.5h6.2v6.2h-6.2zM158.4,267.5h6.2v6.2h-6.2zM183.2,267.5h6.2v6.2h-6.2zM205.52,267.5h24.8v6.2h-24.8zM240.24,267.5h18.6v6.2h-18.6zM281.16,267.5h6.2v6.2h-6.2zM309.68,267.5h31v6.2h-31zM356.8,267.5h24.8v6.2h-24.8zM391.52,267.5h6.2v6.2h-6.2zM416.32,267.5h6.2v6.2h-6.2z\"/>\n</svg>", "magitech-lockup-stacked-mono-black": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 320\" width=\"540\" height=\"320\">\n  <path fill=\"#000000\" d=\"M270,46.3h12v12h-12zM222,58.3h12v12h-12zM258,58.3h24v12h-24zM246,70.3h48v12h-48zM222,82.3h12v12h-12zM246,82.3h60v12h-60zM318,82.3h12v12h-12zM210,94.3h48v12h-48zM282,94.3h48v12h-48zM210,106.3h36v12h-36zM294,106.3h36v12h-36zM198,118.3h36v24h-36zM306,118.3h36v24h-36zM210,142.3h24v24h-24zM306,142.3h24v24h-24zM222,166.3h24v12h-24zM294,166.3h24v12h-24zM222,178.3h96v12h-96zM234,190.3h24v12h-24zM282,190.3h24v12h-24zM246,130.3h12v24h-12zM282,130.3h12v24h-12z\"/>\n  <path fill=\"#000000\" d=\"M117.48,230.3h6.2v6.2h-6.2zM142.28,230.3h6.2v6.2h-6.2zM164.6,230.3h18.6v6.2h-18.6zM205.52,230.3h24.8v6.2h-24.8zM240.24,230.3h18.6v6.2h-18.6zM268.76,230.3h31v6.2h-31zM309.68,230.3h31v6.2h-31zM356.8,230.3h24.8v6.2h-24.8zM391.52,230.3h6.2v6.2h-6.2zM416.32,230.3h6.2v6.2h-6.2zM117.48,236.5h12.4v6.2h-12.4zM136.08,236.5h12.4v6.2h-12.4zM158.4,236.5h6.2v6.2h-6.2zM183.2,236.5h6.2v6.2h-6.2zM199.32,236.5h6.2v6.2h-6.2zM246.44,236.5h6.2v6.2h-6.2zM281.16,236.5h6.2v6.2h-6.2zM309.68,236.5h6.2v6.2h-6.2zM350.6,236.5h6.2v6.2h-6.2zM391.52,236.5h6.2v6.2h-6.2zM416.32,236.5h6.2v6.2h-6.2zM117.48,242.7h6.2v6.2h-6.2zM129.88,242.7h6.2v6.2h-6.2zM142.28,242.7h6.2v6.2h-6.2zM158.4,242.7h6.2v6.2h-6.2zM183.2,242.7h6.2v6.2h-6.2zM199.32,242.7h6.2v6.2h-6.2zM246.44,242.7h6.2v6.2h-6.2zM281.16,242.7h6.2v6.2h-6.2zM309.68,242.7h6.2v6.2h-6.2zM350.6,242.7h6.2v6.2h-6.2zM391.52,242.7h6.2v6.2h-6.2zM416.32,242.7h6.2v6.2h-6.2zM117.48,248.9h6.2v6.2h-6.2zM129.88,248.9h6.2v6.2h-6.2zM142.28,248.9h6.2v6.2h-6.2zM158.4,248.9h31v6.2h-31zM199.32,248.9h6.2v6.2h-6.2zM211.72,248.9h18.6v6.2h-18.6zM246.44,248.9h6.2v6.2h-6.2zM281.16,248.9h6.2v6.2h-6.2zM309.68,248.9h24.8v6.2h-24.8zM350.6,248.9h6.2v6.2h-6.2zM391.52,248.9h31v6.2h-31zM117.48,255.1h6.2v6.2h-6.2zM142.28,255.1h6.2v6.2h-6.2zM158.4,255.1h6.2v6.2h-6.2zM183.2,255.1h6.2v6.2h-6.2zM199.32,255.1h6.2v6.2h-6.2zM224.12,255.1h6.2v6.2h-6.2zM246.44,255.1h6.2v6.2h-6.2zM281.16,255.1h6.2v6.2h-6.2zM309.68,255.1h6.2v6.2h-6.2zM350.6,255.1h6.2v6.2h-6.2zM391.52,255.1h6.2v6.2h-6.2zM416.32,255.1h6.2v6.2h-6.2zM117.48,261.3h6.2v6.2h-6.2zM142.28,261.3h6.2v6.2h-6.2zM158.4,261.3h6.2v6.2h-6.2zM183.2,261.3h6.2v6.2h-6.2zM199.32,261.3h6.2v6.2h-6.2zM224.12,261.3h6.2v6.2h-6.2zM246.44,261.3h6.2v6.2h-6.2zM281.16,261.3h6.2v6.2h-6.2zM309.68,261.3h6.2v6.2h-6.2zM350.6,261.3h6.2v6.2h-6.2zM391.52,261.3h6.2v6.2h-6.2zM416.32,261.3h6.2v6.2h-6.2zM117.48,267.5h6.2v6.2h-6.2zM142.28,267.5h6.2v6.2h-6.2zM158.4,267.5h6.2v6.2h-6.2zM183.2,267.5h6.2v6.2h-6.2zM205.52,267.5h24.8v6.2h-24.8zM240.24,267.5h18.6v6.2h-18.6zM281.16,267.5h6.2v6.2h-6.2zM309.68,267.5h31v6.2h-31zM356.8,267.5h24.8v6.2h-24.8zM391.52,267.5h6.2v6.2h-6.2zM416.32,267.5h6.2v6.2h-6.2z\"/>\n</svg>", "magitech-lockup-stacked-mono-white": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 320\" width=\"540\" height=\"320\">\n  <path fill=\"#FFFFFF\" d=\"M270,46.3h12v12h-12zM222,58.3h12v12h-12zM258,58.3h24v12h-24zM246,70.3h48v12h-48zM222,82.3h12v12h-12zM246,82.3h60v12h-60zM318,82.3h12v12h-12zM210,94.3h48v12h-48zM282,94.3h48v12h-48zM210,106.3h36v12h-36zM294,106.3h36v12h-36zM198,118.3h36v24h-36zM306,118.3h36v24h-36zM210,142.3h24v24h-24zM306,142.3h24v24h-24zM222,166.3h24v12h-24zM294,166.3h24v12h-24zM222,178.3h96v12h-96zM234,190.3h24v12h-24zM282,190.3h24v12h-24zM246,130.3h12v24h-12zM282,130.3h12v24h-12z\"/>\n  <path fill=\"#FFFFFF\" d=\"M117.48,230.3h6.2v6.2h-6.2zM142.28,230.3h6.2v6.2h-6.2zM164.6,230.3h18.6v6.2h-18.6zM205.52,230.3h24.8v6.2h-24.8zM240.24,230.3h18.6v6.2h-18.6zM268.76,230.3h31v6.2h-31zM309.68,230.3h31v6.2h-31zM356.8,230.3h24.8v6.2h-24.8zM391.52,230.3h6.2v6.2h-6.2zM416.32,230.3h6.2v6.2h-6.2zM117.48,236.5h12.4v6.2h-12.4zM136.08,236.5h12.4v6.2h-12.4zM158.4,236.5h6.2v6.2h-6.2zM183.2,236.5h6.2v6.2h-6.2zM199.32,236.5h6.2v6.2h-6.2zM246.44,236.5h6.2v6.2h-6.2zM281.16,236.5h6.2v6.2h-6.2zM309.68,236.5h6.2v6.2h-6.2zM350.6,236.5h6.2v6.2h-6.2zM391.52,236.5h6.2v6.2h-6.2zM416.32,236.5h6.2v6.2h-6.2zM117.48,242.7h6.2v6.2h-6.2zM129.88,242.7h6.2v6.2h-6.2zM142.28,242.7h6.2v6.2h-6.2zM158.4,242.7h6.2v6.2h-6.2zM183.2,242.7h6.2v6.2h-6.2zM199.32,242.7h6.2v6.2h-6.2zM246.44,242.7h6.2v6.2h-6.2zM281.16,242.7h6.2v6.2h-6.2zM309.68,242.7h6.2v6.2h-6.2zM350.6,242.7h6.2v6.2h-6.2zM391.52,242.7h6.2v6.2h-6.2zM416.32,242.7h6.2v6.2h-6.2zM117.48,248.9h6.2v6.2h-6.2zM129.88,248.9h6.2v6.2h-6.2zM142.28,248.9h6.2v6.2h-6.2zM158.4,248.9h31v6.2h-31zM199.32,248.9h6.2v6.2h-6.2zM211.72,248.9h18.6v6.2h-18.6zM246.44,248.9h6.2v6.2h-6.2zM281.16,248.9h6.2v6.2h-6.2zM309.68,248.9h24.8v6.2h-24.8zM350.6,248.9h6.2v6.2h-6.2zM391.52,248.9h31v6.2h-31zM117.48,255.1h6.2v6.2h-6.2zM142.28,255.1h6.2v6.2h-6.2zM158.4,255.1h6.2v6.2h-6.2zM183.2,255.1h6.2v6.2h-6.2zM199.32,255.1h6.2v6.2h-6.2zM224.12,255.1h6.2v6.2h-6.2zM246.44,255.1h6.2v6.2h-6.2zM281.16,255.1h6.2v6.2h-6.2zM309.68,255.1h6.2v6.2h-6.2zM350.6,255.1h6.2v6.2h-6.2zM391.52,255.1h6.2v6.2h-6.2zM416.32,255.1h6.2v6.2h-6.2zM117.48,261.3h6.2v6.2h-6.2zM142.28,261.3h6.2v6.2h-6.2zM158.4,261.3h6.2v6.2h-6.2zM183.2,261.3h6.2v6.2h-6.2zM199.32,261.3h6.2v6.2h-6.2zM224.12,261.3h6.2v6.2h-6.2zM246.44,261.3h6.2v6.2h-6.2zM281.16,261.3h6.2v6.2h-6.2zM309.68,261.3h6.2v6.2h-6.2zM350.6,261.3h6.2v6.2h-6.2zM391.52,261.3h6.2v6.2h-6.2zM416.32,261.3h6.2v6.2h-6.2zM117.48,267.5h6.2v6.2h-6.2zM142.28,267.5h6.2v6.2h-6.2zM158.4,267.5h6.2v6.2h-6.2zM183.2,267.5h6.2v6.2h-6.2zM205.52,267.5h24.8v6.2h-24.8zM240.24,267.5h18.6v6.2h-18.6zM281.16,267.5h6.2v6.2h-6.2zM309.68,267.5h31v6.2h-31zM356.8,267.5h24.8v6.2h-24.8zM391.52,267.5h6.2v6.2h-6.2zM416.32,267.5h6.2v6.2h-6.2z\"/>\n</svg>", "magitech-emblem-dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" width=\"512\" height=\"512\">\n  <rect width=\"512\" height=\"512\" fill=\"#0D0C0F\"/>\n  <g transform=\"translate(0, 42)\">\n    <rect x=\"120\" y=\"56\" width=\"272\" height=\"316\" fill=\"#151319\"/>\n    <rect x=\"120\" y=\"56\" width=\"272\" height=\"316\" fill=\"none\" stroke=\"#F5F2EB\" stroke-width=\"4\"/>\n    <path fill=\"#E85D35\" d=\"M256,82h14v14h-14zM200,96h14v14h-14zM242,96h28v14h-28zM228,110h56v14h-56zM200,124h14v14h-14zM228,124h70v14h-70zM312,124h14v14h-14zM186,138h56v14h-56zM270,138h56v14h-56zM186,152h42v14h-42zM284,152h42v14h-42zM172,166h42v28h-42zM298,166h42v28h-42zM186,194h28v28h-28zM298,194h28v28h-28zM200,222h28v14h-28zM284,222h28v14h-28zM200,236h112v14h-112zM214,250h28v14h-28zM270,250h28v14h-28z\"/>\n    <path fill=\"#F7C844\" d=\"M242,138h28v14h-28zM228,152h56v14h-56zM214,166h84v14h-84zM214,180h14v28h-14zM242,180h28v28h-28zM284,180h14v28h-14zM214,208h84v14h-84zM228,222h56v14h-56z\"/>\n    <path fill=\"#151319\" d=\"M228,180h14v28h-14zM270,180h14v28h-14z\"/>\n    <rect x=\"148\" y=\"292\" width=\"216\" height=\"2\" fill=\"#3B3545\"/>\n    <path fill=\"#F5F2EB\" d=\"M141.28,312h4.8v4.8h-4.8zM160.48,312h4.8v4.8h-4.8zM176.8,312h14.4v4.8h-14.4zM207.52,312h19.2v4.8h-19.2zM233.44,312h14.4v4.8h-14.4zM254.56,312h24v4.8h-24zM285.28,312h24v4.8h-24zM320.8,312h19.2v4.8h-19.2zM346.72,312h4.8v4.8h-4.8zM365.92,312h4.8v4.8h-4.8zM141.28,316.8h9.6v4.8h-9.6zM155.68,316.8h9.6v4.8h-9.6zM172,316.8h4.8v4.8h-4.8zM191.2,316.8h4.8v4.8h-4.8zM202.72,316.8h4.8v4.8h-4.8zM238.24,316.8h4.8v4.8h-4.8zM264.16,316.8h4.8v4.8h-4.8zM285.28,316.8h4.8v4.8h-4.8zM316,316.8h4.8v4.8h-4.8zM346.72,316.8h4.8v4.8h-4.8zM365.92,316.8h4.8v4.8h-4.8zM141.28,321.6h4.8v4.8h-4.8zM150.88,321.6h4.8v4.8h-4.8zM160.48,321.6h4.8v4.8h-4.8zM172,321.6h4.8v4.8h-4.8zM191.2,321.6h4.8v4.8h-4.8zM202.72,321.6h4.8v4.8h-4.8zM238.24,321.6h4.8v4.8h-4.8zM264.16,321.6h4.8v4.8h-4.8zM285.28,321.6h4.8v4.8h-4.8zM316,321.6h4.8v4.8h-4.8zM346.72,321.6h4.8v4.8h-4.8zM365.92,321.6h4.8v4.8h-4.8zM141.28,326.4h4.8v4.8h-4.8zM150.88,326.4h4.8v4.8h-4.8zM160.48,326.4h4.8v4.8h-4.8zM172,326.4h24v4.8h-24zM202.72,326.4h4.8v4.8h-4.8zM212.32,326.4h14.4v4.8h-14.4zM238.24,326.4h4.8v4.8h-4.8zM264.16,326.4h4.8v4.8h-4.8zM285.28,326.4h19.2v4.8h-19.2zM316,326.4h4.8v4.8h-4.8zM346.72,326.4h24v4.8h-24zM141.28,331.2h4.8v4.8h-4.8zM160.48,331.2h4.8v4.8h-4.8zM172,331.2h4.8v4.8h-4.8zM191.2,331.2h4.8v4.8h-4.8zM202.72,331.2h4.8v4.8h-4.8zM221.92,331.2h4.8v4.8h-4.8zM238.24,331.2h4.8v4.8h-4.8zM264.16,331.2h4.8v4.8h-4.8zM285.28,331.2h4.8v4.8h-4.8zM316,331.2h4.8v4.8h-4.8zM346.72,331.2h4.8v4.8h-4.8zM365.92,331.2h4.8v4.8h-4.8zM141.28,336h4.8v4.8h-4.8zM160.48,336h4.8v4.8h-4.8zM172,336h4.8v4.8h-4.8zM191.2,336h4.8v4.8h-4.8zM202.72,336h4.8v4.8h-4.8zM221.92,336h4.8v4.8h-4.8zM238.24,336h4.8v4.8h-4.8zM264.16,336h4.8v4.8h-4.8zM285.28,336h4.8v4.8h-4.8zM316,336h4.8v4.8h-4.8zM346.72,336h4.8v4.8h-4.8zM365.92,336h4.8v4.8h-4.8zM141.28,340.8h4.8v4.8h-4.8zM160.48,340.8h4.8v4.8h-4.8zM172,340.8h4.8v4.8h-4.8zM191.2,340.8h4.8v4.8h-4.8zM207.52,340.8h19.2v4.8h-19.2zM233.44,340.8h14.4v4.8h-14.4zM264.16,340.8h4.8v4.8h-4.8zM285.28,340.8h24v4.8h-24zM320.8,340.8h19.2v4.8h-19.2zM346.72,340.8h4.8v4.8h-4.8zM365.92,340.8h4.8v4.8h-4.8z\"/>\n  </g>\n</svg>", "magitech-emblem-light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" width=\"512\" height=\"512\">\n  <rect width=\"512\" height=\"512\" fill=\"#F7F4EE\"/>\n  <g transform=\"translate(0, 42)\">\n    <rect x=\"120\" y=\"56\" width=\"272\" height=\"316\" fill=\"#131215\"/>\n    <path fill=\"#E85D35\" d=\"M256,82h14v14h-14zM200,96h14v14h-14zM242,96h28v14h-28zM228,110h56v14h-56zM200,124h14v14h-14zM228,124h70v14h-70zM312,124h14v14h-14zM186,138h56v14h-56zM270,138h56v14h-56zM186,152h42v14h-42zM284,152h42v14h-42zM172,166h42v28h-42zM298,166h42v28h-42zM186,194h28v28h-28zM298,194h28v28h-28zM200,222h28v14h-28zM284,222h28v14h-28zM200,236h112v14h-112zM214,250h28v14h-28zM270,250h28v14h-28z\"/>\n    <path fill=\"#F7C844\" d=\"M242,138h28v14h-28zM228,152h56v14h-56zM214,166h84v14h-84zM214,180h14v28h-14zM242,180h28v28h-28zM284,180h14v28h-14zM214,208h84v14h-84zM228,222h56v14h-56z\"/>\n    <path fill=\"#131215\" d=\"M228,180h14v28h-14zM270,180h14v28h-14z\"/>\n    <rect x=\"148\" y=\"292\" width=\"216\" height=\"2\" fill=\"#3A3542\"/>\n    <path fill=\"#F7F4EE\" d=\"M141.28,312h4.8v4.8h-4.8zM160.48,312h4.8v4.8h-4.8zM176.8,312h14.4v4.8h-14.4zM207.52,312h19.2v4.8h-19.2zM233.44,312h14.4v4.8h-14.4zM254.56,312h24v4.8h-24zM285.28,312h24v4.8h-24zM320.8,312h19.2v4.8h-19.2zM346.72,312h4.8v4.8h-4.8zM365.92,312h4.8v4.8h-4.8zM141.28,316.8h9.6v4.8h-9.6zM155.68,316.8h9.6v4.8h-9.6zM172,316.8h4.8v4.8h-4.8zM191.2,316.8h4.8v4.8h-4.8zM202.72,316.8h4.8v4.8h-4.8zM238.24,316.8h4.8v4.8h-4.8zM264.16,316.8h4.8v4.8h-4.8zM285.28,316.8h4.8v4.8h-4.8zM316,316.8h4.8v4.8h-4.8zM346.72,316.8h4.8v4.8h-4.8zM365.92,316.8h4.8v4.8h-4.8zM141.28,321.6h4.8v4.8h-4.8zM150.88,321.6h4.8v4.8h-4.8zM160.48,321.6h4.8v4.8h-4.8zM172,321.6h4.8v4.8h-4.8zM191.2,321.6h4.8v4.8h-4.8zM202.72,321.6h4.8v4.8h-4.8zM238.24,321.6h4.8v4.8h-4.8zM264.16,321.6h4.8v4.8h-4.8zM285.28,321.6h4.8v4.8h-4.8zM316,321.6h4.8v4.8h-4.8zM346.72,321.6h4.8v4.8h-4.8zM365.92,321.6h4.8v4.8h-4.8zM141.28,326.4h4.8v4.8h-4.8zM150.88,326.4h4.8v4.8h-4.8zM160.48,326.4h4.8v4.8h-4.8zM172,326.4h24v4.8h-24zM202.72,326.4h4.8v4.8h-4.8zM212.32,326.4h14.4v4.8h-14.4zM238.24,326.4h4.8v4.8h-4.8zM264.16,326.4h4.8v4.8h-4.8zM285.28,326.4h19.2v4.8h-19.2zM316,326.4h4.8v4.8h-4.8zM346.72,326.4h24v4.8h-24zM141.28,331.2h4.8v4.8h-4.8zM160.48,331.2h4.8v4.8h-4.8zM172,331.2h4.8v4.8h-4.8zM191.2,331.2h4.8v4.8h-4.8zM202.72,331.2h4.8v4.8h-4.8zM221.92,331.2h4.8v4.8h-4.8zM238.24,331.2h4.8v4.8h-4.8zM264.16,331.2h4.8v4.8h-4.8zM285.28,331.2h4.8v4.8h-4.8zM316,331.2h4.8v4.8h-4.8zM346.72,331.2h4.8v4.8h-4.8zM365.92,331.2h4.8v4.8h-4.8zM141.28,336h4.8v4.8h-4.8zM160.48,336h4.8v4.8h-4.8zM172,336h4.8v4.8h-4.8zM191.2,336h4.8v4.8h-4.8zM202.72,336h4.8v4.8h-4.8zM221.92,336h4.8v4.8h-4.8zM238.24,336h4.8v4.8h-4.8zM264.16,336h4.8v4.8h-4.8zM285.28,336h4.8v4.8h-4.8zM316,336h4.8v4.8h-4.8zM346.72,336h4.8v4.8h-4.8zM365.92,336h4.8v4.8h-4.8zM141.28,340.8h4.8v4.8h-4.8zM160.48,340.8h4.8v4.8h-4.8zM172,340.8h4.8v4.8h-4.8zM191.2,340.8h4.8v4.8h-4.8zM207.52,340.8h19.2v4.8h-19.2zM233.44,340.8h14.4v4.8h-14.4zM264.16,340.8h4.8v4.8h-4.8zM285.28,340.8h24v4.8h-24zM320.8,340.8h19.2v4.8h-19.2zM346.72,340.8h4.8v4.8h-4.8zM365.92,340.8h4.8v4.8h-4.8z\"/>\n  </g>\n</svg>", "avatar-dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" width=\"512\" height=\"512\">\n  <rect width=\"512\" height=\"512\" fill=\"#0D0C0F\"/>\n  <path fill=\"#E85D35\" d=\"M256,74h28v28h-28zM144,102h28v28h-28zM228,102h56v28h-56zM200,130h112v28h-112zM144,158h28v28h-28zM200,158h140v28h-140zM368,158h28v28h-28zM116,186h112v28h-112zM284,186h112v28h-112zM116,214h84v28h-84zM312,214h84v28h-84zM88,242h84v56h-84zM340,242h84v56h-84zM116,298h56v56h-56zM340,298h56v56h-56zM144,354h56v28h-56zM312,354h56v28h-56zM144,382h224v28h-224zM172,410h56v28h-56zM284,410h56v28h-56z\"/>\n  <path fill=\"#F7C844\" d=\"M228,186h56v28h-56zM200,214h112v28h-112zM172,242h168v28h-168zM172,270h28v56h-28zM228,270h56v56h-56zM312,270h28v56h-28zM172,326h168v28h-168zM200,354h112v28h-112z\"/>\n  <path fill=\"#0D0C0F\" d=\"M200,270h28v56h-28zM284,270h28v56h-28z\"/>\n</svg>", "avatar-light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" width=\"512\" height=\"512\">\n  <rect width=\"512\" height=\"512\" fill=\"#F7F4EE\"/>\n  <path fill=\"#B83718\" d=\"M256,74h28v28h-28zM144,102h28v28h-28zM228,102h56v28h-56zM200,130h112v28h-112zM144,158h28v28h-28zM200,158h140v28h-140zM368,158h28v28h-28zM116,186h112v28h-112zM284,186h112v28h-112zM116,214h84v28h-84zM312,214h84v28h-84zM88,242h84v56h-84zM340,242h84v56h-84zM116,298h56v56h-56zM340,298h56v56h-56zM144,354h56v28h-56zM312,354h56v28h-56zM144,382h224v28h-224zM172,410h56v28h-56zM284,410h56v28h-56z\"/>\n  <path fill=\"#F0A824\" d=\"M228,186h56v28h-56zM200,214h112v28h-112zM172,242h168v28h-168zM172,270h28v56h-28zM228,270h56v56h-56zM312,270h28v56h-28zM172,326h168v28h-168zM200,354h112v28h-112z\"/>\n  <path fill=\"#131215\" d=\"M200,270h28v56h-28zM284,270h28v56h-28z\"/>\n</svg>", "favicon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\">\n  <rect width=\"128\" height=\"128\" fill=\"#0D0C0F\"/>\n  <path fill=\"#E85D35\" d=\"M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z\"/>\n  <path fill=\"#F7C844\" d=\"M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z\"/>\n  <path fill=\"#0D0C0F\" d=\"M48,64h8v16h-8zM72,64h8v16h-8z\"/>\n</svg>"};
+      var UNICODE_ROWS = ["        \u2584", "    \u2580 \u2584\u2588\u2588\u2584", "   \u2584\u2588\u2584\u2588\u2580\u2580\u2588\u2588\u2584\u2588", "  \u2584\u2588\u2588\u2580    \u2580\u2588\u2588\u2584", "  \u2580\u2588\u2588 \u2588  \u2588 \u2588\u2588\u2580", "   \u2580\u2588\u2584    \u2584\u2588\u2580", "    \u2580\u2588\u2588\u2580\u2580\u2588\u2588\u2580"];
+      var SPARK_GRID = [
+        "................",
+        "........O.......",
+        "....O..OO.......",
+        "......OOOO......",
+        "....O.OOOOO.O...",
+        "...OOOOCCOOOO...",
+        "...OOOCCCCOOO...",
+        "..OOOCCCCCCOOO..",
+        "..OOOCECCECOOO..",
+        "...OOCECCECOO...",
+        "...OOCCCCCCOO...",
+        "....OOCCCCOO....",
+        "....OOOOOOOO....",
+        ".....OO..OO.....",
+        "................",
+        "................"
+      ];
+
+      // 1. Toast helper
+      var toast = document.getElementById("copyToast");
+      var toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("is-shown");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("is-shown");
+        }, 1800);
+      }
+
+      function copyText(text, label) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast("Copied " + label);
+          }, function () {
+            showToast("Copied " + label);
+          });
+        } else {
+          showToast("Copied " + label);
+        }
+      }
+
+      // 2. Theme Switching (Obsidian / Alabaster + ?theme= sync)
+      var btnDark = document.getElementById("btnThemeDark");
+      var btnLight = document.getElementById("btnThemeLight");
+      var suiteMode = document.documentElement.getAttribute("data-theme") || "dark";
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        btnDark.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+        btnLight.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+        try {
+          window.localStorage.setItem("mg-brand-theme", theme);
+        } catch (e) {}
+        setSuiteMode(theme);
+        renderWorkbench();
+      }
+
+      btnDark.addEventListener("click", function () { applyTheme("dark"); });
+      btnLight.addEventListener("click", function () { applyTheme("light"); });
+
+      // 3. Build 16x16 Workbench Grid Lines & ANSI Unicode Sprite
+      var wbGrid = document.getElementById("wbLayerGrid");
+      var gridSvg = "";
+      for (var i = 0; i <= 16; i++) {
+        var p = i * 8;
+        var strokeW = (i % 4 === 0) ? "0.8" : "0.45";
+        var strokeCol = (i % 4 === 0) ? "var(--mg-ink-secondary)" : "var(--mg-border-interactive)";
+        gridSvg += '<line x1="' + p + '" y1="0" x2="' + p + '" y2="128" stroke="' + strokeCol + '" stroke-width="' + strokeW + '" opacity="0.55"/>';
+        gridSvg += '<line x1="0" y1="' + p + '" x2="128" y2="' + p + '" stroke="' + strokeCol + '" stroke-width="' + strokeW + '" opacity="0.55"/>';
+      }
+      wbGrid.innerHTML = gridSvg;
+
+      // Render colored HTML half-blocks for Terminal ANSI mode
+      var ansiPre = document.getElementById("wbAnsiPre");
+      var ansiHtml = "";
+      var pal = { O: "#E85D35", C: "#F7C844", E: "#0D0C0F", ".": null };
+      for (var pair = 0; pair < 8; pair++) {
+        var topR = SPARK_GRID[pair * 2];
+        var botR = SPARK_GRID[pair * 2 + 1];
+        for (var col = 0; col < 16; col++) {
+          var tc = pal[topR[col]];
+          var bc = pal[botR[col]];
+          if (!tc && !bc) {
+            ansiHtml += " ";
+          } else if (tc && !bc) {
+            ansiHtml += '<span style="color:' + tc + '">▀</span>';
+          } else if (!tc && bc) {
+            ansiHtml += '<span style="color:' + bc + '">▄</span>';
+          } else if (tc === bc) {
+            ansiHtml += '<span style="color:' + tc + '">█</span>';
+          } else {
+            ansiHtml += '<span style="color:' + tc + ';background:' + bc + '">▀</span>';
+          }
+        }
+        if (pair < 7) ansiHtml += "\n";
+      }
+      ansiPre.innerHTML = ansiHtml;
+
+      var wbState = { grid: true, cavity: false, crop: false, mono: false, ansi: false };
+      var wbSvg = document.getElementById("wbSvg");
+      var wbTerminal = document.getElementById("wbTerminal");
+      var wbOuter = document.getElementById("wbOuter");
+      var wbCore = document.getElementById("wbCore");
+      var wbEyes = document.getElementById("wbEyes");
+      var wbLayerCavity = document.getElementById("wbLayerCavity");
+      var wbLayerCrop = document.getElementById("wbLayerCrop");
+
+      function renderWorkbench() {
+        wbTerminal.classList.toggle("is-visible", wbState.ansi);
+        wbSvg.style.display = wbState.ansi ? "none" : "block";
+        wbGrid.setAttribute("opacity", wbState.grid ? "1" : "0");
+        wbLayerCavity.setAttribute("opacity", wbState.cavity ? "1" : "0");
+        wbLayerCrop.setAttribute("opacity", wbState.crop ? "1" : "0");
+
+        if (wbState.mono) {
+          wbOuter.setAttribute("fill", "var(--mg-ink-primary)");
+          wbCore.setAttribute("fill", "var(--mg-surface-canvas)");
+          wbEyes.setAttribute("fill", "var(--mg-ink-primary)");
+        } else {
+          wbOuter.setAttribute("fill", "var(--mg-accent-primary)");
+          wbCore.setAttribute("fill", "var(--mg-accent-solar)");
+          var isLight = document.documentElement.getAttribute("data-theme") === "light";
+          wbEyes.setAttribute("fill", isLight ? "#131215" : "#0D0C0F");
+        }
+      }
+
+      document.querySelectorAll(".wb-toggle").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var key = btn.getAttribute("data-wb");
+          wbState[key] = !wbState[key];
+          btn.setAttribute("aria-pressed", wbState[key] ? "true" : "false");
+          renderWorkbench();
+        });
+      });
+
+      // 4. Logo Suite Colorway Switcher + Copy/Download
+      var prevMark = document.getElementById("prevMark");
+      var prevHoriz = document.getElementById("prevHoriz");
+      var prevStacked = document.getElementById("prevStacked");
+      var prevEmblem = document.getElementById("prevEmblem");
+
+      function assetKey(slot, mode) {
+        if (slot === "mark") return "magitech-mark-" + mode;
+        if (slot === "horiz") return "magitech-lockup-horizontal-" + mode;
+        if (slot === "stacked") return "magitech-lockup-stacked-" + mode;
+        if (slot === "emblem") return "magitech-emblem-" + (mode === "light" || mode === "mono-black" ? "light" : "dark");
+        return "magitech-mark";
+      }
+
+      function setSuiteMode(mode) {
+        suiteMode = mode;
+        document.querySelectorAll("[data-suite-mode]").forEach(function (b) {
+          b.setAttribute("aria-pressed", b.getAttribute("data-suite-mode") === mode ? "true" : "false");
+        });
+        var embMode = (mode === "light" || mode === "mono-black") ? "light" : "dark";
+        prevMark.setAttribute("data-bg", mode);
+        prevHoriz.setAttribute("data-bg", mode);
+        prevStacked.setAttribute("data-bg", mode);
+        prevEmblem.setAttribute("data-bg", embMode);
+
+        prevMark.innerHTML = SVGS[assetKey("mark", mode)];
+        prevHoriz.innerHTML = SVGS[assetKey("horiz", mode)];
+        prevStacked.innerHTML = SVGS[assetKey("stacked", mode)];
+        prevEmblem.innerHTML = SVGS[assetKey("emblem", mode)];
+      }
+
+      document.querySelectorAll("[data-suite-mode]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setSuiteMode(btn.getAttribute("data-suite-mode"));
+        });
+      });
+
+      document.querySelectorAll("[data-copy-asset]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var slot = btn.getAttribute("data-copy-asset");
+          var key = assetKey(slot, suiteMode);
+          copyText(SVGS[key], key + ".svg");
+        });
+      });
+
+      document.querySelectorAll("[data-dl-asset]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var slot = btn.getAttribute("data-dl-asset");
+          var key = assetKey(slot, suiteMode);
+          var blob = new Blob([SVGS[key]], { type: "image/svg+xml" });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement("a");
+          a.href = url;
+          a.download = key + ".svg";
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+          showToast("Downloaded " + key + ".svg");
+        });
+      });
+
+      document.getElementById("heroCopyMarkBtn").addEventListener("click", function () {
+        copyText(SVGS["magitech-mark"], "magitech-mark.svg");
+      });
+
+      // 5. Live Scale Slider
+      var scaleSlider = document.getElementById("scaleSlider");
+      var liveScaleSvg = document.getElementById("liveScaleSvg");
+      var scaleReadout = document.getElementById("scaleReadout");
+      scaleSlider.addEventListener("input", function () {
+        var v = scaleSlider.value;
+        liveScaleSvg.setAttribute("width", v);
+        liveScaleSvg.setAttribute("height", v);
+        scaleReadout.textContent = v + "px";
+      });
+
+      // 6. Color Swatches Copy + Live WCAG Pair Tester
+      document.querySelectorAll("[data-copy-hex]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var hex = btn.getAttribute("data-copy-hex");
+          copyText(hex, hex);
+        });
+      });
+
+      function relLum(hex) {
+        var r = parseInt(hex.slice(1, 3), 16) / 255;
+        var g = parseInt(hex.slice(3, 5), 16) / 255;
+        var b = parseInt(hex.slice(5, 7), 16) / 255;
+        function ch(c) { return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }
+        return 0.2126 * ch(r) + 0.7152 * ch(g) + 0.0722 * ch(b);
+      }
+
+      var fgSel = document.getElementById("fgSelect");
+      var bgSel = document.getElementById("bgSelect");
+      var pairPreview = document.getElementById("pairPreview");
+      var pairRatio = document.getElementById("pairRatio");
+      var pairGrade = document.getElementById("pairGrade");
+
+      function updatePairTester() {
+        var fg = fgSel.value;
+        var bg = bgSel.value;
+        var l1 = relLum(fg);
+        var l2 = relLum(bg);
+        var ratio = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+        pairPreview.style.color = fg;
+        pairPreview.style.backgroundColor = bg;
+        pairRatio.textContent = "Ratio: " + ratio.toFixed(2) + ":1";
+        if (ratio >= 7.0) pairGrade.textContent = "AAA (Body & UI)";
+        else if (ratio >= 4.5) pairGrade.textContent = "AA (Body & UI)";
+        else if (ratio >= 3.0) pairGrade.textContent = "AA Large / UI Only";
+        else pairGrade.textContent = "FAIL (< 3.0:1)";
+      }
+      fgSel.addEventListener("change", updatePairTester);
+      bgSel.addEventListener("change", updatePairTester);
+      updatePairTester();
+
+      // 7. Ecosystem Layer Filter
+      document.querySelectorAll("[data-layer-filter]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var layer = btn.getAttribute("data-layer-filter");
+          document.querySelectorAll("[data-layer-filter]").forEach(function (b) {
+            b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+          });
+          document.querySelectorAll("#repoGrid .repo-item").forEach(function (card) {
+            var show = (layer === "all" || card.getAttribute("data-layer") === layer);
+            card.hidden = !show;
+          });
+        });
+      });
+
+      // 8. Copy GitHub Picture Snippet
+      document.getElementById("copyPictureBtn").addEventListener("click", function () {
+        copyText(document.getElementById("pictureSnippet").textContent, "GitHub <picture> HTML");
+      });
+
+      // 9. Active Nav Tracking (never hides content; updates active underline only)
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-link"));
+      if ("IntersectionObserver" in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = entry.target.getAttribute("id");
+              navLinks.forEach(function (lnk) {
+                lnk.classList.toggle("is-active", lnk.getAttribute("href") === "#" + id);
+              });
+            }
+          });
+        }, { rootMargin: "-30% 0px -55% 0px" });
+        document.querySelectorAll("main section[id]").forEach(function (sec) { obs.observe(sec); });
+      }
+
+      // Initial render sync
+      var initTheme = document.documentElement.getAttribute("data-theme") || "dark";
+      applyTheme(initTheme);
+    })();
+  </script>
+</body>
+</html>

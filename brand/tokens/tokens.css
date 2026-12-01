@@ -1,0 +1,353 @@
+/* Magitech Design System Tokens (v2.0.0 — 01 · Spark)
+ * Generated from canonical Magitech Spark (16x16 Pixel-Grid Fire Familiar) brand lock.
+ * Strictly zero T1/T9 Google-shelf defaults, zero C1/C6 neon gradients, zero magic values.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* -------------------------------------------------------------------------
+   * 1. Raw Spark Color Primitives
+   * ---------------------------------------------------------------------- */
+  --mg-raw-warm-alabaster: #F7F4EE;
+  --mg-raw-alabaster-elevated: #EFECE4;
+  --mg-raw-alabaster-recessed: #E7E3D9;
+  --mg-raw-alabaster-seam: #DDD8CC;
+  --mg-raw-light-border-interactive: #807A70;
+  --mg-raw-obsidian-ink: #131215;
+  --mg-raw-warm-umber: #5B5650;
+  --mg-raw-stone-muted: #645E57;
+
+  --mg-raw-carbon-obsidian: #0D0C0F;
+  --mg-raw-obsidian-elevated: #151319;
+  --mg-raw-obsidian-recessed: #1B1821;
+  --mg-raw-obsidian-seam: #2A2633;
+  --mg-raw-dark-border-interactive: #75707D;
+  --mg-raw-chalk: #F5F2EB;
+  --mg-raw-cool-ash: #A19BA8;
+  --mg-raw-ash-muted: #8C8694;
+
+  --mg-raw-deep-ember: #B83718;
+  --mg-raw-deep-ember-hover: #9C2D12;
+  --mg-raw-deep-ember-active: #80230D;
+  --mg-raw-deep-ember-tint: #F5E7E2;
+  --mg-raw-amber-core: #F0A824;
+  --mg-raw-amber-text: #966206;
+
+  --mg-raw-ember-coral: #E85D35;
+  --mg-raw-ember-coral-hover: #F07854;
+  --mg-raw-ember-coral-active: #F59275;
+  --mg-raw-ember-coral-tint: #291512;
+  --mg-raw-solar-core: #F7C844;
+
+  --mg-raw-deep-verdigris: #1E6C5F;
+  --mg-raw-deep-verdigris-tint: #E4EFEA;
+  --mg-raw-patinated-verdigris: #4AA896;
+  --mg-raw-patinated-verdigris-tint: #122420;
+
+  --mg-raw-ochre-warn: #8C5A08;
+  --mg-raw-ochre-warn-tint: #F4EBDC;
+  --mg-raw-solar-warn-tint: #272011;
+
+  --mg-raw-garnet-danger: #A62626;
+  --mg-raw-garnet-danger-tint: #F5E5E5;
+  --mg-raw-luminous-danger: #F06A6A;
+  --mg-raw-luminous-danger-tint: #2A1518;
+
+  /* -------------------------------------------------------------------------
+   * 2. Typography Scale (Anti-Slop Stack)
+   * ---------------------------------------------------------------------- */
+  --mg-font-display: 'Söhne', 'Switzer', 'Adwaita Sans', 'Nimbus Sans', system-ui, sans-serif;
+  --mg-font-sans: 'Söhne', 'Switzer', 'Adwaita Sans', 'Nimbus Sans', system-ui, sans-serif;
+  --mg-font-mono: 'Berkeley Mono', 'iA Writer Mono S', 'Adwaita Mono', ui-monospace, monospace;
+
+  --mg-text-xs: 0.75rem;
+  --mg-text-sm: 0.875rem;
+  --mg-text-base: 1rem;
+  --mg-text-lg: 1.125rem;
+  --mg-text-xl: 1.375rem;
+  --mg-text-2xl: 1.75rem;
+  --mg-text-3xl: 2.25rem;
+  --mg-text-4xl: 3rem;
+  --mg-text-5xl: 4rem;
+
+  --mg-leading-tight: 1.1;
+  --mg-leading-snug: 1.25;
+  --mg-leading-normal: 1.5;
+  --mg-leading-relaxed: 1.625;
+
+  --mg-weight-regular: 400;
+  --mg-weight-medium: 500;
+  --mg-weight-semibold: 600;
+  --mg-weight-bold: 700;
+
+  --mg-tracking-display: -0.02em;
+  --mg-tracking-tight: -0.01em;
+  --mg-tracking-normal: 0em;
+  --mg-tracking-label: 0.06em;
+
+  /* -------------------------------------------------------------------------
+   * 3. 8u Pixel-Grid Spatial System, 0px Architectural Radii, Borders & Motion
+   * ---------------------------------------------------------------------- */
+  --mg-space-0: 0px;
+  --mg-space-1: 4px;
+  --mg-space-2: 8px;
+  --mg-space-3: 12px;
+  --mg-space-4: 16px;
+  --mg-space-6: 24px;
+  --mg-space-8: 32px;
+  --mg-space-12: 48px;
+  --mg-space-16: 64px;
+  --mg-space-20: 80px;
+  --mg-space-24: 96px;
+  --mg-space-32: 128px;
+
+  --mg-radius-none: 0px;
+  --mg-radius-xs: 0px;
+  --mg-radius-sm: 0px;
+
+  --mg-border-hairline: 1px;
+  --mg-border-medium: 1.5px;
+  --mg-border-focus-width: 2px;
+  --mg-focus-offset: 2px;
+
+  --mg-duration-instant: 0ms;
+  --mg-duration-fast: 120ms;
+  --mg-duration-normal: 220ms;
+  --mg-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --mg-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+
+  /* -------------------------------------------------------------------------
+   * 4. Default Theme Semantics (Light Mode: Warm Alabaster Paper)
+   * ---------------------------------------------------------------------- */
+  --mg-surface-canvas: var(--mg-raw-warm-alabaster);
+  --mg-surface-elevated: var(--mg-raw-alabaster-elevated);
+  --mg-surface-recessed: var(--mg-raw-alabaster-recessed);
+  --mg-surface-seam: var(--mg-raw-alabaster-seam);
+  --mg-surface-accent-tint: var(--mg-raw-deep-ember-tint);
+  --mg-surface-pass-tint: var(--mg-raw-deep-verdigris-tint);
+  --mg-surface-warn-tint: var(--mg-raw-ochre-warn-tint);
+  --mg-surface-danger-tint: var(--mg-raw-garnet-danger-tint);
+
+  --mg-ink-primary: var(--mg-raw-obsidian-ink);
+  --mg-ink-secondary: var(--mg-raw-warm-umber);
+  --mg-ink-muted: var(--mg-raw-stone-muted);
+  --mg-ink-on-accent: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-pass: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-warn: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-danger: var(--mg-raw-warm-alabaster);
+
+  --mg-accent-primary: var(--mg-raw-deep-ember);
+  --mg-accent-hover: var(--mg-raw-deep-ember-hover);
+  --mg-accent-active: var(--mg-raw-deep-ember-active);
+  --mg-accent-solar: var(--mg-raw-amber-core);
+  --mg-accent-solar-text: var(--mg-raw-amber-text);
+  --mg-accent-tint: var(--mg-raw-deep-ember-tint);
+  --mg-accent-border: var(--mg-raw-deep-ember);
+  --mg-accent-focus-ring: var(--mg-raw-deep-ember);
+
+  --mg-status-pass-fg: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-text: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-fill: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-pass-tint: var(--mg-raw-deep-verdigris-tint);
+  --mg-status-pass-border: var(--mg-raw-deep-verdigris);
+
+  --mg-status-warn-fg: var(--mg-raw-ochre-warn);
+  --mg-status-warn-text: var(--mg-raw-ochre-warn);
+  --mg-status-warn-fill: var(--mg-raw-ochre-warn);
+  --mg-status-warn-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-warn-tint: var(--mg-raw-ochre-warn-tint);
+  --mg-status-warn-border: var(--mg-raw-ochre-warn);
+
+  --mg-status-danger-fg: var(--mg-raw-garnet-danger);
+  --mg-status-danger-text: var(--mg-raw-garnet-danger);
+  --mg-status-danger-fill: var(--mg-raw-garnet-danger);
+  --mg-status-danger-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-danger-tint: var(--mg-raw-garnet-danger-tint);
+  --mg-status-danger-border: var(--mg-raw-garnet-danger);
+
+  --mg-border-subtle: var(--mg-raw-alabaster-seam);
+  --mg-border-interactive: var(--mg-raw-light-border-interactive);
+  --mg-border-focus: var(--mg-raw-deep-ember);
+}
+
+/* Explicit Light Theme Override */
+:root[data-theme="light"],
+[data-theme="light"] {
+  color-scheme: light;
+
+  --mg-surface-canvas: var(--mg-raw-warm-alabaster);
+  --mg-surface-elevated: var(--mg-raw-alabaster-elevated);
+  --mg-surface-recessed: var(--mg-raw-alabaster-recessed);
+  --mg-surface-seam: var(--mg-raw-alabaster-seam);
+  --mg-surface-accent-tint: var(--mg-raw-deep-ember-tint);
+  --mg-surface-pass-tint: var(--mg-raw-deep-verdigris-tint);
+  --mg-surface-warn-tint: var(--mg-raw-ochre-warn-tint);
+  --mg-surface-danger-tint: var(--mg-raw-garnet-danger-tint);
+
+  --mg-ink-primary: var(--mg-raw-obsidian-ink);
+  --mg-ink-secondary: var(--mg-raw-warm-umber);
+  --mg-ink-muted: var(--mg-raw-stone-muted);
+  --mg-ink-on-accent: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-pass: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-warn: var(--mg-raw-warm-alabaster);
+  --mg-ink-on-danger: var(--mg-raw-warm-alabaster);
+
+  --mg-accent-primary: var(--mg-raw-deep-ember);
+  --mg-accent-hover: var(--mg-raw-deep-ember-hover);
+  --mg-accent-active: var(--mg-raw-deep-ember-active);
+  --mg-accent-solar: var(--mg-raw-amber-core);
+  --mg-accent-solar-text: var(--mg-raw-amber-text);
+  --mg-accent-tint: var(--mg-raw-deep-ember-tint);
+  --mg-accent-border: var(--mg-raw-deep-ember);
+  --mg-accent-focus-ring: var(--mg-raw-deep-ember);
+
+  --mg-status-pass-fg: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-text: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-fill: var(--mg-raw-deep-verdigris);
+  --mg-status-pass-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-pass-tint: var(--mg-raw-deep-verdigris-tint);
+  --mg-status-pass-border: var(--mg-raw-deep-verdigris);
+
+  --mg-status-warn-fg: var(--mg-raw-ochre-warn);
+  --mg-status-warn-text: var(--mg-raw-ochre-warn);
+  --mg-status-warn-fill: var(--mg-raw-ochre-warn);
+  --mg-status-warn-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-warn-tint: var(--mg-raw-ochre-warn-tint);
+  --mg-status-warn-border: var(--mg-raw-ochre-warn);
+
+  --mg-status-danger-fg: var(--mg-raw-garnet-danger);
+  --mg-status-danger-text: var(--mg-raw-garnet-danger);
+  --mg-status-danger-fill: var(--mg-raw-garnet-danger);
+  --mg-status-danger-on-fill: var(--mg-raw-warm-alabaster);
+  --mg-status-danger-tint: var(--mg-raw-garnet-danger-tint);
+  --mg-status-danger-border: var(--mg-raw-garnet-danger);
+
+  --mg-border-subtle: var(--mg-raw-alabaster-seam);
+  --mg-border-interactive: var(--mg-raw-light-border-interactive);
+  --mg-border-focus: var(--mg-raw-deep-ember);
+}
+
+/* Automatic OS Dark Mode (when not explicitly forced to light) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --mg-surface-canvas: var(--mg-raw-carbon-obsidian);
+    --mg-surface-elevated: var(--mg-raw-obsidian-elevated);
+    --mg-surface-recessed: var(--mg-raw-obsidian-recessed);
+    --mg-surface-seam: var(--mg-raw-obsidian-seam);
+    --mg-surface-accent-tint: var(--mg-raw-ember-coral-tint);
+    --mg-surface-pass-tint: var(--mg-raw-patinated-verdigris-tint);
+    --mg-surface-warn-tint: var(--mg-raw-solar-warn-tint);
+    --mg-surface-danger-tint: var(--mg-raw-luminous-danger-tint);
+
+    --mg-ink-primary: var(--mg-raw-chalk);
+    --mg-ink-secondary: var(--mg-raw-cool-ash);
+    --mg-ink-muted: var(--mg-raw-ash-muted);
+    --mg-ink-on-accent: var(--mg-raw-carbon-obsidian);
+    --mg-ink-on-pass: var(--mg-raw-carbon-obsidian);
+    --mg-ink-on-warn: var(--mg-raw-carbon-obsidian);
+    --mg-ink-on-danger: var(--mg-raw-carbon-obsidian);
+
+    --mg-accent-primary: var(--mg-raw-ember-coral);
+    --mg-accent-hover: var(--mg-raw-ember-coral-hover);
+    --mg-accent-active: var(--mg-raw-ember-coral-active);
+    --mg-accent-solar: var(--mg-raw-solar-core);
+    --mg-accent-solar-text: var(--mg-raw-solar-core);
+    --mg-accent-tint: var(--mg-raw-ember-coral-tint);
+    --mg-accent-border: var(--mg-raw-ember-coral);
+    --mg-accent-focus-ring: var(--mg-raw-ember-coral);
+
+    --mg-status-pass-fg: var(--mg-raw-patinated-verdigris);
+    --mg-status-pass-text: var(--mg-raw-patinated-verdigris);
+    --mg-status-pass-fill: var(--mg-raw-patinated-verdigris);
+    --mg-status-pass-on-fill: var(--mg-raw-carbon-obsidian);
+    --mg-status-pass-tint: var(--mg-raw-patinated-verdigris-tint);
+    --mg-status-pass-border: var(--mg-raw-patinated-verdigris);
+
+    --mg-status-warn-fg: var(--mg-raw-solar-core);
+    --mg-status-warn-text: var(--mg-raw-solar-core);
+    --mg-status-warn-fill: var(--mg-raw-solar-core);
+    --mg-status-warn-on-fill: var(--mg-raw-carbon-obsidian);
+    --mg-status-warn-tint: var(--mg-raw-solar-warn-tint);
+    --mg-status-warn-border: var(--mg-raw-solar-core);
+
+    --mg-status-danger-fg: var(--mg-raw-luminous-danger);
+    --mg-status-danger-text: var(--mg-raw-luminous-danger);
+    --mg-status-danger-fill: var(--mg-raw-luminous-danger);
+    --mg-status-danger-on-fill: var(--mg-raw-carbon-obsidian);
+    --mg-status-danger-tint: var(--mg-raw-luminous-danger-tint);
+    --mg-status-danger-border: var(--mg-raw-luminous-danger);
+
+    --mg-border-subtle: var(--mg-raw-obsidian-seam);
+    --mg-border-interactive: var(--mg-raw-dark-border-interactive);
+    --mg-border-focus: var(--mg-raw-ember-coral);
+  }
+}
+
+/* Explicit Dark Theme Override */
+:root[data-theme="dark"],
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --mg-surface-canvas: var(--mg-raw-carbon-obsidian);
+  --mg-surface-elevated: var(--mg-raw-obsidian-elevated);
+  --mg-surface-recessed: var(--mg-raw-obsidian-recessed);
+  --mg-surface-seam: var(--mg-raw-obsidian-seam);
+  --mg-surface-accent-tint: var(--mg-raw-ember-coral-tint);
+  --mg-surface-pass-tint: var(--mg-raw-patinated-verdigris-tint);
+  --mg-surface-warn-tint: var(--mg-raw-solar-warn-tint);
+  --mg-surface-danger-tint: var(--mg-raw-luminous-danger-tint);
+
+  --mg-ink-primary: var(--mg-raw-chalk);
+  --mg-ink-secondary: var(--mg-raw-cool-ash);
+  --mg-ink-muted: var(--mg-raw-ash-muted);
+  --mg-ink-on-accent: var(--mg-raw-carbon-obsidian);
+  --mg-ink-on-pass: var(--mg-raw-carbon-obsidian);
+  --mg-ink-on-warn: var(--mg-raw-carbon-obsidian);
+  --mg-ink-on-danger: var(--mg-raw-carbon-obsidian);
+
+  --mg-accent-primary: var(--mg-raw-ember-coral);
+  --mg-accent-hover: var(--mg-raw-ember-coral-hover);
+  --mg-accent-active: var(--mg-raw-ember-coral-active);
+  --mg-accent-solar: var(--mg-raw-solar-core);
+  --mg-accent-solar-text: var(--mg-raw-solar-core);
+  --mg-accent-tint: var(--mg-raw-ember-coral-tint);
+  --mg-accent-border: var(--mg-raw-ember-coral);
+  --mg-accent-focus-ring: var(--mg-raw-ember-coral);
+
+  --mg-status-pass-fg: var(--mg-raw-patinated-verdigris);
+  --mg-status-pass-text: var(--mg-raw-patinated-verdigris);
+  --mg-status-pass-fill: var(--mg-raw-patinated-verdigris);
+  --mg-status-pass-on-fill: var(--mg-raw-carbon-obsidian);
+  --mg-status-pass-tint: var(--mg-raw-patinated-verdigris-tint);
+  --mg-status-pass-border: var(--mg-raw-patinated-verdigris);
+
+  --mg-status-warn-fg: var(--mg-raw-solar-core);
+  --mg-status-warn-text: var(--mg-raw-solar-core);
+  --mg-status-warn-fill: var(--mg-raw-solar-core);
+  --mg-status-warn-on-fill: var(--mg-raw-carbon-obsidian);
+  --mg-status-warn-tint: var(--mg-raw-solar-warn-tint);
+  --mg-status-warn-border: var(--mg-raw-solar-core);
+
+  --mg-status-danger-fg: var(--mg-raw-luminous-danger);
+  --mg-status-danger-text: var(--mg-raw-luminous-danger);
+  --mg-status-danger-fill: var(--mg-raw-luminous-danger);
+  --mg-status-danger-on-fill: var(--mg-raw-carbon-obsidian);
+  --mg-status-danger-tint: var(--mg-raw-luminous-danger-tint);
+  --mg-status-danger-border: var(--mg-raw-luminous-danger);
+
+  --mg-border-subtle: var(--mg-raw-obsidian-seam);
+  --mg-border-interactive: var(--mg-raw-dark-border-interactive);
+  --mg-border-focus: var(--mg-raw-ember-coral);
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --mg-duration-fast: var(--mg-duration-instant);
+    --mg-duration-normal: var(--mg-duration-instant);
+  }
+}

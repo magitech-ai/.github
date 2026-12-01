@@ -1,3 +1,21 @@
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="../brand/collateral/readme-banner-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="../brand/collateral/readme-banner-light.svg"
+    />
+    <img
+      alt="Magitech"
+      src="../brand/collateral/readme-banner-light.svg"
+      width="100%"
+    />
+  </picture>
+</p>
+
 # Magitech
 
 Magitech is an AI software company building for a world where people work
