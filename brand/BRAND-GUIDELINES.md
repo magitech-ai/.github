@@ -242,3 +242,5 @@ Use `<picture>` with `(prefers-color-scheme: dark)` and `(prefers-color-scheme: 
 ```
 
 For wide repository README headers (`1200x300`), swap `srcset` to `final/collateral/readme-banner-dark.svg` and `final/collateral/readme-banner-light.svg` (`width="100%"`), keeping the `alt` attribute exact (`Magitech` or the canonical product name) and surrounding prose free of AI hype.
+
+The README banner carries only the Spark lockup, the short social/banner line, and the primary statement. It deliberately has **no architecture-stack ledger**: that taxonomy goes stale as sub-brands are added (§8), the coverage line is conditional (§2), and the richer ecosystem ledger already lives in `final/collateral/github-social-preview.svg`. Keep the banner clean when revising it; do not reintroduce a project list or spec card.
