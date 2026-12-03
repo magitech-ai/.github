@@ -1,37 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Magitech README Banner (dark)">
   <rect width="1200" height="300" fill="#0D0C0F"/>
   <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#2A2633" stroke-width="1"/>
-  <!-- Right Elevated Specification Card -->
-  <rect x="748" y="24" width="428" height="252" fill="#151319" stroke="#2A2633" stroke-width="1"/>
   <!-- Pixel corner notches -->
   <rect x="20" y="20" width="8" height="8" fill="#E85D35"/>
   <rect x="20" y="272" width="8" height="8" fill="#2A2633"/>
 
-  <!-- Spark + MAGITECH -->
-  <g transform="translate(52.00, 48.00) scale(0.875000)">
+  <!-- Spark + MAGITECH, centered on the open canvas (no spec ledger) -->
+  <g transform="translate(311.00, 49.50) scale(1.125000)">
   <path fill="#E85D35" d="M64,8h8v8h-8zM32,16h8v8h-8zM56,16h16v8h-16zM48,24h32v8h-32zM32,32h8v8h-8zM48,32h40v8h-40zM96,32h8v8h-8zM24,40h32v8h-32zM72,40h32v8h-32zM24,48h24v8h-24zM80,48h24v8h-24zM16,56h24v16h-24zM88,56h24v16h-24zM24,72h16v16h-16zM88,72h16v16h-16zM32,88h16v8h-16zM80,88h16v8h-16zM32,96h64v8h-64zM40,104h16v8h-16zM72,104h16v8h-16z"/>
   <path fill="#F7C844" d="M56,40h16v8h-16zM48,48h32v8h-32zM40,56h48v8h-48zM40,64h8v16h-8zM56,64h16v16h-16zM80,64h8v16h-8zM40,80h48v8h-48zM48,88h32v8h-32z"/>
   <path fill="#0D0C0F" d="M48,64h8v16h-8zM72,64h8v16h-8z"/>
-</g>
-  <path transform="translate(148, 56) scale(0.95)" fill="#F5F2EB" d="M45.5,23.75h7.5v7.5h-7.5zM75.5,23.75h7.5v7.5h-7.5zM102.5,23.75h22.5v7.5h-22.5zM152,23.75h30v7.5h-30zM194,23.75h22.5v7.5h-22.5zM228.5,23.75h37.5v7.5h-37.5zM278,23.75h37.5v7.5h-37.5zM335,23.75h30v7.5h-30zM377,23.75h7.5v7.5h-7.5zM407,23.75h7.5v7.5h-7.5zM45.5,31.25h15v7.5h-15zM68,31.25h15v7.5h-15zM95,31.25h7.5v7.5h-7.5zM125,31.25h7.5v7.5h-7.5zM144.5,31.25h7.5v7.5h-7.5zM201.5,31.25h7.5v7.5h-7.5zM243.5,31.25h7.5v7.5h-7.5zM278,31.25h7.5v7.5h-7.5zM327.5,31.25h7.5v7.5h-7.5zM377,31.25h7.5v7.5h-7.5zM407,31.25h7.5v7.5h-7.5zM45.5,38.75h7.5v7.5h-7.5zM60.5,38.75h7.5v7.5h-7.5zM75.5,38.75h7.5v7.5h-7.5zM95,38.75h7.5v7.5h-7.5zM125,38.75h7.5v7.5h-7.5zM144.5,38.75h7.5v7.5h-7.5zM201.5,38.75h7.5v7.5h-7.5zM243.5,38.75h7.5v7.5h-7.5zM278,38.75h7.5v7.5h-7.5zM327.5,38.75h7.5v7.5h-7.5zM377,38.75h7.5v7.5h-7.5zM407,38.75h7.5v7.5h-7.5zM45.5,46.25h7.5v7.5h-7.5zM60.5,46.25h7.5v7.5h-7.5zM75.5,46.25h7.5v7.5h-7.5zM95,46.25h37.5v7.5h-37.5zM144.5,46.25h7.5v7.5h-7.5zM159.5,46.25h22.5v7.5h-22.5zM201.5,46.25h7.5v7.5h-7.5zM243.5,46.25h7.5v7.5h-7.5zM278,46.25h30v7.5h-30zM327.5,46.25h7.5v7.5h-7.5zM377,46.25h37.5v7.5h-37.5zM45.5,53.75h7.5v7.5h-7.5zM75.5,53.75h7.5v7.5h-7.5zM95,53.75h7.5v7.5h-7.5zM125,53.75h7.5v7.5h-7.5zM144.5,53.75h7.5v7.5h-7.5zM174.5,53.75h7.5v7.5h-7.5zM201.5,53.75h7.5v7.5h-7.5zM243.5,53.75h7.5v7.5h-7.5zM278,53.75h7.5v7.5h-7.5zM327.5,53.75h7.5v7.5h-7.5zM377,53.75h7.5v7.5h-7.5zM407,53.75h7.5v7.5h-7.5zM45.5,61.25h7.5v7.5h-7.5zM75.5,61.25h7.5v7.5h-7.5zM95,61.25h7.5v7.5h-7.5zM125,61.25h7.5v7.5h-7.5zM144.5,61.25h7.5v7.5h-7.5zM174.5,61.25h7.5v7.5h-7.5zM201.5,61.25h7.5v7.5h-7.5zM243.5,61.25h7.5v7.5h-7.5zM278,61.25h7.5v7.5h-7.5zM327.5,61.25h7.5v7.5h-7.5zM377,61.25h7.5v7.5h-7.5zM407,61.25h7.5v7.5h-7.5zM45.5,68.75h7.5v7.5h-7.5zM75.5,68.75h7.5v7.5h-7.5zM95,68.75h7.5v7.5h-7.5zM125,68.75h7.5v7.5h-7.5zM152,68.75h30v7.5h-30zM194,68.75h22.5v7.5h-22.5zM243.5,68.75h7.5v7.5h-7.5zM278,68.75h37.5v7.5h-37.5zM335,68.75h30v7.5h-30zM377,68.75h7.5v7.5h-7.5zM407,68.75h7.5v7.5h-7.5z"/>
+  </g>
+  <path transform="translate(415, 62) scale(1.10)" fill="#F5F2EB" d="M45.5,23.75h7.5v7.5h-7.5zM75.5,23.75h7.5v7.5h-7.5zM102.5,23.75h22.5v7.5h-22.5zM152,23.75h30v7.5h-30zM194,23.75h22.5v7.5h-22.5zM228.5,23.75h37.5v7.5h-37.5zM278,23.75h37.5v7.5h-37.5zM335,23.75h30v7.5h-30zM377,23.75h7.5v7.5h-7.5zM407,23.75h7.5v7.5h-7.5zM45.5,31.25h15v7.5h-15zM68,31.25h15v7.5h-15zM95,31.25h7.5v7.5h-7.5zM125,31.25h7.5v7.5h-7.5zM144.5,31.25h7.5v7.5h-7.5zM201.5,31.25h7.5v7.5h-7.5zM243.5,31.25h7.5v7.5h-7.5zM278,31.25h7.5v7.5h-7.5zM327.5,31.25h7.5v7.5h-7.5zM377,31.25h7.5v7.5h-7.5zM407,31.25h7.5v7.5h-7.5zM45.5,38.75h7.5v7.5h-7.5zM60.5,38.75h7.5v7.5h-7.5zM75.5,38.75h7.5v7.5h-7.5zM95,38.75h7.5v7.5h-7.5zM125,38.75h7.5v7.5h-7.5zM144.5,38.75h7.5v7.5h-7.5zM201.5,38.75h7.5v7.5h-7.5zM243.5,38.75h7.5v7.5h-7.5zM278,38.75h7.5v7.5h-7.5zM327.5,38.75h7.5v7.5h-7.5zM377,38.75h7.5v7.5h-7.5zM407,38.75h7.5v7.5h-7.5zM45.5,46.25h7.5v7.5h-7.5zM60.5,46.25h7.5v7.5h-7.5zM75.5,46.25h7.5v7.5h-7.5zM95,46.25h37.5v7.5h-37.5zM144.5,46.25h7.5v7.5h-7.5zM159.5,46.25h22.5v7.5h-22.5zM201.5,46.25h7.5v7.5h-7.5zM243.5,46.25h7.5v7.5h-7.5zM278,46.25h30v7.5h-30zM327.5,46.25h7.5v7.5h-7.5zM377,46.25h37.5v7.5h-37.5zM45.5,53.75h7.5v7.5h-7.5zM75.5,53.75h7.5v7.5h-7.5zM95,53.75h7.5v7.5h-7.5zM125,53.75h7.5v7.5h-7.5zM144.5,53.75h7.5v7.5h-7.5zM174.5,53.75h7.5v7.5h-7.5zM201.5,53.75h7.5v7.5h-7.5zM243.5,53.75h7.5v7.5h-7.5zM278,53.75h7.5v7.5h-7.5zM327.5,53.75h7.5v7.5h-7.5zM377,53.75h7.5v7.5h-7.5zM407,53.75h7.5v7.5h-7.5zM45.5,61.25h7.5v7.5h-7.5zM75.5,61.25h7.5v7.5h-7.5zM95,61.25h7.5v7.5h-7.5zM125,61.25h7.5v7.5h-7.5zM144.5,61.25h7.5v7.5h-7.5zM174.5,61.25h7.5v7.5h-7.5zM201.5,61.25h7.5v7.5h-7.5zM243.5,61.25h7.5v7.5h-7.5zM278,61.25h7.5v7.5h-7.5zM327.5,61.25h7.5v7.5h-7.5zM377,61.25h7.5v7.5h-7.5zM407,61.25h7.5v7.5h-7.5zM45.5,68.75h7.5v7.5h-7.5zM75.5,68.75h7.5v7.5h-7.5zM95,68.75h7.5v7.5h-7.5zM125,68.75h7.5v7.5h-7.5zM152,68.75h30v7.5h-30zM194,68.75h22.5v7.5h-22.5zM243.5,68.75h7.5v7.5h-7.5zM278,68.75h37.5v7.5h-37.5zM335,68.75h30v7.5h-30zM377,68.75h7.5v7.5h-7.5zM407,68.75h7.5v7.5h-7.5z"/>
 
-  <text x="60" y="196" font-family="Adwaita Sans" font-weight="600" font-size="22" fill="#F5F2EB">Dependable infrastructure for autonomous systems.</text>
-  <text x="60" y="230" font-family="Adwaita Sans" font-weight="400" font-size="15.5" fill="#A19BA8">AI should feel a little like magic. The engineering behind it should earn your trust.</text>
-
-  <!-- Right Spec Ledger -->
-  <text x="776" y="64" font-family="Adwaita Sans" font-weight="600" font-size="12" fill="#E85D35" letter-spacing="1.4">ARCHITECTURE STACK</text>
-  <line x1="776" y1="78" x2="1148" y2="78" stroke="#2A2633" stroke-width="1"/>
-
-  <text x="776" y="108" font-family="iA Writer Mono S" font-size="13.5" fill="#A19BA8">kernel   </text>
-  <text x="862" y="108" font-family="iA Writer Mono S" font-size="13.5" fill="#F5F2EB">animas</text>
-  <text x="776" y="138" font-family="iA Writer Mono S" font-size="13.5" fill="#A19BA8">runtime  </text>
-  <text x="862" y="138" font-family="iA Writer Mono S" font-size="13.5" fill="#F5F2EB">magitech-harness (mth)</text>
-  <text x="776" y="168" font-family="iA Writer Mono S" font-size="13.5" fill="#A19BA8">agent    </text>
-  <text x="862" y="168" font-family="iA Writer Mono S" font-size="13.5" fill="#F5F2EB">home-swe-home (hsh)</text>
-  <text x="776" y="198" font-family="iA Writer Mono S" font-size="13.5" fill="#A19BA8">device   </text>
-  <text x="862" y="198" font-family="iA Writer Mono S" font-size="13.5" fill="#F5F2EB">Pymordial · voice_io</text>
-
-  <line x1="776" y1="222" x2="1148" y2="222" stroke="#2A2633" stroke-width="1"/>
-  <rect x="776" y="242" width="10" height="10" fill="#4AA896"/>
-  <text x="796" y="252" font-family="iA Writer Mono S" font-size="12.5" fill="#4AA896">100% coverage floor · Everything is a Component</text>
+  <text x="600" y="224" text-anchor="middle" font-family="Adwaita Sans" font-weight="600" font-size="22" fill="#F5F2EB">Dependable infrastructure for autonomous systems.</text>
+  <text x="600" y="258" text-anchor="middle" font-family="Adwaita Sans" font-weight="400" font-size="15.5" fill="#A19BA8">AI should feel a little like magic. The engineering behind it should earn your trust.</text>
 </svg>

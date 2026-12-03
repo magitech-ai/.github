@@ -11,8 +11,8 @@ in the org that does not have its own copy.
 ## What lives here
 
 - `.github/workflows/python-ci.yml` — reusable Python CI workflow
-  (checkout → setup-uv → install → lint → test → enforce the 100%
-  statement + branch coverage floor). Called from a repo's own `ci.yml`.
+  (checkout → setup-uv → install → lint → test → re-check coverage at 100%
+  by default). Called from a repo's own `ci.yml`.
 - `pull_request_template.md` — default PR template for all org repos.
 - `.github/ISSUE_TEMPLATE/` — default bug report, feature request, and
   issue config for all org repos.
@@ -60,10 +60,18 @@ forced on a repo that does not call it.
 
 ## Coverage floor
 
-All magitech-ai repos enforce 100% statement and branch coverage. The floor
-lives in each repo's `pyproject.toml` (`--cov-fail-under=100 --cov-branch`)
-and is re-checked by the shared workflow, so a repo whose pytest config loses
-the floor still fails CI instead of silently passing.
+Python repos that opt into the shared workflow get a **100% coverage floor by
+default**: `enforce-coverage` defaults to true, `coverage-floor` to 100, and the
+`Enforce coverage floor` step runs `coverage report --fail-under=100` after
+tests. That re-check is independent of pytest's own `addopts`, so a repo whose
+pytest config loses the floor still fails CI. Branch coverage is measured when
+the repo's test config enables `--cov-branch`; the workflow checks whatever the
+test step produced.
+
+This is opt-in, not org-wide. A repo may override `coverage-floor`, set
+`enforce-coverage: false`, or use its own CI; non-Python repos have no such
+floor. Check the calling repo's `ci.yml` and `pyproject.toml` for its actual
+floor rather than assuming 100% across the organization.
 
 ## Not in this repo
 
