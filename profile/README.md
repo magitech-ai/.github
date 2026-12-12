@@ -18,11 +18,11 @@
 
 # Magitech
 
-Magitech is an software company building for a world where people work
+Magitech is an technology company building for a world where people work
 alongside autonomous systems.
 
-We don't build AI models; we build the products and infrastructure that put
-them to work—turning powerful AI into useful, dependable tools and experiences.
+We build the products, services and infrastructure that turn work—turning powerful 
+AI into useful, dependable tools and experiences.
 
 > “Any sufficiently advanced technology is indistinguishable from magic.”
 > — Arthur C. Clarke, *Profiles of the Future: An Inquiry into the Limits of
